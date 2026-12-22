@@ -1,4 +1,5 @@
 import HigherReconstruction.HBSlot
+import HigherReconstruction.D5GeoCompletedChartExtracted
 
 noncomputable section
 namespace HigherReconstruction.D5Contact.Formal.Geometry.Cech.Time
@@ -63,4 +64,58 @@ def globalFixedColumnEquiv22 (t : R) (ι : Γ →ₐ[R] P) (d : P →ₗ[R] Q)
 #print axioms cutSandwichNatural22
 #print axioms globalFixedColumnEquiv22
 end HigherReconstruction.D5Contact.Formal.Geometry.Cech.Time
+end
+
+noncomputable section
+namespace HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift
+open GenericDoubleRoot Singular Weyl Cech
+open scoped TensorProduct
+universe u
+variable {K U Z : Type u} [Field K] [CharZero K] {c : K}
+variable [Algebra (Cartan K) (Base K)] [CommRing U] [Algebra (Cartan K) U]
+  [CommRing Z] [Algebra (Surface c) Z] [Algebra U Z]
+  {Γ E : Type u} [Ring Γ] [Algebra (Cartan K) Γ] [Algebra U Γ] [IsScalarTower (Cartan K) U Γ]
+  [Ring E] [Algebra (Cartan K) E] [Algebra U E] [IsScalarTower (Cartan K) U E]
+  [Algebra (Surface c) (Base K ⊗[Cartan K] Γ)]
+  [IsScalarTower (Base K) (Surface c) (Base K ⊗[Cartan K] Γ)]
+  [Algebra (Surface c) (Base K ⊗[Cartan K] E)]
+  [IsScalarTower (Base K) (Surface c) (Base K ⊗[Cartan K] E)]
+  (L : Square (Cartan K) (Base K) U (Surface c) Z)
+  (hΓ : Original L Γ) (hE : Original L E) (i : Γ →ₐ[U] E)
+  {M : ℕ → Type u} [∀ n, AddCommGroup (M n)] [∀ n, Module (Cartan K) (M n)]
+  [∀ n, Module U (M n)] [∀ n, IsScalarTower (Cartan K) U (M n)]
+  [∀ n, Module (Surface c) (Base K ⊗[Cartan K] M n)]
+  [∀ n, IsScalarTower (Base K) (Surface c) (Base K ⊗[Cartan K] M n)]
+  (hM : ∀ n, Original L (M n))
+  (d₀ : E →ₗ[U] M 0) (d : ∀ n, M n →ₗ[U] M (n+1))
+local notation "R₀" => Local.BaseRing c
+local notation "β" => base R₀ (diskAugment L hΓ hE i)
+-- The original front differential is written at each fully elaborated use site.
+set_option synthInstance.maxHeartbeats 850000
+set_option maxHeartbeats 3500000
+set_option maxRecDepth 8000
+
+/-- Uses the original universal chart and the same completed augmentation,
+not an arbitrary completed/reduced exactness hypothesis. In the D5
+application v is precisely (both c) composed with the chosen T.E. -/
+def originalCartanColumn22
+    (aug : Augmented (i.restrictScalars (Cartan K)).toLinearMap
+      (d₀.restrictScalars (Cartan K)) (fun n => (d n).restrictScalars (Cartan K)))
+    (bound : Bounded M) (terms : ∀ n, Module.Flat (Cartan K) (M n))
+    (v : Option Moment.V → R₀ ⊗[Surface c] (Base K ⊗[Cartan K] Γ))
+    (k : Moment.V) :
+    LinearMap.ker (Time.cut (Local.time c) (Time.sandwich R₀ (v (some k)) (v none)) - LinearMap.id)
+      ≃ₗ[R₀] Time.column (Local.time c) ((diskRestriction L hE (hM 0) d₀).baseChange R₀) (β (v (some k))) (β (v none)) := by
+  letI := Affine.flat c
+  letI := terms
+  have ac := completed_same_complex L hΓ hE i hM d₀ d R₀ aug bound terms
+  have front := Cech.retyped ac
+  have r₀ := Time.slots (M 0) (Time.align (c:=c) (M 0))
+  have r₁ := Time.slots (M 1) (Time.align (c:=c) (M 1))
+  exact Time.globalFixedColumnEquiv22 (Local.time c) β ((diskRestriction L hE (hM 0) d₀).baseChange R₀)
+    (Time.inject_cut (t:=Local.time c) front.inject front.zero r₀)
+    (Time.exact_cut (t:=Local.time c) front.zero front.one r₁) (v (some k)) (v none)
+
+#print axioms originalCartanColumn22
+end HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift
 end
