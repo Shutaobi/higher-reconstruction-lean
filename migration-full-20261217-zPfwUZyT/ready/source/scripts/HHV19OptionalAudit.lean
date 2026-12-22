@@ -1,0 +1,10 @@
+import HigherReconstruction.HHSemiConclusion
+import HigherReconstruction.HHSemiResolved
+import HigherReconstruction.HHDGRepresented
+import HigherReconstruction.HHBarFullExt
+import HigherReconstruction.HHPrimitiveBoth
+
+#print axioms HigherReconstruction.HHSemi.finite_simple_ext
+#print axioms HigherReconstruction.HHSemi.minimal_simple_hh
+#print axioms HigherReconstruction.HHBarMap.Normalization.fullEq42
+#print axioms HigherReconstruction.HHPrimitive.StageData.both_from_Q

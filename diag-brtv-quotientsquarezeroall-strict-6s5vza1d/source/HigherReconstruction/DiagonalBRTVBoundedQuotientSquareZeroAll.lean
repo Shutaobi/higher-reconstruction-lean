@@ -1,0 +1,36 @@
+import HigherReconstruction.DiagonalBRTVBoundedQuotientSquareZeroPure
+
+/-! Extend the checked length-zero component from pure length-one
+tensors to the whole native length-one direct sum. -/
+
+noncomputable section
+namespace HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.BoundedQuotient
+
+open scoped TensorProduct DirectSum
+
+universe u
+variable (k : Type u) [Field k] {R : Type u} [CommRing R] [Algebra k R]
+variable (K : BoundedCoh R → Prop) {A B : BoundedCoh R}
+
+private abbrev AllSlice (q : ℤ) (i : OneIdx K) :=
+  (block k K i.1.val 0 B (q+1-i.2) : Type (u+1)) ⊗[k]
+    (block k K A 0 i.1.val i.2 : Type (u+1))
+
+theorem squareZeroBlock_zero (q : ℤ) :
+    squareZeroBlock k K (A:=A) (B:=B) q = 0 := by
+  classical
+  apply DirectSum.linearMap_ext (R:=k) (M:=AllSlice k K (A:=A) (B:=B) q)
+  intro i
+  apply TensorProduct.ext'
+  intro x y
+  cases x with
+  | up g =>
+    cases y with
+    | up f =>
+      change squareZeroBlock k K q (onePure k K q i g f) = 0
+      exact squareZeroBlock_pure k K q i g f
+
+#print axioms squareZeroBlock_zero
+
+end HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.BoundedQuotient
+end

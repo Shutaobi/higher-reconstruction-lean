@@ -1,0 +1,6 @@
+import HigherReconstruction.HHPrimitiveFromDG
+import HigherReconstruction.HHBlockLift
+
+#print axioms HigherReconstruction.HHPrimitive.extends_iff_matrix
+#print axioms HigherReconstruction.HHPrimitive.Cut.lift_from_dg
+#print axioms HigherReconstruction.HHPrimitive.extend

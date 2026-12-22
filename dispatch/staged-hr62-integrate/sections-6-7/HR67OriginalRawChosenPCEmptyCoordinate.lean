@@ -1,0 +1,103 @@
+import HigherReconstruction.HR67GZOriginalNativeEmptyCoordinate
+import HigherReconstruction.GZEndPCAugmentation
+import HigherReconstruction.GZLiteralAllVertices
+
+/-! The actual continuous chosen pre-deletion Raw F preserves the
+original two-vertex augmentation on native PC elements. Its free
+vertex and unit determine both vertex reads. -/
+noncomputable section
+namespace HigherReconstruction.FiniteQuotient.Recognition
+open Standard IsLocalRing
+open PCDual PCDual.Unbounded PCDual.Joint PCDual.Ordinary PCDual.GZ PCDual.GZ.Literal PCTensor
+open CompletedFiltration CompletedQuotient CompletedGinzburg
+open scoped BigOperators Classical
+universe u
+variable {k R M J : Type u} [Field k] [CommRing R] [Algebra k R]
+  [AddCommGroup M] [Module R M] [Module k M] [IsScalarTower k R M] [Module.Finite R M]
+  [IsLocalRing R] [IsNoetherianRing R] [IsAdicComplete (maximalIdeal R) R]
+  [FiniteDimensional k (R ⧸ maximalIdeal R)]
+  {a : M ≃ₗ[R] ∀ _ : Unit, M}
+  (D : EndAugmented (k:=k) (V:=Unit) (N:=fun _ : Unit => M) a)
+  {q : GradedQuiver (Option Unit) J} (E : CoefficientDifferential (k:=k) (PCDual.GZ.gamma q))
+
+local notation "Γq" => (PCDual.GZ.gamma q)
+local notation "X" => (C R M).data k
+local notation "S" => (Canonical.start R X)
+local notation "T₀" => (Test k (Option Unit) (Letter (Option Unit) J) (PCDual.GZ.gamma q))
+local notation "T" => (Dual k T₀)
+local notation "ℓ" => (Option Unit → k)
+variable (F : (Raw.forget S).data.Hom (Raw.forget (E.differential.pc none)).data)
+
+def originalRawChosenPCRead : T →ₗ[k] ℓ := D.pcRead.comp F.f.f
+
+theorem originalRawChosenPCRead_mul (x y : T) :
+    originalRawChosenPCRead D E F (convolution x y) =
+      originalRawChosenPCRead D E F x * originalRawChosenPCRead D E F y := by
+  have h : F.f.f (convolution x y) = (S).data.pointed.mul (F.f.f x) (F.f.f y) := by
+    have hm := F.mult x y
+    change F.f.f ((E.differential.algebra none).pointed.mul x y) =
+      (S).data.pointed.mul (F.f.f x) (F.f.f y) at hm
+    exact hm
+  change D.pcRead (F.f.f (convolution x y)) = D.pcRead (F.f.f x) * D.pcRead (F.f.f y)
+  rw [h,D.pc_read_mul]
+
+theorem originalRawChosenPCRead_one :
+    originalRawChosenPCRead D E F (unit (k:=k) (q:=Γq)) = 1 := by
+  have h : F.f.f (unit (k:=k) (q:=Γq)) = (S).unit.one := F.one
+  change D.pcRead (F.f.f (unit (q:=Γq))) = 1
+  rw [h,D.pc_read_one]
+
+theorem originalRawChosenPCRead_vertex (j : Option Unit) :
+    originalRawChosenPCRead D E F (vertex (k:=k) (q:=Γq) j) =
+      (Pi.single j (1 : k) : ℓ) := by
+  let g := originalRawChosenPCRead D E F
+  have h₀ : g (vertex (k:=k) (q:=Γq) none) = (Pi.single none (1 : k) : ℓ) := by
+    have h : F.f.f (vertex (k:=k) (q:=Γq) none) = (S).data.e := F.vertex
+    change D.pcRead (F.f.f (vertex (q:=Γq) none)) = _
+    rw [h,← D.pc_free]
+    exact D.pc_section_law _
+  cases j with
+  | none => exact h₀
+  | some j =>
+    cases j
+    have hsum : vertex (k:=k) (q:=Γq) none + vertex (q:=Γq) (some ()) = unit := by
+      simpa only [Fintype.sum_option,Fintype.sum_unique] using (unit_sum (k:=k) (q:=Γq))
+    have h₁ : g (vertex (q:=Γq) none) + g (vertex (q:=Γq) (some ())) = 1 :=
+      (map_add g _ _).symm.trans ((congrArg g hsum).trans (originalRawChosenPCRead_one D E F))
+    have hsing : (Pi.single none (1:k) : ℓ) + Pi.single (some ()) 1 = 1 := by
+      funext j
+      cases j with
+      | none => simp [Pi.single_apply]
+      | some j => cases j; simp [Pi.single_apply]
+    have he : (Pi.single none (1:k) : ℓ) + g (vertex (q:=Γq) (some ())) =
+        (Pi.single none (1:k) : ℓ) + Pi.single (some ()) 1 := by
+      calc
+        _ = g (vertex (q:=Γq) none) + g (vertex (q:=Γq) (some ())) :=
+          congrArg (fun z : ℓ => z + g (vertex (q:=Γq) (some ()))) h₀.symm
+        _ = 1 := h₁
+        _ = _ := hsing.symm
+    exact add_left_cancel he
+
+theorem originalRawChosenPCRead_emptyCoordinate (x : T) (i : Option Unit) :
+    originalRawChosenPCRead D E F x i = chart.values x (originalNativeEmptyPath Γq i) := by
+  let L : T →ₗ[k] k := (LinearMap.proj i).comp (originalRawChosenPCRead D E F)
+  have hc : @Continuous _ _ (weak k T₀) ⊥ L := by
+    letI : TopologicalSpace T := weak k T₀
+    letI : TopologicalSpace (S).space.E := weak k (S).space.V
+    letI : TopologicalSpace ℓ := ⊥
+    letI : TopologicalSpace k := ⊥
+    letI : DiscreteTopology ℓ := discreteTopology_bot _
+    have hi : Continuous (fun c : ℓ => c i) := continuous_of_discreteTopology (f:=fun c : ℓ => c i)
+    exact hi.comp (D.pc_read_continuous.comp F.cont)
+  have h₁ : L (unit (q:=Γq)) = 1 := congrFun (originalRawChosenPCRead_one D E F) i
+  have hm (u v : T) : L (convolution u v) = L u * L v :=
+    congrFun (originalRawChosenPCRead_mul D E F u v) i
+  have hj (j : Option Unit) : L (vertex (q:=Γq) j) = (Pi.single j (1:k) : ℓ) i :=
+    congrFun (originalRawChosenPCRead_vertex D E F j) i
+  exact originalNativeContinuousCharacter_emptyCoordinate i L hc h₁ hm hj x
+
+#print axioms originalRawChosenPCRead_mul
+#print axioms originalRawChosenPCRead_vertex
+#print axioms originalRawChosenPCRead_emptyCoordinate
+end HigherReconstruction.FiniteQuotient.Recognition
+end

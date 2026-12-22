@@ -1,0 +1,6 @@
+import HigherReconstruction.DiagonalBRTVCanonicalSigmaPrintedRetCoordinateNaturality31
+import HigherReconstruction.DiagonalBRTVCanonicalSigmaPrintedRetPVInverseRead31
+
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalSigmaPrintedWholeCokerImageIso31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalSigmaPrintedRetCoordinateSquare31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedResidueToP0_coordinate31

@@ -1,0 +1,44 @@
+import HigherReconstruction.LFSource
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.ContactDescent.Small.Native.flatMap
+#print axioms HigherReconstruction.ContactDescent.Small.Native.read_put
+#print axioms HigherReconstruction.ContactDescent.Small.Native.detect
+#print axioms HigherReconstruction.ContactDescent.Small.Native.read_unit
+#print axioms HigherReconstruction.ContactDescent.Small.Native.read_d
+#print axioms HigherReconstruction.ContactDescent.Small.Native.read_prod
+#print axioms HigherReconstruction.ContactDescent.Small.Native.cell
+#print axioms HigherReconstruction.ContactDescent.Small.Native.real
+#print axioms HigherReconstruction.ContactDescent.Small.Native.real_word
+#print axioms HigherReconstruction.ContactDescent.Small.Native.real_grade
+#print axioms HigherReconstruction.ContactDescent.Small.Native.flat_row
+#print axioms HigherReconstruction.ContactDescent.Small.Native.forget
+#print axioms HigherReconstruction.ContactDescent.Small.Native.real_nil
+#print axioms HigherReconstruction.ContactDescent.Small.Native.real_prod
+#print axioms HigherReconstruction.ContactDescent.Small.Native.plus
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.changePhase
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.changed_word
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.changed_grade
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.changed_q
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.changed_eqn
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.encode
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.encode_grade
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.encode_strict
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.encode_read
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.encode_chain
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.origin
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.chosen
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.chosen_mark
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.chosen_value
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.chosen_letter
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signed_single
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Up.from_rows
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signedRows
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.recover
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signed_grade
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signed_nil
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signed_unit
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signed_higher
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.signed_read
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.actualUp
+#print axioms HigherReconstruction.ContactDescent.Small.SplitRecord.all_columns

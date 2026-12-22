@@ -1,0 +1,6 @@
+import HROriginalKMNamedA34CompletedPair34Presentation
+import HROriginalKMNamedA34CompletedPair43Presentation
+
+open HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.HROriginalKMNamedA34CompletedPairPresentations
+#print axioms namedA34ThirdPair_completed_pushout
+#print axioms namedA34FourthPair_completed_pushout

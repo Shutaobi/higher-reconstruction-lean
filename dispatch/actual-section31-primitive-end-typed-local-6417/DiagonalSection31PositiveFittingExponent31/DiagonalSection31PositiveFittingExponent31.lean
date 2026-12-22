@@ -1,0 +1,25 @@
+import Mathlib.RingTheory.Artinian.Ring
+import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+
+/-! A positive Fitting exponent for a finite-dimensional vector space.
+Only the installed Mathlib Artinian/Noetherian Fitting lemma is used. -/
+noncomputable section
+namespace HigherReconstruction.PointRecovery.KS
+open scoped Filter
+
+universe u v
+variable {k : Type u} [Field k] {V : Type v}
+  [AddCommGroup V] [Module k V] [Module.Finite k V]
+
+theorem finite_pow_fitting31 (f : Module.End k V) :
+    ∃ n : ℕ, 0 < n ∧ IsCompl (LinearMap.ker (f^n)) (LinearMap.range (f^n)) := by
+  letI : IsNoetherian k V := by infer_instance
+  letI : IsArtinian k V := by infer_instance
+  have h : ∀ᶠ n in Filter.atTop, IsCompl (LinearMap.ker (f^n)) (LinearMap.range (f^n)) :=
+    LinearMap.eventually_isCompl_ker_pow_range_pow f
+  obtain ⟨m,hm⟩ := Filter.eventually_atTop.1 h
+  exact ⟨m+1,Nat.succ_pos _,hm _ (Nat.le_succ _)⟩
+
+#print axioms finite_pow_fitting31
+end HigherReconstruction.PointRecovery.KS
+end

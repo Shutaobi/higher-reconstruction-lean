@@ -1,0 +1,47 @@
+import HigherReconstruction.LDOriginal
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.one_ne
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.include_one
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.coordinates_exist
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.r
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.w
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.read_atom
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.actual_unit
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.raw
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.differential
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.raw_one
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.raw_two
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.raw_zero
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.raw_long
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.raw_degree
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.take
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.take_word
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.take_pair
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.twisting
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.strict_grade
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.strict_read
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.strict_twist
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Coordinates.strict_chain
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Up
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Down
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Up.lift_read
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.localPort
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.actual_compare
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.push
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.push_single
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.push_read
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.push_class
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.forwardMove
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.moved
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.forward_single
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Walk
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Walk.steps
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Ends
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Ends.result
+#print axioms HigherReconstruction.HHPrimitive.Anchor.Local.Ends.named
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.actualCourse
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.beginLeft
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.beginRight
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.selected_lh

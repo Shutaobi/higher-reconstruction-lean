@@ -1,0 +1,17 @@
+import HigherReconstruction.HHAngularCFIntrinsicScalar
+import HigherReconstruction.D5GeoPointCorollary
+import HigherReconstruction.DiagonalOrderedSupportedJoin
+import HigherReconstruction.HHAngularCFDictionary
+import HigherReconstruction.HHAngularCFAngle
+import HigherReconstruction.KGAudit
+import HigherReconstruction.KFAudit
+import HigherReconstruction.D5GeoKernelFailure
+
+#print axioms HigherReconstruction.ContactFormal.HKR.CF.Laurent.Angle.Motion.Stokes.Configuration.Unsuspend.dictionary
+#print axioms HigherReconstruction.ContactFormal.HKR.CF.Laurent.Angle.Motion.Stokes.Configuration.Cross.literal_iff
+#print axioms HigherReconstruction.PointRecovery.Morita.Assemble.atObject
+#print axioms HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.AtGenerator.nccr_booth
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.MarkedData.On.failure
+#print axioms HigherReconstruction.ResidueDual.Node.Chart.Equation.from_signed_ordered_real
+#print axioms HigherReconstruction.ContactFormal.HKR.CF.Laurent.Angle.Motion.Stokes.Configuration.Cross.Matrix.Intrinsic.complexify_matrix
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.MarkedData.Timed.first_postnikov

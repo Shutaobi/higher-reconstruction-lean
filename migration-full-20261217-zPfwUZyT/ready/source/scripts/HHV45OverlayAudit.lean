@@ -1,0 +1,10 @@
+import HigherReconstruction.HHBCSourcePacked
+import HigherReconstruction.HHBCSourceLeibniz
+import HigherReconstruction.HHBCSourceArity
+import HigherReconstruction.LLSelected
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.adjacent_packed
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.source_binary_deconcat
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.ordered_eq_fixed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.actual_offRow
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.transfer

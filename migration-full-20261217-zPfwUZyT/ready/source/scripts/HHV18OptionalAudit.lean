@@ -1,0 +1,10 @@
+import HigherReconstruction.HHSemiConclusion
+import HigherReconstruction.HHSemiSimple
+
+#print axioms HigherReconstruction.HHSemi.approximation
+#print axioms HigherReconstruction.HHSemi.finite_left
+#print axioms HigherReconstruction.HHSemi.simple_right_ext
+#print axioms HigherReconstruction.HHSemi.simple_pair_hh
+#print axioms HigherReconstruction.HHSemi.orthogonal
+#print axioms HigherReconstruction.HHSemi.local_right_finite
+#print axioms HigherReconstruction.HHArityCone.eq42LinearNormal

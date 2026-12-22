@@ -1,0 +1,25 @@
+import HigherReconstruction.NBRoot
+import HigherReconstruction.NBVdB
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.exact_at
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.projective_retract
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.localized_projective
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.localized_finite
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.resolve
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.every_module
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.RegularAt
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.FreeOnRegular
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.Isolated
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.regular_of_free
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.regular_iff_free
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.support_singular
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.finite_iff_isolated
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.listed_change
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.finite_change
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.common_locus
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.scalar_bijective
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.rootCondition
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.residueFinite
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.FullPresentation
+#print axioms HigherReconstruction.FiniteQuotient.Recognition.model_from_full

@@ -1,0 +1,46 @@
+import HigherReconstruction.FWFinite
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.words
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.finite_words
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.path
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.path_nil
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.path_cons
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.layer
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.finite_layer
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.path_mem
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.vertex_mem
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.mono
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.extend
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.move
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.fix
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.inside
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.generate
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.preserves
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.exhaustive
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.Seq
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.previous
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.Gr
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.stay
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.rise
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.previous_stay
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.previous_rise
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.vertex
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.arrow
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.cls
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.vertex_cls
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.arrow_cls
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.Quadratic
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.pair
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.Quadratic.add
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.Quadratic.sub
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.Quadratic.lower
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.orthogonal
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.start
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.stop
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.leading
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.action
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.shorten
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.stable_arrow
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.bounded
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Length.finite

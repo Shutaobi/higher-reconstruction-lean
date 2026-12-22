@@ -1,0 +1,7 @@
+import HigherReconstruction.DiagonalBRTVCanonicalPrintedP0RawFoldIncClass31
+import HigherReconstruction.DiagonalBRTVCanonicalPrintedP0RawFoldRetClass31
+
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedP0RawIncCycle31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedP0RawRetCycle31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedP0RawFoldIncClass31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedP0RawFoldRetClass31

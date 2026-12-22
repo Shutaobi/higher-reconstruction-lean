@@ -1,0 +1,7 @@
+import HigherReconstruction.HHCellBothLayers
+import HigherReconstruction.HHPrimitiveBoth
+import HigherReconstruction.HHSemiConclusion
+
+#print axioms HigherReconstruction.HHPrimitive.StageData.both_from_cohomology
+#print axioms HigherReconstruction.HHPrimitive.StageData.both_from_Q
+#print axioms HigherReconstruction.HHSemi.simple_pair_hh

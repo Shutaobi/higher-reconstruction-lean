@@ -1,0 +1,43 @@
+import HigherReconstruction.LMOpened
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.cell
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.choose
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.Key
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.addr
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.put
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.read
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.read_put
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.put_basis
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.inc
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.g
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.diffAt
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.prodAt
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.raw
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.differential
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.product
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.supported
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.put_read
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.empty_path
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.head_atom
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.head
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.dg_curve
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.vector
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.placed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.flat
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Grid.row_flat
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.mixed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.read
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.id
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.same_leg
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.yoneda
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.yoneda_upper
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.yoneda_closed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.yoneda_keep
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.yoneda_flat
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.yoneda_tail
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.opened
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.tails
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.mark

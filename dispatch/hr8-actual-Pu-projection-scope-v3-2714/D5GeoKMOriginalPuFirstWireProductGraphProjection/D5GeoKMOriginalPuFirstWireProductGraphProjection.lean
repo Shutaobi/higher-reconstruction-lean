@@ -1,0 +1,14 @@
+import D5GeoKMOriginalPuFirstWireProductGraphProjectionCore
+import D5GeoKMOriginalPuFirstWireProductGraphProjectionKernel
+import D5GeoKMOriginalPuFirstWireProductGraphProjectionMk
+import D5GeoKMOriginalPuFirstWireProductGraphProjectionScalar
+
+/-! Canonical aggregation for native geometric consumers. No proof is replayed here. -/
+namespace HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth
+
+#print axioms originalPuFirstWireProductGraphProjection_surjective
+#print axioms originalPuFirstWireProductGraphProjection_kernel
+#print axioms originalPuFirstWireProductGraphProjection_mk
+#print axioms originalPuFirstWireProductGraphProjection_scalar
+
+end HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth

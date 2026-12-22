@@ -1,0 +1,29 @@
+import HigherReconstruction.HHBarCharLemma23
+import HigherReconstruction.HHBarCharFiberExp
+import HigherReconstruction.PeifferDetermination
+import HigherReconstruction.PeifferDeterminationIsolated
+import HigherReconstruction.PeifferNodeReconstruct
+import HigherReconstruction.PeifferNodeAuslander
+import HigherReconstruction.PeifferNodeEquation
+import HigherReconstruction.D5GeoNormal
+import HigherReconstruction.D5GeoFinite
+import HigherReconstruction.GKJet
+import HigherReconstruction.MoserAlgebraicCorollary
+import HigherReconstruction.ContactFormalNatural
+
+#print axioms HigherReconstruction.Characteristic.K.Axis.MatrixBar.lemma23
+#print axioms HigherReconstruction.Characteristic.DiagonalBar.Prism.fiber_exp
+#print axioms HigherReconstruction.PeifferBar.Adjoined.reconstruction
+#print axioms HigherReconstruction.PeifferBar.Adjoined.reconstruction_isolated
+#print axioms HigherReconstruction.PeifferBar.Adjoined.reconstruction_series
+#print axioms HigherReconstruction.ResidueDual.Node.node
+#print axioms HigherReconstruction.ResidueDual.Node.hypersurface
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.geometric_A₁
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Section.common_radical
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Section.finite_absolute
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Section.origin_support
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Weights.formal_criterion
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Extension.compare_formal
+#print axioms HigherReconstruction.Moser.InverseLimit.cyclic_equiv_from_formal_points
+#print axioms HigherReconstruction.ContactFormal.contact_endpoint
+#print axioms HigherReconstruction.ContactFormal.endAt_natural

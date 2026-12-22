@@ -1,0 +1,21 @@
+import HigherReconstruction.GZLiteralVertexClosure
+import HigherReconstruction.D5GeoCechPositiveCut
+import HigherReconstruction.DiagonalSelectedCOSBothContact
+import HigherReconstruction.KZOriginal
+import HigherReconstruction.HHBCMarkedUnary
+import HigherReconstruction.D5GeoCechTwicePositive
+import HigherReconstruction.OddRoofDRMixed
+import HigherReconstruction.OddRoofDRBlockSign
+import HigherReconstruction.HHBCMarkedUnitChoice
+
+#print axioms HigherReconstruction.PCDual.GZ.Literal.VertexClosure.actual_zero_h_kernel
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Cech.Time.positive_cycle_boundary
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.shared_unit_contact
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.left_column
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.right_column
+#print axioms HigherReconstruction.HHPrimitive.Anchor.MarkedUnary.coefficient_eq
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Cech.Time.twice_positive
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Mixed.assemble_core
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.BlockSign.term_tensor_reorder
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.BlockSign.term_weight_reorder
+#print axioms HigherReconstruction.HHPrimitive.Anchor.marked_choices_at

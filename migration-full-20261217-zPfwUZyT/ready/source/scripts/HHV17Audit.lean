@@ -1,0 +1,3 @@
+import HigherReconstruction.HHOppositeExt
+
+#print axioms HigherReconstruction.HHArityCone.Opposite.extOpposite

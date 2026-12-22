@@ -1,0 +1,84 @@
+import HigherReconstruction.DiagonalSupportChart
+noncomputable section
+namespace HigherReconstruction.Characteristic.K.Axis.MatrixBar
+open MvPowerSeries FormalDiagonalHessian FormalDiagonalSubstitution CompletedDiagonalOperators
+open CompletedDiagonalFormal CompletedDiagonalSpecialization
+open DiagonalWeights DiagonalCurved DiagonalRect DiagonalExterior ExteriorFiniteBasis
+open DiagonalMixed DiagonalScalar DiagonalTower DiagonalOrdinary
+open DiagonalRight DiagonalPhi DiagonalTensor DiagonalDGA DiagonalComparison
+  DiagonalClasses DiagonalEnd DiagonalResidue DiagonalAction
+open CompletedMixedCoordinates CorrectedCycleLifts CompletedDiagonalCliffordMap
+open CompletedDiagonalSymbol CompletedDiagonalEquiv EndDiagonalTwoSymbols CorrectedLiftProduct
+  KoszulExteriorCone DiagonalRegularCoefficients
+open BarTriangular BarCoderivation BarDesuspension HHBarMap
+open DiagonalBar (Frame)
+universe u v
+variable {k : Type u} {I : Type v} [Field k] [Fintype I] [DecidableEq I]
+    {b : I → P k I} {T : Finset I} {F : P k I} {p q : ℤ}
+set_option maxHeartbeats 1000000
+set_option synthInstance.maxHeartbeats 125000
+open FormalCoordinateErasure FormalSeriesPartial
+namespace FirstJet
+variable {m n : ℕ} {s : ℤ} {u v : End k I}
+local notation "Ef" => Point.E (omitted0 k T)
+local notation "em" => omitted0 k T
+open DiagonalBar (Co symbol)
+open DiagonalBar.Ordered (exacts insert_symbol homotopy_exact)
+variable [CharZero k] {x y : L k T} {r t : ℤ} {f : Co k (Index k T)}
+namespace Chart
+variable (C : Chart T b)
+variable {J₀ : Type v} [Fintype J₀] [DecidableEq J₀] {U : Finset J₀}
+open GeneratorAction Keller
+open Keller.Restriction
+universe c d
+variable {D₀ : Type c} [CategoryTheory.Category.{d} D₀] [CategoryTheory.Preadditive D₀]
+  {D : Triangles D₀} {X Y : D₀} {A : Ambient k D}
+  {b' : J₀ → P k J₀} (C' : Chart U b') (M : Restriction A b X) (N : Restriction A b' Y)
+  (hM : Keller46 M) (hN : Keller46 N)
+open DiagonalBar.Crossing.Two (Cocycle)
+set_option maxRecDepth 4500
+
+
+open PointRecovery PointRecovery.Morita DiagonalPowerBoxes Hyper
+open Characteristic.Upper (Endk Retract)
+universe w z
+variable {J : Type w} {J' : Type z} [Fintype J] [Fintype J']
+    {y w : J → I} {y' w' : J' → J₀} {a : Option I} {a' : Option J₀}
+    (B : Blocks T b y w) (B' : Blocks U b' y' w')
+
+
+
+
+variable (nF : PointRecovery.Corner.Normal a y w b)
+    (nG : PointRecovery.Corner.Normal a' y' w' b')
+    (δ : DiagonalScalars C' N C'.thick)
+set_option maxHeartbeats 1800000
+
+include nF nG hM hN in
+theorem proposition25_framed
+    (G : Route C.geometry C'.geometry)
+    (ρ : TwoRestriction C C.supported M (G.center ∘ δ.act)) :
+    Zigzag (B.ordinaryP C.ad (fun _ => false)).algebra
+      (B'.ordinaryP C'.ad (fun _ => false)).algebra :=
+  C.proposition25_supported C' M N hM hN B B' C.supported G nF nG δ ρ
+
+include nF nG hM hN in
+theorem proposition25_perfect
+    {E E' : Morita.Category.{u,max u v,(max u v)+1} k}
+    (sourceMF : Route C.geometry E)
+    (F₀ : Route E E')
+    (targetMF : Route C'.geometry E')
+    (ρ : TwoRestriction C C.supported M
+      (((sourceMF.trans F₀).trans targetMF.symm).center ∘ δ.act)) :
+    Zigzag (B.ordinaryP C.ad (fun _ => false)).algebra
+      (B'.ordinaryP C'.ad (fun _ => false)).algebra :=
+  C.proposition25_framed C' M N hM hN B B' nF nG δ
+    ((sourceMF.trans F₀).trans targetMF.symm) ρ
+
+#print axioms proposition25_framed
+#print axioms proposition25_perfect
+#check proposition25_perfect
+end Chart
+end FirstJet
+end HigherReconstruction.Characteristic.K.Axis.MatrixBar
+end

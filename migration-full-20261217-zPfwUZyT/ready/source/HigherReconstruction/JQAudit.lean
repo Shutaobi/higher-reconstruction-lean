@@ -1,0 +1,40 @@
+import HigherReconstruction.JQSection
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.vanishing
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.wt
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.hits
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.nonpos
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.projection
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.projected
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.projUnit
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.projGrade
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.pair
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.projBoundary
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.projPair
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.model
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.transition
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.unary_bijective
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.determines
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.atZero
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.marking
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.coordinates
+#print axioms HigherReconstruction.PeifferBar.NCCR.Bare.labelled
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.unaryZero
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.marking
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.bijective
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.transfer
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.read
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.forget
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.restore
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.equivalence
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.representative
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.representative_mem
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.coefficient
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.recovers
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.quotient
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.sectionMap
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.split
+#print axioms HigherReconstruction.PeifferBar.NCCR.Input.sectionUnit

@@ -1,0 +1,19 @@
+import HigherReconstruction.OddRoofDRTargetInvariant
+import HigherReconstruction.OddRoofDRCutRead
+import HigherReconstruction.OddRoofDRFiniteCoproduct
+import HigherReconstruction.OddRoofDRFixedRange
+import HigherReconstruction.LBLiteral
+import HigherReconstruction.OddRoofDROrbitSplit
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.mixed_invariant
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.term_reindex
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.weight_deconcatenate
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.read_join_left
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.read_join_right
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.deconcatenate_terms
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.sum_width_pieces
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.CutFactor.mixed_finite_coproduct
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.FixedRange.finite_core_read
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.FixedRange.finite_split_read
+#print axioms HigherReconstruction.ContactDescent.Small.SideData.ChosenContraction.actual_linked
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.OrbitSplit.orbit_deconcatenate

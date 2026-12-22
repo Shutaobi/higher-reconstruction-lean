@@ -1,0 +1,15 @@
+import HigherReconstruction.DiagonalNormalCutTaylor
+import HigherReconstruction.HHAngularTargetIso
+import HigherReconstruction.HHAngularGraphComparison
+import HigherReconstruction.OddRoofPolyCut
+import HigherReconstruction.OddRoofFlowContact
+import HigherReconstruction.PeifferAngularContact
+import HigherReconstruction.GZEndMarkedOrbit
+
+#print axioms HigherReconstruction.ContactFormal.NormalizedBar.Resolution.Graded.Cut.tail_quasi
+#print axioms HigherReconstruction.ContactFormal.HKR.CF.Array.signedIso_diff
+#print axioms HigherReconstruction.OddRoof.DiscChart.Weight.CellLink.cutEquiv
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LinearRoof.graph_read_contact
+#print axioms HigherReconstruction.PeifferBar.Adjoined.homogeneous_marked_original_orbit
+
+#print axioms HigherReconstruction.ContactFormal.HKR.CF.Laurent.Angle.Program.contact

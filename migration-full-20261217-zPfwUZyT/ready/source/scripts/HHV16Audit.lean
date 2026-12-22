@@ -1,0 +1,5 @@
+import HigherReconstruction.HHLinearEvaluation
+
+#print axioms HigherReconstruction.HHArityCone.eq42Linear
+#print axioms HigherReconstruction.HHArityCone.eq42_finite
+#print axioms HigherReconstruction.HHArityCone.eq42_finrank

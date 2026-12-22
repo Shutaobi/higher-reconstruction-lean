@@ -1,0 +1,15 @@
+import HigherReconstruction.KUSigned
+import HigherReconstruction.KVSplit
+import HigherReconstruction.HHBCChosenGood
+import HigherReconstruction.D5GeoCechRingCut
+import HigherReconstruction.KWAudit
+import HigherReconstruction.DiagonalSelectedLiteralRoofContact
+import HigherReconstruction.SelectedNativeRoofAcceptance
+
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.SignedRetract.corrected
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.ChosenGenerator.matrix_hulls
+#print axioms HigherReconstruction.ContactDescent.Small.SideData.ChosenContraction.good
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Cech.Time.marked_cut_ring
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.literal_roof_contact
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.original_native_acceptance
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.ChosenGenerator.active_hulls

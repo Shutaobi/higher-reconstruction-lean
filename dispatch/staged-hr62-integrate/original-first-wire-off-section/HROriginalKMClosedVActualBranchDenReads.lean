@@ -1,0 +1,78 @@
+import HROriginalKMClosedVOriginalAxisDenTable
+import HROriginalKMClosedVActualReducedBranchReads
+import HROriginalKMClosedVActualLongPairLocalization
+
+/-! On the actual polynomial branch maps, every original closed
+fibre chart denominator reads its exact polynomial, including
+the sixth's true v⁶ cut. -/
+noncomputable section
+namespace HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.HROriginalKMClosedVSpecialization
+open GenericDoubleRoot Weyl Singular
+open HROriginalChartFieldFibre HROriginalSecondChartOriginalSurface HROriginalKMOriginalFieldFibrePairs
+open HROriginalKMSixChartActualPrincipalRings
+universe u
+variable (K : Type u) [Field K] [CharZero K] (c i : K) (hi : i ^ 2 = -1)
+
+theorem closedVActualAnyDen_read (r : Fin 5) (b : Option (Fin 5)) :
+    originalSixFieldPairFstDen K c i hi (residue c) (some r) b =
+      closedVActualPolynomialRead K c i hi r
+        (closedVPivotSpecialize K r (originalSixPairFstDen K (some r) b)) := by
+  let E := closedVActualFibreEquiv K c i hi r
+  have h : E (originalSixFieldPairFstDen K c i hi (residue c) (some r) b) = closedVHypersurfaceRead K r
+      (closedVPivotSpecialize K r (originalSixPairFstDen K (some r) b)) :=
+    closedVActualFibreEquiv_read K c i hi r _
+  exact E.injective (h.trans (closedVActualPolynomialRead_equiv K c i hi r _).symm)
+
+theorem closedVActualLeftBranch_den (j : Fin 4) (b : Option (Fin 5)) :
+    closedVActualLeftBranch K c i hi j (originalSixFieldPairFstDen K c i hi (residue c) (some j.castSucc) b) =
+      if b=some j.castSucc then 1 else if b=some j.succ then Polynomial.X else 0 := by
+  rw [closedVActualAnyDen_read]
+  have h := closedVActualBranchRead_poly K c i hi j.castSucc
+    (closedVAxisRead K false 0) (closedVLeftAxis_kills K j)
+    (closedVPivotSpecialize K j.castSucc (originalSixPairFstDen K (some j.castSucc) b))
+  change closedVActualLeftBranch K c i hi j (closedVActualPolynomialRead K c i hi j.castSucc
+    (closedVPivotSpecialize K j.castSucc (originalSixPairFstDen K (some j.castSucc) b))) = _ at h
+  rw [h]
+  cases b with
+  | none => exact closedVAxis_sixthDen_zero K j.castSucc false
+  | some s =>
+    rw [show originalSixPairFstDen K (some j.castSucc) (some s) = _ from rfl, closedVAxisOriginalDen_table]
+    have hm : (j.castSucc = s) ↔ (some s = some j.castSucc) := Option.some_injective _ |>.eq_iff.symm.trans eq_comm
+    have hn : (j.castSucc.val+1=s.val) ↔ (some s=some j.succ) := by
+      constructor
+      · intro h
+        exact congrArg some (Fin.ext h).symm
+      · intro h
+        exact (congrArg Fin.val (Option.some.inj h)).symm
+    rw [hm]
+    simp only [Bool.false_eq_true, if_false, hn]
+
+theorem closedVActualRightBranch_den (j : Fin 4) (b : Option (Fin 5)) :
+    closedVActualRightBranch K c i hi j (originalSixFieldPairFstDen K c i hi (residue c) (some j.succ) b) =
+      if b=some j.succ then 1 else if b=some j.castSucc then Polynomial.X else 0 := by
+  rw [closedVActualAnyDen_read]
+  have h := closedVActualBranchRead_poly K c i hi j.succ
+    (closedVAxisRead K true 0) (closedVRightAxis_kills K j)
+    (closedVPivotSpecialize K j.succ (originalSixPairFstDen K (some j.succ) b))
+  change closedVActualRightBranch K c i hi j (closedVActualPolynomialRead K c i hi j.succ
+    (closedVPivotSpecialize K j.succ (originalSixPairFstDen K (some j.succ) b))) = _ at h
+  rw [h]
+  cases b with
+  | none => exact closedVAxis_sixthDen_zero K j.succ true
+  | some s =>
+    rw [show originalSixPairFstDen K (some j.succ) (some s) = _ from rfl, closedVAxisOriginalDen_table]
+    have hm : (j.succ = s) ↔ (some s = some j.succ) := by simp only [Option.some.injEq, eq_comm]
+    have hn : (s.val+1=j.succ.val) ↔ (some s=some j.castSucc) := by
+      simp only [Option.some.injEq]
+      constructor
+      · intro h
+        exact Fin.ext (by change s.val=j.val; change s.val+1=j.val+1 at h; omega)
+      · rintro rfl
+        rfl
+    rw [hm]
+    simp only [if_true, hn]
+
+#print axioms closedVActualAnyDen_read
+#print axioms closedVActualLeftBranch_den
+#print axioms closedVActualRightBranch_den
+end HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.HROriginalKMClosedVSpecialization

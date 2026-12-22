@@ -1,0 +1,13 @@
+import HigherReconstruction.OddRoofDRRelativeCore
+import HigherReconstruction.LCOriginal
+import HigherReconstruction.OddRoofDRTargetUnary
+import HigherReconstruction.OddRoofDRSourceQuotient
+import HigherReconstruction.OddRoofDRSourceInsertion
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.RelativeCore.relative_zero
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.selected_pair
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetUnary.target_at_pure
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.SourceQuotient.coinvariant_representative
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.SourceQuotient.invariant_factorial
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.onGrade_letter
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.Q₂_at

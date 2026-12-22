@@ -1,0 +1,11 @@
+import D5GeoKMOriginalFirstWireReciprocalActualRawQuotientSquareForward
+import D5GeoKMOriginalFirstWireReciprocalActualRawQuotientSquareBackward
+
+/-! Original reciprocal comparison, assembled from the strict pointwise,
+forward and backward certificates. -/
+namespace HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth
+
+#print axioms originalFirstWireReciprocal_actual_raw_quotient_square
+#print axioms originalFirstWireReciprocal_actual_raw_quotient_square_symm
+
+end HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth

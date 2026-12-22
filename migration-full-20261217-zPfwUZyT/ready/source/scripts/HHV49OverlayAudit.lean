@@ -1,0 +1,34 @@
+import HigherReconstruction.OddRoofDRTaylorActualCore
+import HigherReconstruction.OddRoofDRTaylorTargetCut
+import HigherReconstruction.OddRoofDRTargetMixedSquare
+import HigherReconstruction.OddRoofDRTargetJacobiFixed
+import HigherReconstruction.HHBCSourceCanonicalPreCut
+import HigherReconstruction.HHBCSourceCanonicalSeam
+import HigherReconstruction.HHBCSourceGlobal
+import HigherReconstruction.HHBCSelectedTaylorChain
+import HigherReconstruction.LQProof
+import HigherReconstruction.LPPair
+import HigherReconstruction.DiagonalSelectedTwWhole
+import HigherReconstruction.DiagonalSelectedTwContact
+import HigherReconstruction.HRFormsMixed
+import HigherReconstruction.HRFormsTower
+import HigherReconstruction.D5GeoCompletedChartRead
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorActualCore.actual_at_least_two
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorActualCore.actual_empty
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorActualCore.actual_unary
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorTargetCut.cut_target
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.canonical_source_pre_cut
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.fixed_core_unary_binary
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.pair
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.actual_hulls
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.same_twist_contact
+#print axioms HigherReconstruction.HRForms.signed_d
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.readCut_restriction
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.source_flexible_cut
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.fixed_binary_binary
+#print axioms HigherReconstruction.HRForms.Row.complete_d
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.cut_source
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorDefect.actual_chain
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.selected_chain
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.signed_taylor

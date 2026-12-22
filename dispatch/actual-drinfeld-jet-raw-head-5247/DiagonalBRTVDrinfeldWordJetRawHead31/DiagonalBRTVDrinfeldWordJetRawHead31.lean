@@ -1,0 +1,49 @@
+import HigherReconstruction.DiagonalBRTVDrinfeldLiteralRawWordCarrierRead31
+
+/-! The literal graded action of a source arrow on a raw block: it changes
+only the first Hom and acts by the actual source dg multiplication there. -/
+noncomputable section
+namespace HigherReconstruction.PointRecovery.Morita.Table.ExactDrinfeldFreeModel31
+open scoped DirectSum TensorProduct Classical
+universe u
+variable {k : Type u} [Field k] {X : Type (u+1)}
+variable {L : Table.{u,u+1,u+1} k X} {Acy : X → Prop}
+
+def jetRawPureHead31 (n : ℕ) (A B : X) (q : ℤ) (i : literalRawStepIdx31 Acy)
+    (y : (literalRawBlock31 L Acy n A i.1.val i.2).V) :
+    (L.hom i.1.val B).X (q+1-i.2) →ₗ[k] (literalRawBlock31 L Acy (n+1) A B q).V :=
+  (DirectSum.lof k (literalRawStepIdx31 Acy) (literalRawBlockCell31 L Acy n A B q) i).comp
+    ((TensorProduct.mk k _ _).flip y)
+
+theorem jetRawPureHead_read31 (n : ℕ) (A B : X) (q : ℤ) (i : literalRawStepIdx31 Acy)
+    (x : (L.hom i.1.val B).X (q+1-i.2)) (y : (literalRawBlock31 L Acy n A i.1.val i.2).V) :
+    jetRawPureHead31 n A B q i y x = literalRawBlockPureIn31 n A B q i x y := rfl
+
+def jetRawHeadCell31 {B C : X} {p q m : ℤ} (e : p+q=m) (n : ℕ) (A : X)
+    (i : literalRawStepIdx31 Acy) (f : (L.hom B C).X p) :
+    literalRawBlockCell31 L Acy n A B q i →ₗ[k] literalRawBlockCell31 L Acy n A C m i :=
+  TensorProduct.map (L.m (show p+(q+1-i.2)=m+1-i.2 by omega) f) LinearMap.id
+
+def jetRawHeadBlock31 {B C : X} {p q m : ℤ} (e : p+q=m) (A : X) (f : (L.hom B C).X p) :
+    (n : ℕ) → (literalRawBlock31 L Acy n A B q).V →ₗ[k] (literalRawBlock31 L Acy n A C m).V
+  | 0 => L.m e f
+  | n+1 => DirectSum.toModule k (literalRawStepIdx31 Acy) _
+      (fun i => (DirectSum.lof k (literalRawStepIdx31 Acy) (literalRawBlockCell31 L Acy n A C m) i).comp
+        (jetRawHeadCell31 e n A i f))
+
+theorem jetRawHeadBlock_pure31 {B C : X} {p q m : ℤ} (e : p+q=m)
+    (n : ℕ) (A : X) (i : literalRawStepIdx31 Acy) (f : (L.hom B C).X p)
+    (x : (L.hom i.1.val B).X (q+1-i.2)) (y : (literalRawBlock31 L Acy n A i.1.val i.2).V) :
+    jetRawHeadBlock31 e A f (n+1) (literalRawBlockPureIn31 n A B q i x y) =
+      literalRawBlockPureIn31 n A C m i (L.m (show p+(q+1-i.2)=m+1-i.2 by omega) f x) y := by
+  rw [literalRawBlockPureIn31,jetRawHeadBlock31,DirectSum.toModule_lof]
+  simp only [LinearMap.comp_apply,jetRawHeadCell31,TensorProduct.map_tmul,LinearMap.id_apply,
+    literalRawBlockPureIn31]
+
+#print axioms jetRawPureHead31
+#print axioms jetRawPureHead_read31
+#print axioms jetRawHeadCell31
+#print axioms jetRawHeadBlock31
+#print axioms jetRawHeadBlock_pure31
+end HigherReconstruction.PointRecovery.Morita.Table.ExactDrinfeldFreeModel31
+end

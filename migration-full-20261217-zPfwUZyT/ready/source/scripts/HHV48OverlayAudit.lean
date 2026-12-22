@@ -1,0 +1,17 @@
+import HigherReconstruction.HHBCSourceCalibration
+import HigherReconstruction.HHBCSourceInterior
+import HigherReconstruction.OddRoofDRTaylorFixedSplit
+import HigherReconstruction.OddRoofDRTaylorCanonicalCut
+import HigherReconstruction.OddRoofDRCoreInjective
+import HigherReconstruction.DiagonalSelectedTwSource
+import HigherReconstruction.LNReturn
+import HigherReconstruction.HRFormsWindow
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.fixed_core_equation
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.interior_seam_sum
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.core_injective
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.source_marks
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.slot_return
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.cut_congr
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorFixedSplit.normalized_split_read
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorCanonicalCut.deconcat

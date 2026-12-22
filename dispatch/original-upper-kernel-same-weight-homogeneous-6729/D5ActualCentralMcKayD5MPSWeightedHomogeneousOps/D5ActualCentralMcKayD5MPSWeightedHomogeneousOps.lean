@@ -1,0 +1,48 @@
+import Mathlib.RingTheory.MvPowerSeries.Order
+
+/-! Elementary homogeneous power-series operations, used below on
+the actual lower and upper axes with their precise weights. -/
+namespace HigherReconstruction.D5Contact.Formal.Geometry.Affine.HROriginalKMTargetCentralEquation
+universe u v
+variable (K : Type u) [Field K] {σ : Type v}
+
+theorem originalD5MPS_monomial_weightedHomogeneous (w : σ → ℕ) (d : σ →₀ ℕ) (a : K) :
+    MvPowerSeries.IsWeightedHomogeneous w (MvPowerSeries.monomial d a) (Finsupp.weight w d) := by
+  intro e he
+  exact congrArg (fun d : σ →₀ ℕ => Finsupp.weight w d)
+    (MvPowerSeries.eq_of_coeff_monomial_ne_zero he)
+
+theorem originalD5MPS_X_weightedHomogeneous (w : σ → ℕ) (j : σ) :
+    MvPowerSeries.IsWeightedHomogeneous w (MvPowerSeries.X j : MvPowerSeries σ K) (w j) := by
+  simpa only [Finsupp.weight_single, one_smul] using
+    originalD5MPS_monomial_weightedHomogeneous K w (Finsupp.single j 1) (1 : K)
+
+theorem originalD5MPS_C_weightedHomogeneous (w : σ → ℕ) (a : K) :
+    MvPowerSeries.IsWeightedHomogeneous w (MvPowerSeries.C a : MvPowerSeries σ K) 0 := by
+  simpa only [map_zero, MvPowerSeries.monomial_zero_eq_C_apply] using
+    originalD5MPS_monomial_weightedHomogeneous K w (0 : σ →₀ ℕ) a
+
+theorem originalD5MPS_pow_weightedHomogeneous (w : σ → ℕ) {f : MvPowerSeries σ K}
+    {k : ℕ} (h : MvPowerSeries.IsWeightedHomogeneous w f k) (n : ℕ) :
+    MvPowerSeries.IsWeightedHomogeneous w (f ^ n) (n * k) := by
+  induction n with
+  | zero =>
+    simpa only [pow_zero, Nat.zero_mul, map_zero, MvPowerSeries.monomial_zero_one] using
+      originalD5MPS_monomial_weightedHomogeneous K w (0 : σ →₀ ℕ) (1 : K)
+  | succ n ih =>
+    rw [pow_succ, Nat.succ_mul]
+    exact ih.mul h
+
+theorem originalD5MPS_neg_weightedHomogeneous (w : σ → ℕ) {f : MvPowerSeries σ K}
+    {k : ℕ} (h : MvPowerSeries.IsWeightedHomogeneous w f k) :
+    MvPowerSeries.IsWeightedHomogeneous w (-f) k := by
+  intro e he
+  apply h
+  intro hz
+  exact he (by rw [map_neg, hz, neg_zero])
+
+#print axioms originalD5MPS_X_weightedHomogeneous
+#print axioms originalD5MPS_C_weightedHomogeneous
+#print axioms originalD5MPS_pow_weightedHomogeneous
+#print axioms originalD5MPS_neg_weightedHomogeneous
+end HigherReconstruction.D5Contact.Formal.Geometry.Affine.HROriginalKMTargetCentralEquation

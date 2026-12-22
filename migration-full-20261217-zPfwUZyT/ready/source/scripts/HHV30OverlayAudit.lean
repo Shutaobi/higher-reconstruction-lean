@@ -1,0 +1,23 @@
+import HigherReconstruction.PeifferJetTransfer
+import HigherReconstruction.PeifferJetLabels
+import HigherReconstruction.DiagonalBRTVCut
+import HigherReconstruction.DiagonalBRTVCited
+import HigherReconstruction.PeifferCountTerminal
+import HigherReconstruction.D5GeoMarkedApplication
+import HigherReconstruction.HHBarAngularRoute
+import HigherReconstruction.HIOrdinary
+import HigherReconstruction.ContactNormalizedBarUnitBoundary
+import HigherReconstruction.ContactOddLaurentRestriction
+import HigherReconstruction.ContactGraphNetwork
+
+#print axioms HigherReconstruction.ContactDescent.transfer
+#print axioms HigherReconstruction.ContactDescent.Disk.descend_labels
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.recover_brtv_full
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.recover_cited_full
+#print axioms HigherReconstruction.ResidueDual.Node.Chart.Equation.reduce_equation
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.graded_families
+#print axioms HigherReconstruction.Characteristic.K.HExt.Unary.Monomial.Graph.Angular.Spec.adjusted_odd
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.GeometryMap.Reduction.ordinary_surface
+#print axioms HigherReconstruction.ContactFormal.NormalizedBar.boundary_unit
+#print axioms HigherReconstruction.ContactFormal.OddLaurent.restriction_chain
+#print axioms HigherReconstruction.ContactFormal.GraphEdge.weighted_network_commutes

@@ -1,0 +1,44 @@
+import HigherReconstruction.KCMove
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.weight
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read_surj
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read_zero
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read_eq
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read_mul
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.contractible
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.passX
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.passY
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read_X
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.read_Y
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.commute
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.lift_of_commute
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.commutes
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.characterized
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.square_read
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.onto_src
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.fill_corner
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.fill
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.jointly
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.src_equiv
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.tgt_equiv
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.inside
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.outside
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.cross
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.cross_H
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.lift
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.lift_read
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.back
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.back_read
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.contraction
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.across
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.across_H
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.path
+#print axioms HigherReconstruction.Periodic.Cat.DG.Interval.path_H
+#print axioms HigherReconstruction.Periodic.Cat.Iso.transport_comp
+#print axioms HigherReconstruction.Periodic.Cat.DG.Presentation.move
+#print axioms HigherReconstruction.Periodic.Cat.DG.Presentation.move_arrow
+#print axioms HigherReconstruction.Periodic.Cat.DG.Presentation.move_source
+#print axioms HigherReconstruction.Periodic.Cat.DG.Presentation.move_target
+#print axioms HigherReconstruction.Periodic.Cat.DG.Presentation.move_action

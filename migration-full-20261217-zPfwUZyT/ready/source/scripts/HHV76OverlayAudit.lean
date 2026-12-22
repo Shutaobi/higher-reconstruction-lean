@@ -1,0 +1,9 @@
+import HigherReconstruction.D5GeoCompletedChartChartInput
+import HigherReconstruction.HRFormsVertexExtension
+
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.original_charts
+#print axioms HigherReconstruction.HRForms.HornCore.edge_eq
+#print axioms HigherReconstruction.HRForms.HornCore.natural_extend
+#print axioms HigherReconstruction.HRForms.HornCore.at_point
+#print axioms HigherReconstruction.HRForms.HornCore.determined
+#print axioms HigherReconstruction.HRForms.HornCore.extension_iff

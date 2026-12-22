@@ -1,0 +1,12 @@
+import HigherReconstruction.OddRoofDRTargetFixedCut
+import HigherReconstruction.OddRoofDRTaylorParity
+import HigherReconstruction.HRFormsGrade
+import HigherReconstruction.LMOpened
+import HigherReconstruction.DiagonalSelectedTwRepresents
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.unaryFixed_deconcat
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.binaryFixed_deconcat
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TaylorParity.mixed_parity
+#print axioms HigherReconstruction.HRForms.pullPiece_d
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Whole.same_leg
+#print axioms HigherReconstruction.PointRecovery.Morita.Table.Suffix.Frame.represents

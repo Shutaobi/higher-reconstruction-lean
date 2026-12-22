@@ -1,0 +1,15 @@
+import HigherReconstruction.HHBCSourceDescent
+import HigherReconstruction.OddRoofDRFixedRangeRead
+import HigherReconstruction.D5GeoCompletedChartTwice
+import HigherReconstruction.D5GeoCompletedChartQuotient
+import HigherReconstruction.HRFormsSelected
+import HigherReconstruction.HRFormsBinary
+import HigherReconstruction.DiagonalSelectedTwAdjust
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.fixed_binary_deconcat
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.completedCut_restriction
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Cech.Time.ChartTerm.quotient_natural
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.row_pull
+#print axioms HigherReconstruction.HRForms.binary_d
+#print axioms HigherReconstruction.PointRecovery.Morita.Table.Suffix.Frame.adjust
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.FixedRange.canonical_component_half_post

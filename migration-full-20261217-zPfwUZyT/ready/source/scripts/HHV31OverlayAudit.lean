@@ -1,0 +1,15 @@
+import HigherReconstruction.ContactBarLaurentPalette
+import HigherReconstruction.DiagonalSignedMono
+import HigherReconstruction.IDAudit
+import HigherReconstruction.OddRoofDescent
+import HigherReconstruction.PCBarOuterRightLaws
+import HigherReconstruction.D5GeoKernelDuality
+import HigherReconstruction.HHBarSmithSourceGraph
+
+#print axioms HigherReconstruction.ContactFormal.NormalizedBar.actual_laurent_test
+#print axioms HigherReconstruction.Characteristic.DiagonalBar.Paint.Signed.exact_symbol
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.MarkedData.third_with_label
+#print axioms HigherReconstruction.PCTensor.Words.right_comp
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.BarRead.duality
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.graph_from_path
+#print axioms HigherReconstruction.Characteristic.K.HExt.Unary.Monomial.Graph.SourceData.through_adic

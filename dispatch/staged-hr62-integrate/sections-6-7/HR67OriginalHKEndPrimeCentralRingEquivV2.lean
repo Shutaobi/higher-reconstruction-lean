@@ -1,0 +1,68 @@
+import HigherReconstruction.HR67CentralModuleLocalizationNativeRingEquiv
+import HigherReconstruction.HR67OriginalHKEndPrimeAction
+import HigherReconstruction.HR67OriginalHKEndPrimeIsLocalizedModule
+
+/-! # The genuine central localization of the original NCCR candidate
+
+The same underlying localization map and its same multiplicative
+numerator action are used; the free projector remains the original one.
+Nothing here establishes a local global-dimension equality.
+-/
+
+namespace HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.Four.Evidence
+
+open CentralModuleLocalization D5Contact.Formal.Geometry FiniteQuotient IsLocalRing
+  ResidueDual.Node.Chart
+
+variable {I k R M : Type} [Field k] [CommRing R] [Algebra k R]
+  [AddCommGroup M] [Module R M] [Fintype I] [IsLocalRing R] [IsDomain R]
+  {E : Equation k I R}
+
+noncomputable def actualOriginalCentralEndRingEquiv (X : Evidence E M) (p : Ideal R) [p.IsPrime] :
+    LocalizedModule p.primeCompl (Module.End R (R × M)) ≃+*
+      Module.End (Localization p.primeCompl) (LocalizedModule p.primeCompl (R × M)) := by
+  let F : Module.End R (R × M) →ₗ[R]
+      Module.End (Localization p.primeCompl) (LocalizedModule p.primeCompl (R × M)) :=
+    LocalizedModule.map (M := R × M) (N := R × M) p.primeCompl
+  letI : IsLocalizedModule p.primeCompl F := X.actualOriginalEndIsLocalizedModule p
+  exact nativeRingEquiv p.primeCompl F
+    (fun a b => map_mul (actualEndPrimeMap (M := M) p) a b)
+
+theorem actualOriginalCentralEndRingEquiv_mk_one (X : Evidence E M) (p : Ideal R) [p.IsPrime]
+    (a : Module.End R (R × M)) :
+    X.actualOriginalCentralEndRingEquiv p (LocalizedModule.mk a (1 : p.primeCompl)) =
+      actualEndPrimeMap p a := by
+  let F : Module.End R (R × M) →ₗ[R]
+      Module.End (Localization p.primeCompl) (LocalizedModule p.primeCompl (R × M)) :=
+    LocalizedModule.map (M := R × M) (N := R × M) p.primeCompl
+  letI : IsLocalizedModule p.primeCompl F := X.actualOriginalEndIsLocalizedModule p
+  exact nativeRingEquiv_mk_one p.primeCompl F
+    (fun x y => map_mul (actualEndPrimeMap (M := M) p) x y) a
+
+theorem actualOriginalCentralEndRingEquiv_clear (X : Evidence E M) (p : Ideal R) [p.IsPrime]
+    (a : Module.End R (R × M)) (s : p.primeCompl) :
+    (s : R) • X.actualOriginalCentralEndRingEquiv p (LocalizedModule.mk a s) =
+      actualEndPrimeMap p a := by
+  let F : Module.End R (R × M) →ₗ[R]
+      Module.End (Localization p.primeCompl) (LocalizedModule p.primeCompl (R × M)) :=
+    LocalizedModule.map (M := R × M) (N := R × M) p.primeCompl
+  letI : IsLocalizedModule p.primeCompl F := X.actualOriginalEndIsLocalizedModule p
+  exact nativeRingEquiv_clear p.primeCompl F
+    (fun x y => map_mul (actualEndPrimeMap (M := M) p) x y) a s
+
+theorem actualOriginalCentralEndRingEquiv_free_mk (X : Evidence E M) (p : Ideal R) [p.IsPrime]
+    (x : R × M) (s : p.primeCompl) :
+    X.actualOriginalCentralEndRingEquiv p
+      (LocalizedModule.mk (Standard.C R M).e (1 : p.primeCompl)) (LocalizedModule.mk x s) =
+      LocalizedModule.mk (x.1, (0 : M)) s := by
+  calc
+    _ = actualEndPrimeMap p (Standard.C R M).e (LocalizedModule.mk x s) :=
+      LinearMap.congr_fun (X.actualOriginalCentralEndRingEquiv_mk_one p (Standard.C R M).e) _
+    _ = _ := actualEndPrimeMap_originalFree_mk p x s
+
+#print axioms actualOriginalCentralEndRingEquiv
+#print axioms actualOriginalCentralEndRingEquiv_mk_one
+#print axioms actualOriginalCentralEndRingEquiv_clear
+#print axioms actualOriginalCentralEndRingEquiv_free_mk
+
+end HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.Four.Evidence

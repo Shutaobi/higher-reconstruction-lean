@@ -1,0 +1,41 @@
+import HigherReconstruction.FONil
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.Halt
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.halted
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.add
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.mul
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.follow
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.wait
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at_end
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.by_source
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at0
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at1
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at2
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at3
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at4
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.Centered
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.centered
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.P
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.M
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.nilP
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.nilM
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.fork_cube
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.alternating
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.fork
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.mate
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.mate'
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.Loops
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.zero_loops
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.loopsP
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.loopsM
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.loops
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.loop_halt
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.at_fork
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.from_vertex
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.word
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.tip
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.chain
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.vertex
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.halt
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Vanish.nilpotent

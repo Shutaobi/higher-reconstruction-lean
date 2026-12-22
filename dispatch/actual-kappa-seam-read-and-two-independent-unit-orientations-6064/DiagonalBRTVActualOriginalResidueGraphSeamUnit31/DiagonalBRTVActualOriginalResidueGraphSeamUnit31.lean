@@ -1,0 +1,7 @@
+import HigherReconstruction.DiagonalBRTVActualOriginalResidueGraphSeamSourceUnit31
+import HigherReconstruction.DiagonalBRTVActualOriginalResidueGraphSeamTargetUnit31
+
+/-! Compatibility import for the exact same two independently
+checked original graph seam orientations. -/
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.originalResidueGraph_seam_after_source31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.originalResidueGraph_target_after_seam31

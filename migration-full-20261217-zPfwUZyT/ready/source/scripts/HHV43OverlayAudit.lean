@@ -1,0 +1,11 @@
+import HigherReconstruction.OddRoofDRTargetCoUnary
+import HigherReconstruction.HHBCSourceFixed
+import HigherReconstruction.LHFinal
+import HigherReconstruction.D5GeoSameCentralArc
+import HigherReconstruction.DiagonalSelectedTwShiftSign
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetCoUnary.target_unary_deconcat
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.fixed_normalized
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.selected_local
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.residue_parameter
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.shift_operation_sign

@@ -1,0 +1,5 @@
+import HigherReconstruction.DiagonalBRTVCanonicalPrintedP0TauIncForwardSquare31
+import HigherReconstruction.DiagonalBRTVCanonicalPrintedP0TauRetForwardSquare31
+
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedTauP0IncForwardSquare31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalPrintedTauP0RetForwardSquare31

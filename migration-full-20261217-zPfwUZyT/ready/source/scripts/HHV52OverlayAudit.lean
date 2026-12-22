@@ -1,0 +1,30 @@
+import HigherReconstruction.OddRoofDRFixedSumTensorReads
+import HigherReconstruction.OddRoofDRFixedSumUnaryBoundary
+import HigherReconstruction.HRFormsFinitePair
+import HigherReconstruction.HRFormsProfiles
+import HigherReconstruction.HRFormsActualPair
+import HigherReconstruction.HRFormsProfileMap
+import HigherReconstruction.HRFormsTotal
+import HigherReconstruction.HHBCKQuasi
+import HigherReconstruction.MCAssemble
+import HigherReconstruction.DiagonalSelectedTwOriginal
+import HigherReconstruction.D5GeoCompletedChartMarked
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.pairProjection_tensorMap
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.polyPair
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.normalizedPair
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.profiles_complete
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.onH_homotopic
+#print axioms HigherReconstruction.HHBarMap.LiteralK.augmentation_quasi
+#print axioms HigherReconstruction.ContactDescent.Small.KoszulChoice.Operator.signed_operator
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.original_conditions
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.original_cover
+#print axioms HigherReconstruction.HRForms.Pair.pure_combined
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.poly_cut_pure
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.normalized_cut_pure
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.profile_at
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.profile_pull
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.total_degree
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.total_pull
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.total_depth
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.unary_boundary_projected

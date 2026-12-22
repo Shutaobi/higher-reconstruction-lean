@@ -1,0 +1,41 @@
+import HigherReconstruction.GBSandwich
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Rows
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Op
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.rowSrc
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.mask
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.mask_apply
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.actU
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.actV'
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.actP
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.actQ'
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.seed
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.orthogonal
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.start
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.stop
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.vanish
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.viaMinus
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.viaPlus
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.strand₁
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.strand₂
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.strand₃
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.strand₄
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.returnSrc
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.plusSrc
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.Arms.minusSrc
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.encode
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.expand
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.unit
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.regular
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.vertex_left
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.arrow_U
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.arrow_V
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.arrow_P
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.arrow_Q
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.injective
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.surjective
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.coordinates
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.eleven
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.eleven_span
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.Deleted.forty_nine

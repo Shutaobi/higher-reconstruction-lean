@@ -1,0 +1,80 @@
+import HigherReconstruction.DiagonalBRTVNativeWordLengthReduction31
+import HigherReconstruction.DiagonalBRTVNativePerfectConeTraceComp31
+import HigherReconstruction.DiagonalBRTVNativeWordDropHeadTrace31
+
+/-! Retain the concrete trace when the exact same word-window induction composes s and t. -/
+noncomputable section
+namespace HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.BoundedQuotient
+open BoundedCoh CategoryTheory
+universe u
+variable (k : Type u) [Field k] {R : Type u} [CommRing R] [Algebra k R]
+local notation "K" => nativePerfectK31 R
+
+private theorem nativeTraceZeroPostWord_id31 (A B : BoundedCoh R) (p : ℤ) (x : Word k K A B p) :
+    nativeZeroPostWord31 k K (ofChain (A:=B) (B:=B) (𝟙 B)).val p x = x :=
+  coneWordComp31_id_left k K (add_zero p) x
+
+private theorem nativeTraceZeroPostWord_comp31 (A B C E : BoundedCoh R)
+    (s : B ⟶ C) (t : C ⟶ E) (p : ℤ) (x : Word k K A B p) :
+    nativeZeroPostWord31 k K (ofChain (A:=B) (B:=E) (s ≫ t)).val p x =
+      nativeZeroPostWord31 k K (ofChain (A:=C) (B:=E) t).val p
+        (nativeZeroPostWord31 k K (ofChain (A:=B) (B:=C) s).val p x) := by
+  let s₀ := (ofChain (A:=B) (B:=C) s).val
+  let t₀ := (ofChain (A:=C) (B:=E) t).val
+  have hst : (ofChain (A:=B) (B:=E) (s ≫ t)).val = compose t₀ s₀ :=
+    ofChain_comp t s
+  rw [hst]
+  have h := coneWordComp31_assoc k K (add_zero (0:ℤ)) (add_zero p) (add_zero p) (add_zero p)
+    (zeroWord k K t₀) (zeroWord k K s₀) x
+  rw [coneWordComp31_zeroWords,nativeHeadRegrade_self31] at h
+  exact h
+
+theorem nativeWordWindow_reduceTrace31 (A : BoundedCoh R) (q : ℤ) (n : ℕ) :
+    ∀ (B : BoundedCoh R) (x : Word k K A B (q+1)),
+      x ∈ nativeWordWindow31 k K A B (q+1) n →
+      wordD31 k K (q+1) x ∈ nativeWordWindow31 k K A B ((q+1)+1) 0 →
+      ∃ (C : BoundedCoh R) (s : B ⟶ C),
+        NativePerfectConeTrace31 R s ∧
+        ∃ (z : (block k K A 0 C (q+1) : Type (u+1))) (u : Word k K A C q),
+          nativeZeroPostWord31 k K (ofChain (A:=B) (B:=C) s).val (q+1) x =
+            wordIn k K 0 (q+1) z + wordD31 k K q u := by
+  induction n with
+  | zero =>
+      intro B x hx _
+      obtain ⟨z,rfl⟩ := hx
+      refine ⟨B,𝟙 B,NativePerfectConeTrace31.nil (R:=R) B,z,0,?_⟩
+      rw [nativeTraceZeroPostWord_id31,map_zero,add_zero]
+  | succ n ih =>
+      intro B x hx hd
+      obtain ⟨C,s,hs,l,hl,u,h₀⟩ := nativeWordWindow_dropHeadTrace31 k A B n q x hx
+        (nativeWordWindow_mono31 k K A B ((q+1)+1) (Nat.zero_le n) hd)
+      let g := ofChain (A:=B) (B:=C) s
+      have hh := congrArg (wordD31 k K (A:=A) (B:=C) (q+1)) h₀
+      have hh' : wordD31 k K (q+1) (wordD31 k K q u) = 0 :=
+        LinearMap.congr_fun (wordD31_square k K (A:=A) (B:=C) q) u
+      rw [nativeZeroPostWord_d31 k K g.val g.property,map_add,hh',add_zero] at hh
+      have hdl : wordD31 k K (q+1) l ∈ nativeWordWindow31 k K A C ((q+1)+1) 0 := by
+        rw [← hh]
+        exact nativeWordWindow_post31 k K g.val ((q+1)+1) 0 _ hd
+      obtain ⟨E,t,ht,z,v,h₁⟩ := ih C l hl hdl
+      let g' := ofChain (A:=C) (B:=E) t
+      refine ⟨E,s ≫ t,nativePerfectConeTrace_comp31 hs t ht,z,
+        v + nativeZeroPostWord31 k K g'.val q u,?_⟩
+      rw [nativeTraceZeroPostWord_comp31,h₀,map_add,h₁,
+        ← nativeZeroPostWord_d31 k K g'.val g'.property,map_add]
+      abel
+
+theorem nativeWord_reduceTrace31 (A B : BoundedCoh R) (q : ℤ) (x : Word k K A B (q+1))
+    (hd : wordD31 k K (q+1) x ∈ nativeWordWindow31 k K A B ((q+1)+1) 0) :
+    ∃ (C : BoundedCoh R) (s : B ⟶ C),
+      NativePerfectConeTrace31 R s ∧
+      ∃ (z : (block k K A 0 C (q+1) : Type (u+1))) (u : Word k K A C q),
+        nativeZeroPostWord31 k K (ofChain (A:=B) (B:=C) s).val (q+1) x =
+          wordIn k K 0 (q+1) z + wordD31 k K q u := by
+  obtain ⟨n,hn⟩ := nativeWordWindow_exists31 k K A B (q+1) x
+  exact nativeWordWindow_reduceTrace31 k A q n B x hn hd
+
+#print axioms nativeWordWindow_reduceTrace31
+#print axioms nativeWord_reduceTrace31
+end HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.BoundedQuotient
+end

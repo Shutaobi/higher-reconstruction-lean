@@ -1,0 +1,33 @@
+import HigherReconstruction.HHBarCharLemma24
+import HigherReconstruction.DiagonalKellerTable
+import HigherReconstruction.DiagonalKellerTable
+import HigherReconstruction.KYFormal
+import HigherReconstruction.NBEnd
+import HigherReconstruction.NWOrbit
+import HigherReconstruction.PeifferNodeCert
+import HigherReconstruction.PeifferNodeFlat
+import HigherReconstruction.D5GeoAlignment
+import HigherReconstruction.D5GeoVertexGlobal
+import HigherReconstruction.ContactBarExponential
+import HigherReconstruction.ContactCliffordPolynomial
+import HigherReconstruction.ContactHochschildProject
+import HigherReconstruction.ContactOddDerivations
+import HigherReconstruction.ContactPolyvectorPath
+
+#print axioms HigherReconstruction.Characteristic.K.Axis.MatrixBar.Family.lemma24
+#print axioms HigherReconstruction.Characteristic.K.Axis.MatrixBar.Keller.Restriction.table
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.KY.kellerYang
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Extension.compare_algebraic
+#print axioms HigherReconstruction.PeifferBar.Adjoined.reconstruction_stable
+#print axioms HigherReconstruction.PeifferBar.Adjoined.homogeneous_orbit
+#print axioms HigherReconstruction.ResidueDual.Node.nodeComputed
+#print axioms HigherReconstruction.ResidueDual.Node.Cech.completed
+#print axioms HigherReconstruction.ResidueDual.Node.Cech.flat
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Weyl.Chart.aligned
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Local.stable_kernel
+#print axioms HigherReconstruction.ContactFormal.BarLog.normalized_taylor_gauge
+#print axioms HigherReconstruction.ContactFormal.Series.residual_contact_of_gauge_path
+#print axioms HigherReconstruction.ContactFormal.Clifford.polynomial_by_even_exponents
+#print axioms HigherReconstruction.ContactFormal.OddLaurent.rightDifference_exact
+#print axioms HigherReconstruction.ContactFormal.OddLaurent.δ_evenDown
+#print axioms HigherReconstruction.ContactFormal.OddLaurent.odd_inner_all

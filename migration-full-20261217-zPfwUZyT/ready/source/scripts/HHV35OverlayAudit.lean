@@ -1,0 +1,19 @@
+import HigherReconstruction.DiagonalSelectedIndividualStrict
+import HigherReconstruction.DiagonalSelectedRoofContact
+import HigherReconstruction.HHBCCommonEndpoint
+import HigherReconstruction.OddRoofDRRecognition
+import HigherReconstruction.D5GeoPointTimeIff
+import HigherReconstruction.DiagonalSelectedIndividual
+import HigherReconstruction.DiagonalSelectedFullPacket
+import HigherReconstruction.DiagonalSelectedStrictUnits
+import HigherReconstruction.DiagonalSelectedTransportedContact
+import HigherReconstruction.OddRoofDRLow
+
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.descend_full_stabilizations
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.strict_two_anchors
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.contact_via_transported
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.DR.selected_from_citation
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.individual_contact
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.individual_strict_contact
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.pointed_roof_contact
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.both_readouts

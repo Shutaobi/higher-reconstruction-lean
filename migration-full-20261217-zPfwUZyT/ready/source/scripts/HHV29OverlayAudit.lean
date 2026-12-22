@@ -1,0 +1,29 @@
+import HigherReconstruction.HHBarCharSpliceConclusion
+import HigherReconstruction.HHBarCharHyperChoice
+import HigherReconstruction.DiagonalTargetActual
+import HigherReconstruction.DiagonalMoritaConclude
+import HigherReconstruction.D5GeoRescaled
+import HigherReconstruction.FND5
+import HigherReconstruction.PeifferNodeExactDimension
+import HigherReconstruction.DiagonalSupportConclusion
+import HigherReconstruction.D5GeoMomentConstant
+import HigherReconstruction.HHBarCharResidualOdd
+import HigherReconstruction.FVOrdinary
+import HigherReconstruction.ContactExteriorLaurent
+import HigherReconstruction.ContactSuspensionUnfold
+import HigherReconstruction.ContactWeightProduct
+
+#print axioms HigherReconstruction.Characteristic.K.Axis.MatrixBar.Family.lemma24Internal
+#print axioms HigherReconstruction.Characteristic.K.Axis.Hyper.Blocks.paperIso
+#print axioms HigherReconstruction.Characteristic.K.Axis.MatrixBar.FirstJet.Chart.target_add
+#print axioms HigherReconstruction.PointRecovery.Morita.compare_at_point
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.first_correction
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Local.exact_codimension
+#print axioms HigherReconstruction.ResidueDual.Node.exact_three
+#print axioms HigherReconstruction.Characteristic.K.Axis.MatrixBar.FirstJet.Chart.proposition25_perfect
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.constant_ordinary
+#print axioms HigherReconstruction.Characteristic.K.Axis.Residual.Layout.squarePrimitive_quasi
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.stable_series
+#print axioms HigherReconstruction.ContactFormal.ExteriorAxis.odd_diagonal_exact
+#print axioms HigherReconstruction.ContactFormal.Suspension.right_insertion
+#print axioms HigherReconstruction.ContactFormal.WeightProduct.every_tail_quasi

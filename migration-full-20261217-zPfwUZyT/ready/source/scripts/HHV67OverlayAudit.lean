@@ -1,0 +1,33 @@
+import HigherReconstruction.OddRoofDRAngularCertificate
+import HigherReconstruction.OddRoofDRFormsAngular
+import HigherReconstruction.HHBCKWordsFinite
+import HigherReconstruction.HHBCKCoeffImage
+import HigherReconstruction.D5GeoCompletedChartSectionHom
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.angular_certificate_A5
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.angular_completed_taylor_iff
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.angular_positive_taylor
+#print axioms HigherReconstruction.IdempotentWords.coeffAction
+#print axioms HigherReconstruction.IdempotentWords.coeff_word
+#print axioms HigherReconstruction.IdempotentWords.slide_middle
+#print axioms HigherReconstruction.IdempotentWords.basePair
+#print axioms HigherReconstruction.IdempotentWords.baseCover_onto
+#print axioms HigherReconstruction.IdempotentWords.baseBoundary
+#print axioms HigherReconstruction.IdempotentWords.finite_words
+#print axioms HigherReconstruction.IdempotentWords.finite_cycles
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.injective
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.image
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.central
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.tower
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.finite
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.noetherian
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.localBase
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.maximal
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.residue
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.complete
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.field_tower
+#print axioms HigherReconstruction.PeifferBar.Adjoined.CoeffImage.scalar_finite
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Generation.LocalRead.image
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Generation.LocalRead.fromSections_apply
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Generation.LocalRead.marked_original
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Generation.LocalRead.tilts_here

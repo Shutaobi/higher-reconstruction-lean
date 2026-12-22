@@ -1,0 +1,33 @@
+import HigherReconstruction.DiagonalSection31DROriginalPolyOmegaOneEvenBinaryAt31
+import HigherReconstruction.DiagonalSection31DROriginalOmegaOneZeroHorizontalCompare31
+import HigherReconstruction.DiagonalSection31DROriginalPolyOmegaOneEvenResidualCut31
+
+/-! Same source and same original Schouten half-bracket, at exterior
+degree zero of the installed one-simplex. The finite cut does not
+restrict the degree of its interval polynomial. -/
+noncomputable section
+namespace HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex
+open HigherReconstruction.HRForms
+open HigherReconstruction.OddRoof.DiscChart
+open scoped TensorProduct
+variable {k I : Type} [Field k] [DecidableEq I] [Fintype I] [CharZero k]
+
+theorem nativePolyOmegaOne_evenAt31 (o : Weight.Labels I) (W : ℕ)
+    (z : DR.Vectors.chain k I W 1 × DR.Vectors.chain k I W 0) (m : ℕ) :
+    let A := polyOps k o W
+    let V := Weight.Trunc k I W 1 m
+    let E := Weight.Trunc k I W 2 m
+    (A.curv (A.omegaWireCoords31 z) 0).val m = 0 ↔
+      (2:k)⁻¹ • (HigherReconstruction.OddRoof.CompletedInterval.bracket (k:=k)
+        (V:=V) (U:=V) (W:=E) (DR.Vectors.op o k W 1 1 m)
+        (z.1.val m) (z.1.val m) : E ⊗[k] Polynomial k) = 0 := by
+  intro A V E
+  let X : A.Zero 1 := A.omegaWireCoords31 z
+  let R : V →ₗ[k] V →ₗ[k] E := DR.Vectors.op o k W 1 1 m
+  exact Line.even_fromZeroHorizontalReads31 R (z.1.val m) ((A.term X 0 0).val m)
+    ((A.curv X 0).val m) (nativePolyOmegaOne_evenResidualCut31 o W z m)
+    (nativePolyOmegaOne_evenBinaryAt31 o W z m)
+
+#print axioms nativePolyOmegaOne_evenAt31
+end HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex
+end

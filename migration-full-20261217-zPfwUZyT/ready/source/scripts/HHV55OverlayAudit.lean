@@ -1,0 +1,107 @@
+import HigherReconstruction.DiagonalSelectedTwRightYoneda
+import HigherReconstruction.HRFormsAmbient
+import HigherReconstruction.OddRoofDRIndexedUnaryCutGlue
+import HigherReconstruction.OddRoofDRIndexedBinaryCutGlue
+import HigherReconstruction.OddRoofDRIndexedCutBoundary
+import HigherReconstruction.HHBCKColocal
+import HigherReconstruction.HHBCKCone
+import HigherReconstruction.HHBCKProjectiveRead
+import HigherReconstruction.D5GeoCompletedChartEndomorphism
+import HigherReconstruction.D5GeoCompletedChartTransport
+import HigherReconstruction.D5GeoCompletedChartMarkedTerm
+import HigherReconstruction.D5GeoCompletedChartFullRead
+import HigherReconstruction.D5GeoCompletedChartScalars
+import HigherReconstruction.D5GeoCompletedChartGermEnd
+import HigherReconstruction.HHBCKCanonical
+import HigherReconstruction.OddRoofDRIndexedTaylorLift
+import HigherReconstruction.OddRoofDRIndexedTaylorChain
+import HigherReconstruction.OddRoofDRIndexedTaylorCoalgebra
+import HigherReconstruction.MIFixed
+import HigherReconstruction.HHBCKSpace
+import HigherReconstruction.HHBCLocalizedExt
+import HigherReconstruction.HHBCKHom
+import HigherReconstruction.OddRoofDRIndexedTaylorFaithful
+import HigherReconstruction.OddRoofDRIndexedSourceSquare
+import HigherReconstruction.OddRoofDRIndexedSourceColumns
+import HigherReconstruction.OddRoofDRFixedSumUnaryCut
+import HigherReconstruction.OddRoofDRFixedSumBinaryBoundary
+import HigherReconstruction.D5GeoCompletedChartBothArcs
+import HigherReconstruction.HHBCKShift
+import HigherReconstruction.HHBCKChange
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.move_at
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.raw_high
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.cutRow_high
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.unary_cut_of_reads
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.unary_coLeibniz_of_reads
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.binary_cut_of_reads
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.binary_coLeibniz_of_reads
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.boundary_projected
+#print axioms HigherReconstruction.HHBarMap.Colocal.reflects
+#print axioms HigherReconstruction.HHBarMap.Colocal.all_lifted
+#print axioms HigherReconstruction.HHBarMap.Colocal.hom_bijective
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.cone
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.reflect
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.lift_cycle
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.cone_acyclic
+#print axioms HigherReconstruction.HHBarMap.LiteralK.closed_lift
+#print axioms HigherReconstruction.HHBarMap.LiteralK.closed_detect
+#print axioms HigherReconstruction.HHBarMap.LiteralK.projective_post
+#print axioms HigherReconstruction.HHBarMap.LiteralK.projective_read
+#print axioms HigherReconstruction.HHBarMap.LiteralK.resolution_read
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.chartScalars_tmul
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.completedEnd_original
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.completedEnd_face
+#print axioms HigherReconstruction.HHBarMap.LiteralK.normal_indep
+#print axioms HigherReconstruction.HHBarMap.LiteralK.bar_projective
+#print axioms HigherReconstruction.HHBarMap.LiteralK.bar_post
+#print axioms HigherReconstruction.HHBarMap.LiteralK.bar_bijective
+#print axioms HigherReconstruction.HHBarMap.LiteralK.barAug_eq
+#print axioms HigherReconstruction.HHBarMap.LiteralK.barAug_quasi
+#print axioms HigherReconstruction.HHBarMap.LiteralK.barRead_unique
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.taylorTotal_column
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.taylorTotal_read
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.taylorTotal_block
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.binaryDirect_zero
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.binaryDirect_succ
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.taylorTotal_chain
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.sourceDirect_column
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.taylorTotal_pair
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.taylorTotal_coalgebra
+#print axioms HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.Unmarked.fixed_cut
+#print axioms HigherReconstruction.PeifferBar.Adjoined.Modifying.NCCRData.concrete_fixed
+#print axioms HigherReconstruction.HHBarMap.LiteralK.quotient_rel
+#print axioms HigherReconstruction.HHBarMap.LiteralK.nativeHom_mk
+#print axioms HigherReconstruction.HHBarMap.LocalizationBoundary.actual_cycle_iff
+#print axioms HigherReconstruction.HHBarMap.LocalizationBoundary.actual_boundary_iff
+#print axioms HigherReconstruction.HHBarMap.LiteralK.asClass_add
+#print axioms HigherReconstruction.HHBarMap.LiteralK.asClass_smul
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.diagonal_cut
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.diagonal_faithful
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.binary_blocks_square
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.binary_direct_square
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.missed_cut
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.placed_cut
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.sourceDirect_eq
+#print axioms HigherReconstruction.PointRecovery.Morita.DGRight.row_bij
+#print axioms HigherReconstruction.PointRecovery.Morita.DGRight.fully_faithful
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.totalUnary_coLeibniz
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.readAt_insert
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.readAt_map
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.across_original
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.across_natural
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.across_cocycle
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.reductionAt
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.same_mark_across
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.same_corner_across
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.lifts_corner_across
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.binary_boundary_projected
+#print axioms HigherReconstruction.HHBarMap.LiteralK.cycle_closed_round
+#print axioms HigherReconstruction.HHBarMap.LiteralK.cycle_null_iff
+#print axioms HigherReconstruction.HHBarMap.LiteralK.cohomToK_bijective
+#print axioms HigherReconstruction.HHBarMap.LiteralK.cohomToDerived
+#print axioms HigherReconstruction.HHBarMap.LiteralK.lift_over
+#print axioms HigherReconstruction.HHBarMap.LiteralK.lift_precompose
+#print axioms HigherReconstruction.HHBarMap.LiteralK.readFraction_over
+#print axioms HigherReconstruction.HHBarMap.LiteralK.readFraction_change
+#print axioms HigherReconstruction.HHBarMap.LiteralK.readFraction_bijective

@@ -1,0 +1,13 @@
+import HigherReconstruction.OddRoofDRTargetCoBinarySplit
+import HigherReconstruction.OddRoofDRTargetCoBinaryNormTwo
+import HigherReconstruction.HHBCSourceCut
+import HigherReconstruction.LKFinal
+import HigherReconstruction.D5GeoSameCentralActual
+import HigherReconstruction.DiagonalSelectedTwProbe
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetCoBinary.binary_deconcat
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetCoBinary.binary_one
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.SourcePair.fixedCut_read
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.selected_product
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.markedCentralRestriction
+#print axioms HigherReconstruction.PointRecovery.Morita.Slice.exactTest_represents

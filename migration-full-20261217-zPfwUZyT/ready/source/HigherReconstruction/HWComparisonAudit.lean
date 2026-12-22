@@ -1,0 +1,39 @@
+import HigherReconstruction.HWComparison
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.units
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.link
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.link_base
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.link_surj
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.link_zero_base
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.link_ker
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.quotientIso
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.quotientIso_on
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Along.quotientIso_ideal
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.Transport.recognize
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.local_at
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.η
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.η_prime
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.stalk
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.base
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.q
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.H
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.I
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.inverse_image
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.ambient_ker
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.quotientIso
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.quotientIso_on
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.local_stalk
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.ideal_quotient
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.F
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.transverseRing
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.J
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.completion
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.image_H
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.evalAt
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.evalAt_on
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.jets
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.transverse_complete
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.over
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.identified
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.GenericChart.identified_on

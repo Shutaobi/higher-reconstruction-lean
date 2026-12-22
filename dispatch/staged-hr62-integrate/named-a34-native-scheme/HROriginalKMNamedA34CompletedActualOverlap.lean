@@ -1,0 +1,70 @@
+import HROriginalKMNamedA34CompletedSpecArrows
+
+/-! The two original named native affine opens meet inside the same
+actual glued completed model. The two exact ordered fiber products
+carry both of the original q₃/p₄ gluing arrows. -/
+
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+noncomputable section
+namespace HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.HROriginalKMNamedA34CompletedActualOverlap
+
+open OriginalRatioAmbient.HROriginalKMNamedA34SpecOpens
+open HROriginalKMNamedA34CompletedChartPresentations HROriginalKMNamedA34CompletedSpecArrows
+open HROriginalKMSixCompletedGlued HROriginalKMSixCompletedGlueTriple
+universe u
+variable {K : Type u} [Field K] [CharZero K]
+variable (c : K) (i : {z : K // z ^ 2 = -1}) (hV : A34OldVCompletedPushout c i)
+
+local notation "a₃" => (some (2 : Fin 5))
+local notation "a₄" => (some (3 : Fin 5))
+
+def namedA34ThirdCompletedIncl : namedA34ThirdChart c i ⟶ originalSixCompletedGlued K c i.1 i.2 :=
+  (namedA34ThirdCompletedSpecIso c i hV).hom ≫ originalSixCompletedIncl K c i.1 i.2 a₃
+
+def namedA34FourthCompletedIncl : namedA34FourthChart c i ⟶ originalSixCompletedGlued K c i.1 i.2 :=
+  (namedA34FourthCompletedSpecIso c i hV).hom ≫ originalSixCompletedIncl K c i.1 i.2 a₄
+
+theorem namedA34ThirdCompletedIncl_open : IsOpenImmersion (namedA34ThirdCompletedIncl c i hV) := by
+  let e := namedA34ThirdCompletedSpecIso c i hV
+  letI : IsIso e.hom := ⟨⟨e.inv, e.hom_inv_id, e.inv_hom_id⟩⟩
+  letI := originalSixCompletedIncl_open K c i.1 i.2 a₃
+  change IsOpenImmersion (e.hom ≫ originalSixCompletedIncl K c i.1 i.2 a₃)
+  infer_instance
+
+theorem namedA34FourthCompletedIncl_open : IsOpenImmersion (namedA34FourthCompletedIncl c i hV) := by
+  let e := namedA34FourthCompletedSpecIso c i hV
+  letI : IsIso e.hom := ⟨⟨e.inv, e.hom_inv_id, e.inv_hom_id⟩⟩
+  letI := originalSixCompletedIncl_open K c i.1 i.2 a₄
+  change IsOpenImmersion (e.hom ≫ originalSixCompletedIncl K c i.1 i.2 a₄)
+  infer_instance
+
+theorem namedA34CompletedActualOverlap34_isPullback :
+    IsPullback (namedA34ThirdLeg c i) ((namedA34OverlapIso c i).inv ≫ namedA34FourthLeg c i)
+      (namedA34ThirdCompletedIncl c i hV) (namedA34FourthCompletedIncl c i hV) := by
+  refine (originalSixCompletedPairPullbackInGlued K c i.1 i.2 a₃ a₄).of_iso'
+    (namedA34ThirdPairCompletedSpecIso c i hV) (namedA34ThirdCompletedSpecIso c i hV)
+    (namedA34FourthCompletedSpecIso c i hV) (Iso.refl _)
+    (namedA34ThirdCompletedSpecIso_leg c i hV) ?_ ?_ ?_
+  · rw [← Category.assoc, namedA34CompletedSpecIso_swap34, Category.assoc,
+      namedA34FourthCompletedSpecIso_leg, ← Category.assoc]
+  · simp only [Iso.refl_hom, Category.comp_id, namedA34ThirdCompletedIncl]
+  · simp only [Iso.refl_hom, Category.comp_id, namedA34FourthCompletedIncl]
+
+theorem namedA34CompletedActualOverlap43_isPullback :
+    IsPullback (namedA34FourthLeg c i) ((namedA34OverlapIso c i).hom ≫ namedA34ThirdLeg c i)
+      (namedA34FourthCompletedIncl c i hV) (namedA34ThirdCompletedIncl c i hV) := by
+  refine (originalSixCompletedPairPullbackInGlued K c i.1 i.2 a₄ a₃).of_iso'
+    (namedA34FourthPairCompletedSpecIso c i hV) (namedA34FourthCompletedSpecIso c i hV)
+    (namedA34ThirdCompletedSpecIso c i hV) (Iso.refl _)
+    (namedA34FourthCompletedSpecIso_leg c i hV) ?_ ?_ ?_
+  · rw [← Category.assoc, namedA34CompletedSpecIso_swap43, Category.assoc,
+      namedA34ThirdCompletedSpecIso_leg, ← Category.assoc]
+  · simp only [Iso.refl_hom, Category.comp_id, namedA34FourthCompletedIncl]
+  · simp only [Iso.refl_hom, Category.comp_id, namedA34ThirdCompletedIncl]
+
+#print axioms namedA34ThirdCompletedIncl_open
+#print axioms namedA34FourthCompletedIncl_open
+#print axioms namedA34CompletedActualOverlap34_isPullback
+#print axioms namedA34CompletedActualOverlap43_isPullback
+
+end HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.HROriginalKMNamedA34CompletedActualOverlap

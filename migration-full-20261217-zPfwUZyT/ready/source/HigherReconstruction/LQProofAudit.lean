@@ -1,0 +1,40 @@
+import HigherReconstruction.LQProof
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.Off
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.Reflects
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.cut
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.join
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.single
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.blocks
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.original
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.inserted
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.dead
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.off_first
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.off_second
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.Rows
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.on_words
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.ends
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.off_grid
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.placed_grid
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.HomRows
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.encode
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.encode_on
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.encode_off
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.encode_empty
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.encode_typed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.encode_grade
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.labels
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.firstMap
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.first_put
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.first_zero
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.first_closed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.firstChain
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.first_id
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.UnitData
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.UnitData.family
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.UnitData.whole
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.UnitData.value
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.signed_insert
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.signed_taylor
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.Composable.rows_neg_iff

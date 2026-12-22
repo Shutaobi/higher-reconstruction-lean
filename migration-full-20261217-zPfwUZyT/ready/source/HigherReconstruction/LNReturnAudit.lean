@@ -1,0 +1,40 @@
+import HigherReconstruction.LNReturn
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.unrestricted
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.same_variation
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.sandwich
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.twice
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.sum_swap₂
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_split
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.twice_split
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.sandwich_large
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.twice_read
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.off_large
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_read
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.run
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.run_replicate
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.run_append
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.run_eval
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.run_between
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.sandwich_sum
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.sandwich_run
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_run
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.twice_run
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.taylor_run
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_taylor
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.twice_taylor
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.paths_grade
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.paths_even
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_action
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_closed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.twice_action
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.slot
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.doubleSlot
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.expand_slot
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.expand_double
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.on_tensor
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.slot_closed
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.splice_sub
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.FiniteTw.slot_return

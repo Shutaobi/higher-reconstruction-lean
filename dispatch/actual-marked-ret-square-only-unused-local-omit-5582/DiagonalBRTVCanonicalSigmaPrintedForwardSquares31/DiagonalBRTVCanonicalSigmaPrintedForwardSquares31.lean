@@ -1,0 +1,5 @@
+import HigherReconstruction.DiagonalBRTVCanonicalSigmaPrintedIncForwardSquare31
+import HigherReconstruction.DiagonalBRTVCanonicalSigmaPrintedRetForwardSquare31
+
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalSigmaPrintedIncForwardSquare31
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.canonicalSigmaPrintedRetForwardSquare31

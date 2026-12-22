@@ -1,0 +1,32 @@
+import HigherReconstruction.OddRoofDRFixedSumCut
+import HigherReconstruction.HRFormsPair
+import HigherReconstruction.HRFormsVertex
+import HigherReconstruction.D5GeoCompletedChartCorners
+import HigherReconstruction.HHBCKClosed
+import HigherReconstruction.MBClean
+import HigherReconstruction.OddRoofDRIndexedPrimitive
+import HigherReconstruction.OddRoofDRSignedTensorSquare
+import HigherReconstruction.HHBCKCategory
+import HigherReconstruction.DiagonalSelectedTwActual
+import HigherReconstruction.OddRoofDRTargetEvenPrimitive
+import HigherReconstruction.OddRoofDRFixedSumBasic
+import HigherReconstruction.DiagonalSelectedTwCycle
+
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.projection_deconcat
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.actualCut_injective
+#print axioms HigherReconstruction.HRForms.Pair.value_d
+#print axioms HigherReconstruction.HRForms.point_d
+#print axioms HigherReconstruction.HRForms.Hom.vertex
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.actualPointed
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.commonColumns
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.hom_pre
+#print axioms HigherReconstruction.HHBarMap.LiteralK.Closed.hom_post
+#print axioms HigherReconstruction.ContactDescent.Small.KoszulChoice.Forward.atSplit
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.even_primitive_zero
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.signed_tensor_square
+#print axioms HigherReconstruction.HHBarMap.LiteralK.class_eq_iff
+#print axioms HigherReconstruction.HHBarMap.LiteralK.augmentation
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.regular_to_contact
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.even_primitive_zero
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.projection_totalBinary
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.four_conditions

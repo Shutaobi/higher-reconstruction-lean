@@ -1,0 +1,41 @@
+import HigherReconstruction.SCFinal
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.A
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.x
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.y
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.weights
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.positive_weights
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.weight_y
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.bare
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.mono_weight
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.add_weight
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.scalar_weight
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.van_mono
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.odd
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.plain
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.cubic
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.Weighted
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.odd_weighted
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.plain_weighted
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.cubic_weighted
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.Recognized
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.weighted_recognized
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.divisor_forms
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.Line
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.digits
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.digits_one
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.digits_product
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.digits_bijective
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.scalarQuotient
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.scalarQuotient_apply
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.linePresentation
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.line_unique
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.zero_jacobian
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.zeroQuotient
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.zero_normal
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.line_right
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.line_iso
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.zero_recognized
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.four
+#print axioms HigherReconstruction.PCDual.GZ.Jacobi.Single.model

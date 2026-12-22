@@ -1,0 +1,47 @@
+import HigherReconstruction.JCBridge
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.ev
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.ev_at
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.dense_of_separated
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.dense
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.probes
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.probe_iff
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.fromJet
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.factor
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.tests
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.separate
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.probe
+#print axioms HigherReconstruction.PCDual.Joint.ChartTest.pre
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.Test
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.evaluate
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.continuous_iff
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.display
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.tests
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.chart
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.chart_eq
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.chart_apply
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.continuous
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.inverse
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.ordinary
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.reduction
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.predual
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.coproduct
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.product
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.degreeZero
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.single
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.comul
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.mul_formula
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.algebra
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.algebra_mul
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.unit
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.assemble
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.coordinates
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.pc
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.witness
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.value
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.start
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.presentation
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.coefficient_test
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.bridge
+#print axioms HigherReconstruction.PCDual.Joint.Canonical.cohomology

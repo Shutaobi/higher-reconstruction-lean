@@ -1,0 +1,11 @@
+import HigherReconstruction.DiagonalSelectedTwMidFlow
+import HigherReconstruction.OddRoofDRDegreeSplit
+
+#print axioms HigherReconstruction.ContactFormal.BarLog.Middle.natural
+#print axioms HigherReconstruction.ContactFormal.BarLog.Middle.mid_square
+#print axioms HigherReconstruction.ContactFormal.BarLog.Middle.preserves
+#print axioms HigherReconstruction.ContactFormal.BarLog.Middle.transport
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IntegerGrade.degreeSplit_pure
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IntegerGrade.collect_split
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IntegerGrade.degreeSplit_mem
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IntegerGrade.degreeSplit_homogeneous

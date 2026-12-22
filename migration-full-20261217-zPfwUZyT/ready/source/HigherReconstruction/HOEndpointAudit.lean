@@ -1,0 +1,42 @@
+import HigherReconstruction.HOEndpoint
+
+/-! Check kernel dependencies of each explicit named declaration. -/
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.both
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.join
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.free_trivial
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.free_self
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.sum_self
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.move_self
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.term_self
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.self_of_form
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.McKay.all_self
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.MF.depth_coker
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.MF.test_identity
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.mat
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.mat_first
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.mat_last
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.adjugate
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.adjoint
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.pos
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.neg
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.determinant
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.test
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.co_erase
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.Column
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.z_axis
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.x_axis
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.u_axis
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.missing
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.Vec
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.basis
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.last
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.d_lower
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.d_upper
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.d_right
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.single_entry
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.boundary_head
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.erased_column
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Fibre.Spin.no_shift
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.GeometryMap.Reduction.not_identity
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.GeometryMap.Reduction.spin_exchange
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Moment.Transfer.GeometryMap.Reduction.SurfaceData.exact_marks

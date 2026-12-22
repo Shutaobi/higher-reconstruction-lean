@@ -1,0 +1,9 @@
+# All additions are allowlisted. Existing tracked files remain tracked.
+# This PC working tree contains many millions of generated import links.
+# New Lean sources must be explicitly reviewed and staged by path with git add -f.
+*
+!/.gitignore
+!/LEAN_GIT_SNAPSHOT.md
+!/lean-toolchain
+!/lake-manifest.json
+!/lakefile.toml

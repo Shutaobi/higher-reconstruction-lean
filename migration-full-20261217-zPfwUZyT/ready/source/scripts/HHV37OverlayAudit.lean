@@ -1,0 +1,14 @@
+import HigherReconstruction.DiagonalSelectedIndexedRoofContact
+import HigherReconstruction.DiagonalSelectedCOSGround
+import HigherReconstruction.DiagonalSelectedCOSConvention
+import HigherReconstruction.HHBCLiteralMark
+import HigherReconstruction.D5GeoCentralChartMarks
+import HigherReconstruction.OddRoofDRCollectBlocks
+
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.indexed_left_contact
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.AtUniversalUnit.both_unit
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.cos_chain
+#print axioms HigherReconstruction.HHPrimitive.Anchor.literal_column
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.CentralPush.natural_chart
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.exact_core
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.repeated_factorial

@@ -1,0 +1,23 @@
+import HigherReconstruction.ContactHKRCellSection
+import HigherReconstruction.ContactHKRSmallHom
+import HigherReconstruction.DiagonalNormalComplex
+import HigherReconstruction.GZLiteralRecognitionOrder
+import HigherReconstruction.GZLiteralRecognitionTopology
+import HigherReconstruction.GZLiteralRecognitionFormal
+import HigherReconstruction.HHAngularAxisSection
+import HigherReconstruction.DiagonalNormalHKRHom
+import HigherReconstruction.PeifferComplexFixed
+import HigherReconstruction.PeifferComplexUnmarked
+
+#print axioms HigherReconstruction.ContactFormal.HKR.cell_average_pair
+#print axioms HigherReconstruction.ContactFormal.HKR.cell_axis_section_at
+#print axioms HigherReconstruction.ContactFormal.NormalizedBar.Resolution.Small.graded_hom_zero
+#print axioms HigherReconstruction.ContactFormal.NormalizedBar.Resolution.Graded.resolution_equivalence
+#print axioms HigherReconstruction.PCDual.GZ.Literal.BouquetModel.old_radical_power_cut
+#print axioms HigherReconstruction.PCDual.GZ.Literal.ordinary_literal_homeomorph
+#print axioms HigherReconstruction.PCDual.GZ.Literal.recognize_literal_formal
+
+#print axioms HigherReconstruction.ContactFormal.HKR.CF.actualHKR
+#print axioms HigherReconstruction.ContactFormal.NormalizedBar.Resolution.Graded.coordinates
+#print axioms HigherReconstruction.PeifferBar.Adjoined.fixed_analytic
+#print axioms HigherReconstruction.ResidueDual.Node.Chart.Equation.analytic_full

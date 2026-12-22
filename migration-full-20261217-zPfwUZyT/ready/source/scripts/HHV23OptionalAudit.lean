@@ -1,0 +1,20 @@
+import HigherReconstruction.HHBarPathTrace
+import HigherReconstruction.HHBarPathInverse
+import HigherReconstruction.HHCOSPathDetermination
+import HigherReconstruction.HHCOSOverMatrix
+import HigherReconstruction.PeifferButterflyCut
+import HigherReconstruction.HHBarLiftPostnikov
+import HigherReconstruction.HHRebaseIntrinsic
+import HigherReconstruction.HHCOSApplications
+
+#print axioms HigherReconstruction.HHPrimitive.Rebase.strict_postnikov
+#print axioms HigherReconstruction.HHPrimitive.Rebase.postnikov
+#print axioms HigherReconstruction.HHPrimitive.COS.realize
+
+#print axioms HigherReconstruction.HHPrimitive.COS.Traces.same_iff
+#print axioms HigherReconstruction.HHPrimitive.COS.compare_iso
+#print axioms HigherReconstruction.HHPrimitive.COS.path_determination
+#print axioms HigherReconstruction.HHPrimitive.COS.Over.matrix
+#print axioms HigherReconstruction.PeifferBar.Adjoined.direct_fixed
+#print axioms HigherReconstruction.PeifferBar.Adjoined.direct_cyclic
+#print axioms HigherReconstruction.PeifferBar.Adjoined.direct_dual

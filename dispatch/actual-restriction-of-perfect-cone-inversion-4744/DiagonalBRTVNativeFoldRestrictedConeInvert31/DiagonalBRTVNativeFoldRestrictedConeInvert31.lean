@@ -1,0 +1,53 @@
+import HigherReconstruction.DiagonalBRTVNativeKoszulRestrictedConeIso31
+import HigherReconstruction.DiagonalBRTVNativeKoszulOnKMapIsIsoOfProjectiveLiftVia31
+import HigherReconstruction.DiagonalBRTVNativeKoszulProjectiveArrowFoldIsIso31
+import HigherReconstruction.DiagonalBRTVOriginalHZeroIdentityZeroNaturality31
+
+/-! A zero identity on the literal Fold of the actual restricted R
+cone implies inversion of the very same raw arrow. The two precise
+cone comparisons and the strict Fold facade bind all objects and maps. -/
+noncomputable section
+namespace HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Fibre
+open FormalDiagonalHessian BoundedCoh KoszulBounded31 PointRecovery.Morita CategoryTheory
+universe u
+variable {k I R : Type u} [Field k] [Fintype I] [CommRing R] [Algebra k R]
+variable {F : P k I} (s : Fibre k R F)
+set_option maxRecDepth 4300
+
+private abbrev restrictedRconeFoldTable31 (F : P k I) : Table.{u,u,u+1} k (Z2.Label F) :=
+  (Z2.literal (algebraMap k (P k I)) F).dg
+local notation "ℒ" => restrictedRconeFoldTable31 F
+
+theorem nativeFold_resolvedCone_identZero_of_restrictedCone31
+    (G : KoszulBounded31.derived31 F ⥤ Table.OriginalHZeroObj31 (ℒ))
+    (η : (actualKoszulCohsStrictInclusion31 F ⋙ q31 F) ⋙ G ≅ actualKoszulCohsStrictFold31 F)
+    {A B : BoundedCoh R} (f : A ⟶ B) (r : NativeKoszulProjectiveArrowLift31 (nativeKoszulHom31 s f))
+    (h : (ℒ).ident (G.obj ((q31 F).obj (nativeKoszulObj31 s (chainCone31 f)))).val = 0) :
+    (ℒ).ident (actualCohsFoldLabel31 (nativeKoszulProjectiveArrowCone31 r)) = 0 := by
+  let C := nativeKoszulProjectiveArrowCone31 r
+  let J := (actualKoszulCohsStrictInclusion31 F ⋙ q31 F) ⋙ G
+  let S := actualKoszulCohsStrictFold31 F
+  let e := (q31 F).mapIso (nativeKoszulRestrictedConeIso31 s f)
+  have hNative : (ℒ).ident (G.obj ((q31 F).obj (nativeKoszulCone31 (nativeKoszulHom31 s f)))).val = 0 :=
+    Table.originalHZero_literal_identZero_of_mapIso31 (ℒ) G e.symm h
+  have hResolved : (ℒ).ident (J.obj C).val = 0 :=
+    Table.originalHZero_literal_identZero_of_mapIso31 (ℒ) G (nativeKoszulProjectiveArrowConeDerivedIso31 r).symm hNative
+  have hStrict : (ℒ).ident (S.obj C).val = 0 :=
+    Table.originalHZero_literal_identZero_of_natIsoApp31 (ℒ) η.symm C hResolved
+  exact hStrict
+
+theorem nativeFold_invertsRestrictedArrow_of_restrictedConeIdentZero31
+    (G : KoszulBounded31.derived31 F ⥤ Table.OriginalHZeroObj31 (ℒ))
+    (η : (actualKoszulCohsStrictInclusion31 F ⋙ q31 F) ⋙ G ≅ actualKoszulCohsStrictFold31 F)
+    (a : Affine F) {A B : BoundedCoh R} (f : A ⟶ B)
+    (h : (ℒ).ident (G.obj ((q31 F).obj (nativeKoszulObj31 s (chainCone31 f)))).val = 0) :
+    IsIso (G.map ((q31 F).map (nativeKoszulHom31 s f))) := by
+  obtain ⟨r⟩ := nativeKoszulProjectiveArrowLift_actual31 a (nativeKoszulHom31 s f)
+  have hC := nativeFold_resolvedCone_identZero_of_restrictedCone31 s G η f r h
+  exact nativeKoszul_onKMapIsIso_of_projectiveLiftVia31 G (actualKoszulCohsStrictFold31 F) η r
+    (nativeKoszulProjectiveArrowLift_literalFoldIsIso31 r hC)
+
+#print axioms nativeFold_resolvedCone_identZero_of_restrictedCone31
+#print axioms nativeFold_invertsRestrictedArrow_of_restrictedConeIdentZero31
+end HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Fibre
+end

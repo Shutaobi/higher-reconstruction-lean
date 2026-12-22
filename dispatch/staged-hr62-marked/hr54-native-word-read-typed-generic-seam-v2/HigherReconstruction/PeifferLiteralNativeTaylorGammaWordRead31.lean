@@ -1,0 +1,58 @@
+import HigherReconstruction.PeifferLiteralTaylorWordReadCore31
+import HigherReconstruction.PeifferLiteralNativeTaylorGammaAllInputCycle
+
+noncomputable section
+namespace HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.Unmarked
+
+open BarTriangular BarCoderivation BarVariation BarStageRestriction HHPrimitive HHPrimitive.COS HHBarMap
+open PeifferLinear PeifferBridge TwoTerm FiniteQuotient FiniteQuotient.Standard
+open scoped TensorProduct
+open D5Contact.Formal.Geometry IsLocalRing ResidueDual ResidueDual.Series
+universe u
+set_option maxHeartbeats 2200000
+set_option maxRecDepth 10800
+set_option synthInstance.maxHeartbeats 220000
+attribute [local instance] Series.isLocal Series.isNoetherian Standard.stable_finite
+
+variable {k R M : Type u} [Field k] [CommRing R] [Algebra k R]
+  [IsLocalRing R] [IsNoetherianRing R] [IsDomain R]
+  [IsAdicComplete (maximalIdeal R) R]
+  [AddCommGroup M] [Module R M] [Module k M] [IsScalarTower k R M] [Module.Finite R M]
+  {A : Order k R M} [Algebra k A.S] [Module A.S M] [IsScalarTower k A.S R]
+  [IsScalarTower A.S R M] [IsScalarTower k A.S M] {G : A.Model}
+
+
+
+local notation "W₁" => Corner.data (C R M) k
+local notation "A₁" => Corner.A (C R M) k
+
+
+
+
+
+
+
+
+
+
+/-- The full, original supported even input maps to the same Taylor word
+evaluation, not a replacement obtained by extending an unrelated cocycle. -/
+theorem actualNativeRawTernary_word31 (i : A.Unmarked G) (x y z : A₁) :
+    letI := A.active
+    let W := W₁
+    let T := i.transfer
+    let F := (presentation W).taylorQ T.t
+    let E := HHPrimitive.Rebase.sectionZero T.M T.coords
+    actualNativeRawTernary i x y z =
+      F (letter (BarVariation.taylor T.M.m (letter (E x) * letter (E y) * letter (E z)))) := by
+  letI := A.active
+  let W := W₁
+  let T := i.transfer
+  let F := (presentation W).taylorQ T.t
+  let E := HHPrimitive.Rebase.sectionZero T.M T.coords
+  exact literal_taylor_triple_word_read31 F T.M.m (E x) (E y) (E z)
+
+#print axioms actualNativeRawTernary_word31
+
+end HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.Unmarked
+end

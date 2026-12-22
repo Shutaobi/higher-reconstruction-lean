@@ -1,0 +1,3 @@
+# V76 coverage delta
+- §8: On the stated original finite ordered projective End charts, the original tilting and Čech reads now supply the exact augmented complex, its boundedness, and flatness of its positive terms together. The actual two rebase/pullback comparisons, marked quotient and Postnikov conclusion are still open.
+- §3.1: With the given pull/id/composition operations of a simplicial set, a function on vertices constant along every edge extends uniquely to a natural map to a discrete set. This is a checked ingredient of the Kan comparison; it is not yet instantiated on the actual Maurer–Cartan model.

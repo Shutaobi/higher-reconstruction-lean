@@ -1,0 +1,39 @@
+import HigherReconstruction.LRPut
+import HigherReconstruction.DiagonalSelectedTwExtraction
+import HigherReconstruction.LTAnchor
+import HigherReconstruction.HRFormsCompleted
+import HigherReconstruction.D5GeoCompletedChartFamilies
+import HigherReconstruction.OddRoofDRTargetParitySquare
+import HigherReconstruction.HRFormsSimplicial
+import HigherReconstruction.HRFormsFiltered
+import HigherReconstruction.LVPull
+import HigherReconstruction.HHBCSelectedTaylorFirst
+import HigherReconstruction.DiagonalSelectedTwTransit
+import HigherReconstruction.HRFormsDepth
+import HigherReconstruction.LYNamed
+import HigherReconstruction.HRFormsDiagonal
+import HigherReconstruction.DiagonalSelectedTwMixed
+import HigherReconstruction.OddRoofDRIndexedTensorCuts
+
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.Native.RawTw.hom_at
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.Native.RawTw.ident_at
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.Native.from_selected
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.selected_raw
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.completed_pure
+#print axioms HigherReconstruction.D5Contact.Formal.Geometry.Affine.ChartLift.familyCoordinates
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.parity_square_fixed
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.unary_parity_anti_fixed
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.binary_parity_anti_fixed
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.selectedRow_at
+#print axioms HigherReconstruction.HRForms.Row.complete_high
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.Native.Tagged.projection
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.selected_canonical_first
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Singularity.AtRegular.selected_through
+#print axioms HigherReconstruction.ContactDescent.Small.SelectedCells.COSLift.chosen
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.completed_angular
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.Native.contraction
+#print axioms HigherReconstruction.PointRecovery.Morita.ShiftRows.Native.obtains
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Simplex.diagonal
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.selected_on_perfect
+#print axioms HigherReconstruction.Characteristic.K.HExt.Polar.Split.through_mixed
+#print axioms HigherReconstruction.OddRoof.Taylor.Prism.LaurentRoof.PolyComparison.Flow.Stage.Shift.Homogeneous.Collector.TargetInvariant.SumLength.IndexedTensor.projection_deconcat
