@@ -1,0 +1,9 @@
+# Actual marked coefficient transport and chosen palette (2026-12-23)
+
+The three strict modules give the actual original unreduced denominator transport for the prescribed ordinary theta, its full algebraic dual, and physical finite-word calculations for the chosen CF palette under the explicit same-source Q-morphism relation. The even Laurent bilateral pair summation and prefix signs are checked on the original algebra, not an assumption about the entire odd case. The chosen-palette proof consumes the specified coaugmented U and its Q relation, and is not a construction of the actual literature U, every graph weight, or full arbitrary-width A.5. The coefficient comparison retains torsion and does not assume parameter regularity or a base-ring identification; matching the two original Order parameters and their natural local-cohomology interpretation remains a separate requirement.
+
+A separate fresh imported observer of `paperOriginalFixedPhiToUnmarkedHypersurface53` passed strict rc0 in 10.37 s, with the same standard axioms and explicit conditional premises described in the preceding verification report. This is not entire Theorem 5.3 or whole Phase 1 acceptance.
+
+- `Sec031PointedCFQMorphismChosenPaletteA5` source `7120c3be687304def32313f0cbeeb11383738478ff6bb4a2f9fda8252b626829`; object `f4df17d99e79498111182ffe2a40ab7e174bb7b747814229fb42d7af64b7f2fa`; elapsed=18.28 peak_rss_kb=2858808 exit=0.
+- `Sec053UnreducedThetaDenominatorAndDual` source `85e0ea98291fe9c8f3064be05cf6e3413f5f26f07a93036075ffcf37d43b1a31`; object `6cbf291431cddd04869312ee110c1396e9bd95130b42c4ec3309b071c3ad184a`; elapsed=38.17 peak_rss_kb=2869204 exit=0.
+- `Sec031ActualBilateralPairNormAndPrefix` source `f7f00b48572d73548317c38df52abdd8f24c213fecf079080d7e9d4dd6f12515`; object `49941c2fc947ae986653c952beee80f656811b7c86bca1717b4d482fb9c4f05f`; elapsed=7.10 peak_rss_kb=2873188 exit=0.
