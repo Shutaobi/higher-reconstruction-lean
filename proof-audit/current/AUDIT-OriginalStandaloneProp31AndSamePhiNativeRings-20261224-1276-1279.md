@@ -1,0 +1,23 @@
+# Original-paper relative theorem steps: batches 1276–1279
+
+Verified on the authority PC, Lean 4.24.0, 2026-12-24. Each listed named source has exit zero, independently recomputed source/object hashes matching aggregate, and printed axioms confined to propext, Classical.choice, Quot.sound (or none). Failed candidates omitted, no raw logs or build artifacts published. Phase 1 and full integration remain outstanding.
+
+- Proposition 3.1: the original standalone raw split statement over C with potentially nonmaximal omitted variables gives equality of residual rank/parity and contact from the actual raw primitive dg End zigzag, with the actual printed CF equation, Existence/Along, uniqueness/COS and recognized native DR pi-zero inputs. The actual arbitrary KS primitive and primitive idempotent variants are checked; the idempotent variant explicitly accepts FittingRegularInput (the corresponding pinned mathlib witness was independently proved in 1264), not an assumed arbitrary local ring conclusion. No elimination of the actual printed external inputs is claimed.
+- Theorem 5.3: the literal full-dual fixed phi criterion gives the same original marked dg zigzag and original two-ring comparison through true Booth nonpositive inputs and same canonical actual Four theorem, using the constructed common CF field and native DR input. This removes earlier additional arbitrary classification/graphic model ports, while retaining explicit applicable AR/LD/IW/LH/BCL/Tor/COS, Booth and published categorical/CF/DR hypotheses. No claim that the concluding ring iso lifts phi.
+- Section 8.1: actual same-P class/columns/completed finite frame and actual Wired from the named central/column data pass. The genuine two-stage augmented Cech exactness-rebase lemma uses the actual first inverse tensor and flat completion, with original augmentation, positive flat terms, same cover and overlaps. Actual published two-tensor specialization was in a later running batch, not counted here. The same-P physical Result/Identified combination and final geometric marking require complete supply, not new arbitrary diagram data.
+- Section 8.5: each actual closed side has its own orbit line and NCCR inputs, minimal LH carrier, and actual named own ternary outcome. Final all-markings two-side combination and own original reduced-path comparison must be derived from the already checked physical inputs.
+
+Original statement fidelity, exact proof-object supply and complete integrated build remain separate gates.
+
+| Batch | Named source | Source SHA-256 | Object SHA-256 |
+|---|---|---|---|
+| 1276 | `Sec031OriginalPrimitiveContactViaPhysicalCFAndNativeDR` | `0c3b9a164a594b807654d222625504df3a262f277196e5e472b213c259da39e4` | `7780e6598936f2faa84f43b3b7c68125279bcc70ded8441b1d8e020209a467c9` |
+| 1277 | `Sec031OriginalStandaloneProp31RawSplitViaPhysicalCFNativeDR` | `f5144ee69ce3a810761eaf5bca36f2040d997673cc02a35f2a18676d58e2551e` | `f9925903b972d352b0cb2433a7ea8f3d9f63d6018296ef4e8ccec8df97e1af8e` |
+| 1278 | `Sec031OriginalStandaloneProp31AnyActualKSPrimitive` | `089ac19dd539c031da85e6d9dc4fb717994aa211e7eac871689e10efa7e77f5c` | `c38f7492f32fd06245fcf07f1cddcb1e359c26c19631318e1df78b914607d636` |
+| 1278 | `Sec031OriginalStandaloneAnyActualPrimitiveIdempotent` | `34ddf2cca39539a420ed10ae84f9ef6f5cc111d4ac37f6ae4bebfa8100ffbcc1` | `237c668ba9481a61346170b443642519af9b9e3def26ff5d8c39355ee717e046` |
+| 1278 | `Sec081ActualSamePWiredOfNamedCentralAndColumns` | `3d92dc4f25f8c47beb131a54419709101d993284f57cfe977813aa6493436bc2` | `2d9d6c01930b51879fd6135154b788d6c255f8f0da1fca886e639f423a73c6bb` |
+| 1278 | `Sec053OriginalLiteralFullDualSamePhiNativeCanonicalRings` | `48bf67f30639eb85b579a16a223d06a318c23b26d79d75c5580869433926c860` | `ef3034f6327bf5c791c13c672e172fc204d1224c7b049f4bf763283dba81a93e` |
+| 1278 | `Sec085ActualClosedSideOwnOrbitLineAndNCCRInputs` | `42398c6650b4b9e3e71a1dbcd7bd77836bd1f4ae18f446ca2b53d6a8e3941504` | `229c8ce7dafd5f6fd9cf5e656308b843f8a7b97559f82fea31d61382757222de` |
+| 1279 | `Sec081ActualSamePClassColumnsAndCompletedFrame` | `e7a2a3b401a1294cb1691c592dbbf6e75f4a1838a9d1f0b63276113970460fe2` | `3946906abbcf605a098f257191789540df2af2618969054f782c6efcbc8b353c` |
+| 1279 | `Sec085ActualClosedSideNamedOwnLHTernaryOutcome` | `94d26dc8b80d1806aec7268e523bc66b1ae088f97d7d2611f521700fef0334f1` | `25c77f7593da663462f5c70dfb7b33ea7fb2ae03da450a93362da889de768d23` |
+| 1279 | `Sec081ActualTwoStageFullAugmentedCechFlat` | `2c8ecd28c5822ed07c1b848bb2a6b1c18c1d25ed8bf1ed11b3bb6da1a142bdf4` | `b9661e10c1d43631a8655d3b5451f7fee0c4d2fa282fded66453fe7d322d7588` |
