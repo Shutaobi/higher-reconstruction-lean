@@ -1,0 +1,33 @@
+# Higher reconstruction: independent local proof audit, 2026-12-24 (1195–1201)
+
+Verified on the pinned Lean 4.24.0 project. These are strictly compiled **relative** theorem modules, not a certificate of full manuscript acceptance, not a clean full build, and not a replacement for author verification of statements and their premises. The source and Lean object hashes below were compared to the actual strict build receipts; only source is committed. Each exported declaration listed reported only propext, Classical.choice, and Quot.sound under #print axioms. The retained explicit hypotheses still matter; these axiom lists do not by themselves prove that the manuscript's internal premises have all been discharged. Stale "uncompiled" comments in earlier candidate text are retained to preserve the exact verified source bytes and are superseded by the strict receipts.
+
+## Substantive scope
+
+- Theorem 2.1: the exact printed four equivalences, arbitrary one-sided stability, ambient-determined minimal numbers, same-dimension contact and original ring isomorphism. The new source eliminates extra hypotheses on padded geometries and freely selected CF graph/integral data. Remaining explicit inputs include original equations/Morse form, literal Drinfeld/CW/Stacks on the actual rings and ambient, Lowen and Keller comparisons, the actual integrated published CF Appendix A.8 equation (7), scalar extension, interpolation/descent/core, Chevalley/Nullstellensatz, COS 4.1, DR on even and odd sides, periodicity and Takahashi support. The 1201 fresh import checks the entire named four-equivalence declaration (6.45s, exit 0); 1199 separately fresh-imports both supplier declarations (7.34s, exit 0). This is not proof of all those internal and external hypotheses.
+- Section 3.1: actual restriction commutes with actual suspension move, and actual Clifford row gradings over all source orders. Actual moved multiplication identifies the required ordinary cocycle equation with the suspended differential equation. This is an equivalence of equations, not the verified vanishing of the full odd cocycle; strict physical CF and full MC/DR continuation remain.
+- Section 5.1: arbitrary possible denominator torsion; every actual Čech class has principal-ideal syzygy representative and zero iff eventually coboundary. The identification with the original categorical Ext-colimit / derived local-cohomology connecting comparison remains open.
+- Section 5.3: same literal strict/Taylor Hom equivalence, original documented unary singleton unit and original published-COS comparison. A fresh same fixed-phi consumer was checked in 1198 (10.24s, exit 0). The 1201 same original two-scheme consumer verifies the finite branch with the documented COS input and given phi (25.77s, exit 0), not a fixed-phi claim in the nonfinite branch. These fresh observers are not staged here.
+- Sections 7.5 and 8.1: the two actual vertices read from one marked map; same raw BCL inputs give negative read comparison; original tautological mark and global sections of its image and corner arrows verified (fresh 1201, 1.72s, exit 0). This is not the assertion that the original q_R is bijective nor that actual kappa and full nonflat Karmazyn family have been identified.
+
+## Strict build receipts
+
+Batch | Formal source module | Source SHA-256 | Compiled object SHA-256
+---|---|---|---
+1195 | `Sec053LiteralSignedOneObjectHomEquivTaylor` | `54776bcd2824b62fee2fa48e1027f4d6d66a782600892403c9a8df93565624f8` | `a24a26238a9579eba282741d7cfd790b4e7ba3e3d0ea9cf7b1c1a25e92ada27b`
+1195 | `Sec081OriginalBCLSameRawDifferentContractionNegativeRead` | `94f002ffaed483c0ebfe065888e82a066a43f0ed6887327dfa97bbd2c9f6c484` | `beb1d71ef5c7f7da897cebf5411f2dc13933ff15eaea051bd5eb25b85ef121d8`
+1195 | `Sec081OriginalTautologicalImageMarkOnStructuralAugmentation` | `72f84605df9fa2dd9fa7fdf8f366c4fe38cf6d4c102aa3a80a2eddc1ecb8e1d2` | `88f9f2db4f11048d7645b284dcd8cf3d85495bd368a0ed7e345b922f67a5faee`
+1197 | `Sec053ActualHomEquivalenceUsesDocumentedSingletonUnit` | `b90b69857cc4a506b275afd49db24b2e483a28dacfebd5a5384a4978d072c92d` | `34c43432270cd6a60cb0cdc6dac16bdb774186442f0378691f3f6426d4fde858`
+1197 | `Sec053PublishedCOSUnitComparedToSignedOriginal` | `e59d4fa2c58c004e7a917ab688d6659fab92e39f2a9a300e1595506bbc9eef45` | `73017fe74ed1e0a45b836e4f28b84b938fd619f2c874b245b61d14f7057aa131`
+1197 | `Sec075OriginalBothVertexReadsOfPointed` | `c5771bc879d0a97911277b762faeca55e05f1b67829999ceac25b58f5fa0eedf` | `3638db4f208227e09269202ec89fa6de3625c15a133011e0d58073a201ad82c0`
+1199 | `Sec021ActualOneSidedGeometryNoPaddedInputs` | `ceedf3497182bc55b00e0cdf4bbdf608e0c0d9ff5c0478cd1690b3e1343dd30e` | `18c02d0b8727088de3823f394ad689e514a0dbcb759373a74ff050d9fd62e429`
+1199 | `Sec021OriginalSupportedProfileFromPublishedRealCFEquation7` | `0393b5c0a11e64908aed54eff17574ccac1a3f6d7dd11323fa1e79a1bae4d643` | `7b0845c4a56854f8606faa71f5ba7dd965c4c24e19287e7ca84d1863b161aadf`
+1199 | `Sec031OriginalOddMoveWithActualPhysicalCut` | `eee6c1e218d70889b4b9cc31ab1402adc61f7dc6120527b8121527d6b450596d` | `7a9f64bf04b6fb9dc4e21c6e880d9dbb2cf8a27e9cbe971380f4adc9828a1103`
+1200 | `Sec021FourConditionsOnTwoOriginalGeometriesViaPublishedRealCF` | `656722dbb807e4dd33ae4dceb48181ccc9f937c2fd5e29d0ee353fba5bc78857` | `3d7d55486d0bf9071faf6e7ebc5c8d3c8fb22e8d14be0ca385db3abf3e8dfe99`
+1200 | `Sec051IntrinsicExtPrincipalSyzygyFromEveryFraction` | `da0be9c57b5688d1ecff2e5235b7f04eab0a34d75898642b33c074ef76a11aa4` | `68717987bbbf1f1c7600d323b16efbd1d71ba1ef4d2033dc244bb4247c7dad71`
+1200 | `Sec081OriginalGlobalSectionsOfNamedImageAndCutArrows` | `3de9c444db9328a2f7a5f848b519af4dd6ff75abf11e61ac9744127d736a5dc8` | `4b76176ee35143773c633e967e345a4785038ff661b1a947b7c6584e50d0971d`
+1201 | `Sec031ActualOriginalCliffordAllSourceGradings` | `23d3099f68a22bab0c3f1beee7edae87ed64832a077bd876b50f77a304c49bd7` | `f8d1ad1c3d2c9d13b1a80cb8968f58e7831284bfb7c0b4beeb0e3259cf1f589b`
+1201 | `Sec031OriginalPhysicalCliffordProductAndMovedDifferential` | `965b3fe35d266bb585538548d5c863d242a9d429819090cfade0c7185911b540` | `ebc935664225d63359f94cb13ac244f5af6a6d359645e4dea5146b1bd5a0453e`
+1201 | `Sec051ActualCechAllClassesAndPrincipalExtCoboundaries` | `033e02cc76c63f471a50204d2d714e48f498974431009536aa263003b9edc4d0` | `58ede30a26f450d0de6c02736fb2ec87dd1fb09ab3c360a75416b3917e41920b`
+
+Each module is in `HigherReconstruction/PaperJoins/` within this audit subtree. The published file is the exact source, not its .olean/.ilean or private build logs. All fifteen individually returned strict exit 0. Aggregate batches with failed exploratory probes are not mislabeled as full builds. The whole stage-one acceptance remains pending.
