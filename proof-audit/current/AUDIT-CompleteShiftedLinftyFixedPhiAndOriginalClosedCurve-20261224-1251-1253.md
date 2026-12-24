@@ -1,0 +1,34 @@
+# Original-paper internal proof steps: batches 1251–1253
+
+Verified 2026-12-24 on the PC, Lean 4.24.0. Each named file has individual formal exit status zero and source/object hashes checked against its aggregate receipt; printed axioms are standard propext, Classical.choice, Quot.sound only. The calculus helper from 1244 previously withheld for lack of an explicit observer is now included: separate fresh import in 1252 checks all nine public declarations, with exit 0 and matching observer log digest. No artifacts or raw logs are published.
+
+- Section 3.1: original CF A.5 implies the complete shifted off-shell L-infinity identity at every admissible arity including zero. The arbitrary-positive completed homogeneous input theorem, diagonal divided curvature formula, actual angular operation equality, exact same cubic weighted sum and zero MC curvature pass. The two recognized DR fixed-lift component comparisons and strict native truncated forms naturality use the actual restriction/inclusion; recognitions are explicit, not a global cochain inverse or an entirely constructed simplicial model. The full arbitrary source adic MC instance and actual recognition remain separate gates.
+- Section 5.1: actual intrinsic native Gamma H1 at any cofinite central generator, same-resolution comparison and prescribed phi cofinal data are verified. The native map itself is read_A followed by the original literal Cech phi and inverse read_B, not a new selected isomorphism. The original Gamma point target file establishes the exact typed target only, not a proof of that record. The final normalized whole coefficient proof and dual-transport assembler have not yet passed.
+- Section 5.3: given actual same zigzag implies the native stable K necessity; the fixed-phi iff uses the same actual LH-selected fibres and stated AR/LD, IW, native BCL, actual Tor reads, and COS inputs on that object. There is no independent caller-chosen model or changed phi. Remaining contact/rings and external-input supply require the stated actual Booth and canonical comparison data.
+- Section 7.8: original single contraction and single geometric side mark/evidence passed; further pair assembly eliminating additional presented data remains unverified.
+- Section 8.1: actual same original closed curve pushforward of O(-1) is nonzero/derived-acyclic under the stated local frames, closed-pullback and affine Cech comparison inputs. The still-missing same-object nonprojectivity and nonflat-tensor/faithful geometric marking are not supplied by this local result.
+
+Full original-target acceptance and integrated build remain separate and outstanding; failed probes are excluded. The actual typed target is recorded as an interface, not counted as a proved original mathematical statement.
+
+| Batch | Named source | Source SHA-256 | Object SHA-256 |
+|---|---|---|---|
+| 1244 | `Sec031ActualHalfCoeffFiniteVectorCalculus` | `d0cf9c05fab4853e8eeb3c9b82dc36624e98ffc2d865fccd2031c1b3fe54770a` | `fc0b7b4062c7513ffd85c0d6aba00bcd25a4cfc11ccae934cbe8e93c3ef9da14` |
+| 1251 | `Sec031OriginalOddOffShellDiagonalDividedCurvatureFromDefect` | `ad938f913eb0c923fc09aabfb2cb38c591b1451118d5bf1e07c68f780e1405b0` | `a8fc4fa784ebd6a2750623870f566d1e6028ab0e1c46cdbff3c7102fd68eaa3f` |
+| 1251 | `Sec031TrueCFAFiveOnOriginalAllOrderCompletedOddInputs` | `a6141a050368de4f7714ae99fc00d570cf6d1fd2292511aca3aa26faea59bc0a` | `5c6aff50ac7e763aaf75446ebd3cb10a4873427875486c0c66a79117c6fed385` |
+| 1251 | `Sec051OriginalGammaPointDirectMapTypeAlignment` | `63ad66954dec24f89881e3e352b02e04e5a2766f8967f5daa885915a1631697a` | `14bc7da6666299ea89818335f2b04e4c39befef245d0cc31e2263515fba6d075` |
+| 1251 | `Sec031ConjugatedOddTaylorLiftOnEveryInputEqualsOriginalAngularOperation` | `b2fe1bcb9206dc721358800bf9e450c86747e531362a16a82366119594cf6f15` | `a96b8155e9f16ea74306a60668f9258afb942d4eba939a2e90e367ab2002616b` |
+| 1251 | `Sec078OriginalSingleGeometricSideMarkAndEvidence` | `afce9abf8cdb4efb114dc50d0661f305ede3c14359c230d9f176726a2a4a2fcf` | `1d0a452fe5c052e39af3cfeffd4d53523b82a903d071c97740d9ee883615f8df` |
+| 1251 | `Sec031OriginalFullCFAFiveShiftedLinftyAllArities` | `5fed95a35f6f8dde144a705d893b266afb0a5fa411f1474196319a01a4bc5b11` | `387a23f09964419c3a007f4fff15e43c875a30b3f46ca5e201ba1ea0dd71754d` |
+| 1251 | `Sec051SameResolutionCofiniteGammaH1` | `2fef57604ffb46649eb3ce202d81d2b30e0bc8018baf43ee1d2c12519d243d79` | `576f86e646c3d1f8560e448281f2c7c11f84a510e5ae3cd796daebce8fd93799` |
+| 1251 | `Sec051OriginalLiteralH1AtAnyCofiniteCentralGenerator` | `f7858207dc142aacb1a06451713d633c8a00a36db7f9f678c897bf39cd83f2e1` | `2964e44bef3f3bab49b7bc71dbb5b6817b35f62dd4329a27ddaeca8b6c82d5b9` |
+| 1251 | `Sec051GenericLiteralCentreCofinalFromStableMap` | `b78540fe3063bd861b41cab8e5590df001f73744bfac2f0233e823d49a1be11f` | `05c0ba204154938aa45dc2af6ed03f9e4e73a37c1170371dcc52dbda01554ab6` |
+| 1251 | `Sec051ActualLiteralPhiCentreCofinalData` | `69dea1c2ab33e98095e75fd88087c44b60f377cd36f8f896c4631a3ff6f2c155` | `e23fa853f0c3e5850e114702356a1671083d99200d2f7f273c3ff3894f938913` |
+| 1252 | `Sec031SameCubicNativeOddTaylorSumEqualsItsOriginalMC` | `a61d2749bedcc4bee75a3baa69a38077cc92949829690df5b394778e2b8a25e0` | `21e349d71c6c6f86ac4d00c3541cafdbd93aa27f8c03dfe22b653fc265b57485` |
+| 1252 | `Sec031OriginalTrueDRFullPiZeroEquivalenceOnFixedLifts` | `a11ef5e9b147b6066b4f96f8f274aba6ddf64d38667159ac75530a2416cea7a6` | `3edc7b73a158ba7a153c30328f0bd0403cd3e948f9e0eb6caa86a3c9b1ad5b0e` |
+| 1252 | `Sec078ActualNamedOriginalContraction` | `9a1e76c634aa27b446372b97a300ffa094206e8a3d5d0b1b8904a8b360f8596a` | `1d74e696fedb4b40816dc9b7ff31955b57f564973c51fa230ef850ccf968034d` |
+| 1252 | `Sec053OriginalNativeStableKNecessaryGivenSameZigzag` | `1919f6ae97fcef4a05b4c6448cbebad826fdd90f889fc4bbd56684d534104abc` | `2afc92f2e1eae0b73307bfb5502a78587be66cc541f63c6ca50983fcb11ff50f` |
+| 1252 | `Sec051OriginalPrescribedPhiNativeMap` | `0e7617ee7bc205d43f025714cf89db0df23ef96caeb33323cd412061bd89221d` | `e9ed74f65c91d86841946d68eb9ba11a59d5517f6811fa93c86a45f4334fdf41` |
+| 1252 | `Sec081ActualOMinusOneDerivedCechOnSameOriginalClosedCurve` | `12e3d31967232eb23922c5ce293f749515a8611c1d04c503e8f5b9bbbe6b92e9` | `96dfe9c4fe0f62a50436ead415b3c53847422ba7b83dff1afa638df7741be0b2` |
+| 1253 | `Sec051OriginalIntrinsicGammaPointTarget` | `8a52b093163973d5e1de667fe1ac1b930ef2b09b05512d9ea7e90c02c543e38e` | `95d327fd179fb612e3c34f5439b7f1bb2cecdd2deb118a817aaa7d7c906f024c` |
+| 1253 | `Sec053OriginalFixedPhiUsingActualLHSelectedTorCOS` | `047b8d95d9780ee86e6deb5ecc05f6d0caa3cc7a94f362803ca96c87e5b5324b` | `2eb569c8857553e22facc2d73d59a12a3a43294d0c2aae581e7589ae52ee0dc3` |
+| 1253 | `Sec031ActualNativeStrictTruncatedFormsNaturality` | `261879be1013836f8c8c7eee071c81e50855c164c2ad8dd514a723f74400935b` | `388188fb68308f3a83883574ba706b4aceeafe45369755f47538a6a093b277a7` |
