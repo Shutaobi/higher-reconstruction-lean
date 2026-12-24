@@ -1,0 +1,29 @@
+# Original-paper internal proof steps: batches 1259–1261
+
+Verified 2026-12-24 on the authority PC, Lean 4.24.0. Named sources have individual exit 0, recomputed source/object digests matching receipts, and printed axioms contained in propext, Classical.choice, Quot.sound. No raw logs/objects are included. Aggregate builds and Phase 1 remain unaccepted.
+
+- Section 5.1: actual unframed relative normalization now follows from the same previously verified native End, with a unique central unit for compatible choices. Together with actual odd equivalence, original mark, pointwise bilateral action, intrinsic End and finite vanishing, the core fields have individual checked definitions/proofs on their common chosen witness. The actual given-phi native central point action follows from its actual realized semilinear lifts; final complete cross-phi dual compatibility and independent common-witness import/integration are still pending. This does not assert the failed optional literal-coordinate normalization consumer.
+- Section 5.3: the actual fixed-phi full-dual criterion uses original LH-selected fibres and exact stated AR/LD, IW, native BCL, original Tor reads and same-object COS. The final actual two-Booth original-ring consumer needs its remaining checked comparison data; failed probe versions excluded.
+- Section 3.1: actual strict native edge and degeneracy operations and all-side completed form differential/bracket map pass. The nonlinear scalar-point model at dimension zero matches its actual original vertex map (with stated Swap/Core). The raw nonmaximal split literal primitive and full raw H0 finite dimension under its explicit Clean hypothesis are checked. Full nonlinear all-simplex recognition, arbitrary primitive KS/retract and actual Fitting specialization still pending. A failed or lint-rejected Omega1 presentation is not counted.
+- Section 8.1: same original pulled Gamma nonprojectivity plus free rank-one mark with stated reflexive module, opposite-End iso, geometric detector and descent/Cech inputs; actual fixed-column classification labels; actual Cartan/kappa scalar read; original zero-Cartan tensor yields same marked six characters and joint nilpotence under stated origin, universal, rank-one and nonzero deletion hypotheses. Actual projector ranges inherit classification under the stated standard classification and physical Basic/mark inputs. Generic actual unit End read composition passes; final same actual geometric composite and full arbitrary-arc/native marking are not yet integrated.
+
+Full original-statement fidelity, exact internal premise supply, and integrated project acceptance remain separate gates.
+
+| Batch | Named source | Source SHA-256 | Object SHA-256 |
+|---|---|---|---|
+| 1259 | `Sec051GenericUniqueCentralUnitFromActualEnd` | `5704ef8c453c1ad9a7f123ff4554468cdd16653d8952af96f8768844e5b81aca` | `0e19f3936541ca48072990f743b77e7aa67287329d09ff5670e63a48ad265325` |
+| 1259 | `Sec031ActualStrictNativeOmegaEdgesAndDegeneracy` | `448c826101a38ff70f289dc24104f70ecb27b7dff7281aad010b6cdb921bde24` | `fcffa063c00978d4a6ee91d14ea32668f8904f6fd0578cebc78b1cfb010a3c9a` |
+| 1259 | `Sec081ActualRankOneEndFixedColumnsAndClassificationLabels` | `eaba934d9221b75dd14bff243b3bd5835516639633eef1d13fbffec62966e7df` | `e8f55aa3c7a131d85fc1bcfe2bb02adc9ef0f4dc6c4ec5b229619034eb1081ef` |
+| 1259 | `Sec081ActualZeroCartanGammaNonprojectiveAndFreeRankOneOnSamePull` | `b5a64227dbc63fdc6e315d9b6819fe423f9389ff04eb51cd4aa12522433d1523` | `3bbc2b4cef0f68b45656325de4382e43646fb83f4feab65e7bd5a1de25351e97` |
+| 1259 | `Sec051GenericActualCrossNativeEndNaturalFromRealizedPhi` | `48efa4c7afa3cf5765b34855894262d6093d822a9a6c04e88e14205fcc13a580` | `00e9dc3e862b5c8597702147d45c0935b4c664b8c9136e61e6fa4454dff7ae89` |
+| 1259 | `Sec051OriginalGivenPhiNativeActionAt` | `03ba9bcff3ffc67b475e108effeb174da37e6f1399c050c48e3a5da50807d0c5` | `7ae6ca6336e96b4eca961d9e9caa6f642d62f1a2a6ef3ceb98e87af2df151ad0` |
+| 1260 | `Sec051OriginalUnframedIntrinsicGammaNormalization` | `afd2769acc158e9d3f4aab599de16ad05ecf14e0d18b6f94582d897dc3257569` | `3d40efb65e14544d095a4b684c549e7bf1f12228a8de2b6302d1e86a80ed9934` |
+| 1260 | `Sec031ActualAllSideStrictCompletedFormOpsMap` | `8fdb1edb473c590e27290fac8047fac4004ceb2b447d4bdeeee1c8c4e2994aa2` | `1b0e155beef35d9f5ea9d7debfe01a8ec71013582d2918e23e641d6c9accf5cb` |
+| 1260 | `Sec053OriginalFixedPhiLiteralFullDualFromLHSelectedTorCOS` | `f9be360aa2aa3229102aa1d1088bb093af3ec764c29db455c7fce4ece2b695f7` | `eab949c1da6298f39376785823f967a9cbbc61240031acb38d7c5a5d3c4c6a0b` |
+| 1261 | `Sec081ActualUnitEndReadCompose` | `8307c44afe27277f2d270e8f6f2e0762493e14f5c1643615e349612f23d3919d` | `dfd94e20baaac08bd8f507485ce446a816107295edd0078d7a195f7e334d702d` |
+| 1261 | `Sec031OriginalRawSplitLiteralPrimitiveWithoutMaximalOmissions` | `6dc8c413d9d0b2f30300c15d68c1c18f2ec7bed89106c0d01ba7e9ec9538b975` | `fda0ebdd1b91e02bae4823cb1d94bceca5eeebf9d4eafd4c42446d2854eba75e` |
+| 1261 | `Sec031OriginalFullPointFiniteHZero` | `1ed553f63f8dd32166f5e81e48ec76dfc8a15528b79f8b8402a1b29cb2d7e1c1` | `c43cff703b71f644da1fa5011709c69787e948103bb462f493e16a634f078905` |
+| 1261 | `Sec031ActualAllDimNonlinearDRScalarModel` | `e58ed1894b91f70688c1cc6a9c3ad23d24c0679148618928c04f1712bd921d68` | `959244444dce62a96a6609c927758d2877d42effb2f7046edc8998f0be13cb5d` |
+| 1261 | `Sec081ActualSameCentralKappaAndCartanScalarRead` | `aa6e8fc7145a6a038748b03ce993fa879fe51aaaa47591234ab7e439483acbb6` | `1be900e2e4476b28e91f01829f54b7d4cc9348bbab53ce96cb054bf7847a483c` |
+| 1261 | `Sec081OriginalKarNativeMarkedCharactersAndNilViaActualTensor` | `040fa4cde88a83441d6a072589d8207621100204f105127eceb490d0ffaeb79d` | `82bc9c18f7b2528f94ee926ca82e91a6efde9b6a7c748dee11d9fa6e234a5117` |
+| 1261 | `Sec081OriginalCentralClassificationOwnProjectorRanges` | `cf5ee0a72eeba5a377904e5fe55019c877fd68155a2ddda1ec6dd4228cee0ccc` | `5f4885ca9ab0d08225c4299c72ed3b79cbf1bd609034d2c572100f6b1e778903` |
