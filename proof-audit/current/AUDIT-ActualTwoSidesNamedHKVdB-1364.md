@@ -1,0 +1,3 @@
+# Actual two-sided §7.8 comparison and literal MCM chart (1364)
+
+Two named modules with three queried declarations passed both strict raw and named checks, with exact paired source/object hashes and standard-only axioms. The original two-sided call supplies Provides on each actual geometric side from its own NCCR evidence and named relative HK/VdB input, without assuming the downstream marked model. The actual MCM chart lift identifies the literal chart parameter at the original H0 mark. The new chosen-prefix native Gamma read trial did not pass and its dependent calls were gated off; they are not counted. No clean whole-source acceptance is asserted.
