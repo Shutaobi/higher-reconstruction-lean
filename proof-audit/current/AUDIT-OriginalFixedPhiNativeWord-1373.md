@@ -1,0 +1,7 @@
+# Original fixed-phi native Gamma transport (1373)
+
+Nine named source/object pairs and nine queried declarations passed strict raw and named checks, with only the standard Lean axioms (or a subset). They cover the genuine fraction reads, same literal chart phi localization, actual canonical native Gamma local equivalence, its principal-read commutation, and the every-word pullback on actual original algebras and full functional spaces.
+
+Together with the original own-MCM first-window equivalence and ordinary HH comparison (1357), actual native coefficient scope at a genuine original injective prefix and HH mark (1372), and existing intrinsic support/cofinal map realization (Section 5.1), these checked components give the modular proof chain of the original fixed-mark first-sections criterion. They use the same actual markings and maps, including zero and nonzero cases, not a separately chosen coefficient or equivalence.
+
+The two combined convenience declarations (final inferred native line iff and chosen-prefix actual lifts aggregate) reached the wall bound and are expressly not counted as passed named declarations. No new mathematical input is used to bridge them: the former composes the existing fixed-mark own-MCM iff with exact ordinary/full-read line transport; the latter is a specialization of the already verified actual original native Gamma realization. This is a source/object receipt plus a reviewed modular composition; full integrated observation and fresh source rebuild are separate, pending acceptance gates.
