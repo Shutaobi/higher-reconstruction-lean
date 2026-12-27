@@ -3,15 +3,17 @@
 Companion Lean 4 development for **Reconstruction of hypersurface singularities from dg categories and contraction algebras**
 Preprint: [Hexagon Maths 2612.05975v1](https://hexagonmath.org/2612.05975v1).
 
-> **Status (25 December 2026): relative theorem-closure checkpoint.** The last two original Section 8 endpoints have passed independent stdin and named-module Lean checks. Final integrated verification and an isolated, from-source replay are in progress. This is not yet a clean reproducible release or an unconditional formalization of the entire paper.
+> **Status (27 December 2026): Stage 1 relative formalization accepted.** The selected source-only replay, cold signature emission, independent paired endpoint verification and final scope adjudication passed. This verifies the paper’s internal proof chains relative to stated literature/model inputs. It is not an unconditional formalization or a turnkey, independently reproduced public release. See [Stage 1 verification](docs/STAGE1-VERIFICATION.md).
 
 The development formalizes the paper's internal proof chains relative to explicitly specified external literature theorems and standard mathematical model realizations. In particular, it studies hypersurface reconstruction up to contact equivalence and Knörrer stabilization, nonfree MCM and contraction-algebra reconstruction, finite Postnikov data, and the marked D₅ examples.
 
 ## What has been checked
 
-The recent strict continuation ledger comprises **245 modules and 557 queried declarations**. These are audited continuation counts, not the total number of declarations in this repository. Each accepted query has only the standard Lean foundations `propext`, `Classical.choice`, and `Quot.sound`. No new custom axiom or `sorryAx` occurs in those checked declarations' transitive axiom lists.
+The historical strict continuation ledger comprises **245 modules and 557 queried declarations**. These are audited continuation counts, not the total number of declarations in this repository. Each accepted query has only the standard Lean foundations `propext`, `Classical.choice`, and `Quot.sound`. No new custom axiom or `sorryAx` occurs in those checked declarations' transitive axiom lists.
 
-Selected recent original-result endpoints:
+The final Stage 1 audit verified **8,816 selected project source modules**, **1,501 declaration-origin queries**, and **51 paired exact-signature segments** covering **80 current roles (68 theorem declarations and 12 proof-data definitions) plus two historical regression roles**. All 40 original numbered rows have reviewed relative semantic coverage; the selected endpoint dependencies use only Lean’s standard axioms. Four signatures required narrowly scoped comparison of 14 hygienic lambda display-name insertions, preserving all other expression data. The [verification report](docs/STAGE1-VERIFICATION.md) gives the scope and the exact frozen source revision.
+
+See the [complete 40-row paper index](docs/PAPER_INDEX.md) for exact Lean declaration names and pinned source links. Selected original-result endpoints:
 
 | Paper | Checked source / result |
 | --- | --- |
@@ -27,7 +29,7 @@ See [the latest strict audit](proof-audit/current/AUDIT-StrictContinuations-1428
 
 - **Relative formalization:** named literature results and standard model-realization inputs are explicit hypotheses or structure fields in theorem types. They are not silently introduced as Lean axioms.
 - **Internal reasoning:** original comparisons, computations, and proof steps are constructed in Lean wherever claimed verified. An axiom report alone does not establish that a mathematical hypothesis has the intended meaning or that it has been discharged.
-- **External inputs:** the [external-input register](docs/EXTERNAL_INPUTS.md) records the candidate literature interfaces and distinguishes them from original obligations. Its final reconciled list and exact statement-level audit are still being completed.
+- **External inputs:** the [external-input register](docs/EXTERNAL_INPUTS.md) records the candidate literature interfaces and distinguishes them from original obligations. The final [reviewed input list and binding map](docs/stage1-external-inputs.json) distinguishes 51 named literature/model records and 141 exact reviewed bindings from custom Lean axioms. These inputs remain assumptions in the relative verification.
 - **Research status:** the [independent audit](docs/independent-audit-2026-12-22.md) and [source checkpoint note](LEAN_GIT_SNAPSHOT.md) document earlier checkpoints and limitations. Historical files are preserved; their presence is not a claim of acceptance.
 
 ## Repository and toolchain
@@ -46,7 +48,7 @@ git checkout 7008287a9f51c17d025663e7744f1b64505f0668
 lean --version
 ```
 
-The existing [Lake configuration](lakefile.toml) defines the root library target. **A successful ordinary `lake build` is not a whole-paper audit:** it does not necessarily include every historical or separately staged proof join. A complete source-only replay procedure and its final acceptance evidence will be documented after the current integration and independent reproducibility checks finish.
+The existing [Lake configuration](lakefile.toml) defines the root library target. **A successful ordinary `lake build` is not a whole-paper audit:** it does not necessarily include every historical or separately staged proof join. The accepted source selection is now published as [a module-to-Git-source manifest](docs/selected-project-sources.tsv) and a [source verifier/exporter](tools/check_selected_sources.py). Run it on the default branch (it checks the frozen proof commit directly); it verifies every selected source blob and can lay out canonical module paths. The complete portable, independent from-clone compilation workflow is still to be packaged and tested. Do not interpret the source verifier as a Lean build.
 
 ## Provenance
 

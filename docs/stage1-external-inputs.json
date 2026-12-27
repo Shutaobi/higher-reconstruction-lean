@@ -1,0 +1,1545 @@
+{
+  "bindings": [
+    {
+      "binder_or_field_path": "M",
+      "exact_specialized_type": "Morse k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-morse",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "hNamed",
+      "exact_specialized_type": "Drinfeld34PublishedLiteralPretriangulated31 k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-drinfeld",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "hCW / hCW'",
+      "exact_specialized_type": "CW93PublishedFiniteStatement31 k R and ... k R'",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-cw93",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "hStacks / hStacks'",
+      "exact_specialized_type": "NativeDepthSingletonExtendStacks090R31 (FormalDiagonalHessian.P k I) and ... (P k J)",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-stacks090r",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "Js / Jl",
+      "exact_specialized_type": "∀ C : Category.{0,0,0} k / Category.{0,0,1} k, LiteralLowenSuspendedQuiverJacobi31 C.dg",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-lowen",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "Ks / Kl",
+      "exact_specialized_type": "OrdinaryKellerGraphLaw31.{0,0,0} k and .{0,0,1} k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-kellergraph",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "Kperfect",
+      "exact_specialized_type": "KellerActualRepGeneratesOrdinaryRestriction25.{0,0} k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-kellerperfect",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "h7",
+      "exact_specialized_type": "PublishedRealCFEquation7_31 (E.orderA5 M)",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-cf7",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "_drNative",
+      "exact_specialized_type": "have D := Classical.choice (cfCommonCoefficientField_exists31 k ℝ); ActualNativeDRPiZeroInput31 D.L (E.split M).residual",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-dr31",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "ch",
+      "exact_specialized_type": "ChevalleyOpen k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-chevalley",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "nul",
+      "exact_specialized_type": "AffineNullstellensatz k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-nul",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "ex",
+      "exact_specialized_type": "Kadeishvili.{0,0} k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-kade",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "crossing",
+      "exact_specialized_type": "Crossing.{0,0} k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-crossing",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "_unique",
+      "exact_specialized_type": "Uniqueness.{0,0} D.L, SAME D above",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-unique",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "_cos",
+      "exact_specialized_type": "Graph.COS41.{0,0} D.L, SAME D above",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-cos",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "period",
+      "exact_specialized_type": "Hyperbolic.Periodicity k",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-knorrer",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "takE / takF",
+      "exact_specialized_type": "ActualCohOrdinarySupportInverseTakahashi51021 (R:=R) (Fintype.card I-1) and (R:=R') (Fintype.card J-1)",
+      "exact_type_sha256": "df7eba600bb1de04eb43cddccef6e684ef3add7f96fbd05e6f6f1cf53a4296fd",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.originalFourConditionsViaActualNativeDRPiZero21",
+      "id": "hr23-taka",
+      "paper_row": "2.1"
+    },
+    {
+      "binder_or_field_path": "hNamed",
+      "exact_specialized_type": "Drinfeld34PublishedLiteralPretriangulated31 k",
+      "exact_type_sha256": "7cec172b857f6f355e794ad190b666f9c9ff920e542c79367b8b22ff2c0bc508",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.actualGivenPerf_frozenPrintedLiteralPrimitiveEnds_of_published21",
+      "id": "hr23-drinfeld",
+      "paper_row": "2.5"
+    },
+    {
+      "binder_or_field_path": "hCW / hCW'",
+      "exact_specialized_type": "CW93PublishedFiniteStatement31 k R and ... k R'",
+      "exact_type_sha256": "7cec172b857f6f355e794ad190b666f9c9ff920e542c79367b8b22ff2c0bc508",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.actualGivenPerf_frozenPrintedLiteralPrimitiveEnds_of_published21",
+      "id": "hr23-cw93",
+      "paper_row": "2.5"
+    },
+    {
+      "binder_or_field_path": "hStacks / hStacks'",
+      "exact_specialized_type": "NativeDepthSingletonExtendStacks090R31 (FormalDiagonalHessian.P k I) and ... (P k J)",
+      "exact_type_sha256": "7cec172b857f6f355e794ad190b666f9c9ff920e542c79367b8b22ff2c0bc508",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.actualGivenPerf_frozenPrintedLiteralPrimitiveEnds_of_published21",
+      "id": "hr23-stacks090r",
+      "paper_row": "2.5"
+    },
+    {
+      "binder_or_field_path": "Js / Jl",
+      "exact_specialized_type": "Js : ∀ C : Category.{u,u,0} k, LiteralLowenSuspendedQuiverJacobi31 C.dg; Jl : ∀ C : Category.{u,u,u+1} k, same literal statement",
+      "exact_type_sha256": "7cec172b857f6f355e794ad190b666f9c9ff920e542c79367b8b22ff2c0bc508",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.actualGivenPerf_frozenPrintedLiteralPrimitiveEnds_of_published21",
+      "id": "hr23-lowen",
+      "paper_row": "2.5"
+    },
+    {
+      "binder_or_field_path": "Ks / Kl",
+      "exact_specialized_type": "Ks : OrdinaryKellerGraphLaw31.{u,u,0} k; Kl : OrdinaryKellerGraphLaw31.{u,u,u+1} k",
+      "exact_type_sha256": "7cec172b857f6f355e794ad190b666f9c9ff920e542c79367b8b22ff2c0bc508",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Source.Raw.actualGivenPerf_frozenPrintedLiteralPrimitiveEnds_of_published21",
+      "id": "hr23-kellergraph",
+      "paper_row": "2.5"
+    },
+    {
+      "binder_or_field_path": "hCF",
+      "exact_specialized_type": "PublishedRealCFEquation7_31 (fixedLabels A.residual)",
+      "exact_type_sha256": "5baef87fb30ab8759d355c9746daef4ba63717ebe3b456fb6f51621f7fd5c7fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalStandaloneProposition31AnyPrimitiveOnlyNamedLiterature31",
+      "id": "hr23-cf7",
+      "paper_row": "3.1"
+    },
+    {
+      "binder_or_field_path": "dr",
+      "exact_specialized_type": "ActualNativeDRPiZeroInput31 ℂ A.residual",
+      "exact_type_sha256": "5baef87fb30ab8759d355c9746daef4ba63717ebe3b456fb6f51621f7fd5c7fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalStandaloneProposition31AnyPrimitiveOnlyNamedLiterature31",
+      "id": "hr23-dr31",
+      "paper_row": "3.1"
+    },
+    {
+      "binder_or_field_path": "ex",
+      "exact_specialized_type": "Kadeishvili.{0,0} ℂ",
+      "exact_type_sha256": "5baef87fb30ab8759d355c9746daef4ba63717ebe3b456fb6f51621f7fd5c7fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalStandaloneProposition31AnyPrimitiveOnlyNamedLiterature31",
+      "id": "hr23-kade",
+      "paper_row": "3.1"
+    },
+    {
+      "binder_or_field_path": "cross",
+      "exact_specialized_type": "Crossing.{0,0} ℂ",
+      "exact_type_sha256": "5baef87fb30ab8759d355c9746daef4ba63717ebe3b456fb6f51621f7fd5c7fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalStandaloneProposition31AnyPrimitiveOnlyNamedLiterature31",
+      "id": "hr23-crossing",
+      "paper_row": "3.1"
+    },
+    {
+      "binder_or_field_path": "cmp",
+      "exact_specialized_type": "Uniqueness.{0,0} ℂ",
+      "exact_type_sha256": "5baef87fb30ab8759d355c9746daef4ba63717ebe3b456fb6f51621f7fd5c7fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalStandaloneProposition31AnyPrimitiveOnlyNamedLiterature31",
+      "id": "hr23-unique",
+      "paper_row": "3.1"
+    },
+    {
+      "binder_or_field_path": "cos",
+      "exact_specialized_type": "Graph.COS41.{0,0} ℂ",
+      "exact_type_sha256": "5baef87fb30ab8759d355c9746daef4ba63717ebe3b456fb6f51621f7fd5c7fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalStandaloneProposition31AnyPrimitiveOnlyNamedLiterature31",
+      "id": "hr23-cos",
+      "paper_row": "3.1"
+    },
+    {
+      "binder_or_field_path": "ch",
+      "exact_specialized_type": "ChevalleyOpen k",
+      "exact_type_sha256": "fb82b8f7d06107d673c532c85053505fd313a659c4d62c0da72278b0ff6d1fd8",
+      "fqn": "HigherReconstruction.ContactDescent.Disk.descend",
+      "id": "hr23-chevalley",
+      "paper_row": "3.2"
+    },
+    {
+      "binder_or_field_path": "nul",
+      "exact_specialized_type": "AffineNullstellensatz k",
+      "exact_type_sha256": "fb82b8f7d06107d673c532c85053505fd313a659c4d62c0da72278b0ff6d1fd8",
+      "fqn": "HigherReconstruction.ContactDescent.Disk.descend",
+      "id": "hr23-nul",
+      "paper_row": "3.2"
+    },
+    {
+      "binder_or_field_path": "[NoetherianSpace T n], ci, lc, rc, ic, pieces",
+      "exact_specialized_type": "∀ m n (h:n≤m), ∃ H : Subgroup (G n), ∃ a U, IsOpen U ∧ (U ∩ closure ↑H).Nonempty ∧ U ∩ closure ↑H ⊆ ↑H ∧ Set.range (proj m n h) = (i n) ⁻¹' ((fun x => a*x) '' ↑H)",
+      "exact_type_sha256": "95176f829bae528cafde250d75409415c85f46403a4569221fd5caa9cdf6f713",
+      "fqn": "HigherReconstruction.JetImages.compatible_jets_of_coset_pieces",
+      "id": "hr23-coset-geometric",
+      "paper_row": "3.2"
+    },
+    {
+      "binder_or_field_path": "actual open-piece Chevalley binder of subgroup.map(f m n h)(H m)",
+      "exact_specialized_type": "∀ m n h, IsClosed(H m) → ∃ U open, U∩closure(map Hm) nonempty and subset map Hm",
+      "exact_type_sha256": "48e461189aeaecc1ff692e6cb526a41021bffda006b73d22e9db693a32efa8f7",
+      "fqn": "HigherReconstruction.JetImages.compatible_actual_cosets_of_chevalley32",
+      "id": "hr23-chevalley",
+      "paper_row": "3.2"
+    },
+    {
+      "binder_or_field_path": "NoetherianSpace G n; left/right translation continuity; inversion continuity",
+      "exact_specialized_type": "exact topological realization of actual algebraic group point sets with literal subgroup closedness and coherent f",
+      "exact_type_sha256": "48e461189aeaecc1ff692e6cb526a41021bffda006b73d22e9db693a32efa8f7",
+      "fqn": "HigherReconstruction.JetImages.compatible_actual_cosets_of_chevalley32",
+      "id": "hr23-coset-geometric",
+      "paper_row": "3.2"
+    },
+    {
+      "binder_or_field_path": "hCF",
+      "exact_specialized_type": "PublishedRealCFEquation7_31 (fixedLabels A.residual)",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-cf7",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "hCF",
+      "exact_specialized_type": "PublishedRealCFEquation7_31 (fixedLabels A.residual)",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-cf7",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "ext",
+      "exact_specialized_type": "Universal k ℂ",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-universal",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "ext",
+      "exact_specialized_type": "Universal k ℂ",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-universal",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "ch",
+      "exact_specialized_type": "ChevalleyOpen k",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-chevalley",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "ch",
+      "exact_specialized_type": "ChevalleyOpen k",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-chevalley",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "nul",
+      "exact_specialized_type": "AffineNullstellensatz k",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-nul",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "nul",
+      "exact_specialized_type": "AffineNullstellensatz k",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-nul",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "ku",
+      "exact_specialized_type": "NativeOrdinaryParityCommonKeller33 k A.residual B.residual",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-paritykeller",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "ku",
+      "exact_specialized_type": "NativeOrdinaryParityCommonKeller33 k A.residual B.residual",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-paritykeller",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "kuC",
+      "exact_specialized_type": "NativeOrdinaryParityCommonKeller33 ℂ A.residual B.residual",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-paritykeller",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "kuC",
+      "exact_specialized_type": "NativeOrdinaryParityCommonKeller33 ℂ A.residual B.residual",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-paritykeller",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "dr",
+      "exact_specialized_type": "ActualGenuineRestrictedOpsDR33 ℂ A.residual ℝ",
+      "exact_type_sha256": "637899b3d9e58e97a91a5327520b322bbd7d3642e821ccc106a538ca109631fc",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalAnyActualPrimitiveFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-dr33",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "dr",
+      "exact_specialized_type": "ActualGenuineRestrictedOpsDR33 ℂ A.residual ℝ",
+      "exact_type_sha256": "d4d8efe168fbdd1bf852371549dbb2689445c14be2331ba46a4b3efbb8703b8a",
+      "fqn": "HigherReconstruction.Characteristic.K.HExt.Polar.Split.originalRawFixedPeriodRemarkNativeAllFields33",
+      "id": "hr23-dr33",
+      "paper_row": "3.3"
+    },
+    {
+      "binder_or_field_path": "p : Scalars xi Q F (p.src/tgt/square); C.Cones, C.Shifts, RoofCalculus q C.Intrinsic, Descent q C.Intrinsic D, Completion ι, Extension ι D, D.Complete, D.Fill",
+      "exact_specialized_type": "Actual ordinary graded Yoneda-marked perfect categories and same quotient/closure universal properties; the desired FullyFaithful and H.Equivalence are output only.",
+      "exact_type_sha256": "1efb80b762518b11f5ea84774f435d1e5700efc1476bd4805023be6174281a83",
+      "fqn": "HigherReconstruction.Periodic.Scalars.periodic_localization",
+      "id": "sec41_per_quotient_completion",
+      "paper_row": "4.1"
+    },
+    {
+      "binder_or_field_path": "a : A.Roof L F; v : A.Quotient W q C.Intrinsic; r : W.SplitClosure Z ι; A.Descends W q C.Intrinsic L; W.ExtendsTo Z ι L",
+      "exact_specialized_type": "Given represented scalar extension killing intrinsic P, standard dg quotient/closure arrows, ordinary roofs and extension existence; descended part and total only, no ff/equiv input.",
+      "exact_type_sha256": "ebce2857bf65d1796d56890bd3559a62c9c9f6e5b387d593f5236d4ebbd6bd89",
+      "fqn": "HigherReconstruction.Periodic.Cat.DG.recover",
+      "id": "sec41_per_quotient_completion",
+      "paper_row": "4.1"
+    },
+    {
+      "binder_or_field_path": "u : AllCM.Buchweitz a.sg a.Γ i; v : AllCM.Buchweitz b.sg b.Γ j",
+      "exact_specialized_type": "Actual stable-MCM fully faithful realization plus source cones on each own dimension and original Γ.",
+      "exact_type_sha256": "f0b30887c65048b7e1ee69c1d6d4ff83e67eab6ae46551a1c3335a7fc16995fe",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ActualArbitraryMCMViaNativeDR",
+      "id": "sec42_buchweitz",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "tak : AllCM.Classification u.C; tak' : AllCM.Classification v.C",
+      "exact_specialized_type": "inside, thick, recover on nonempty thick subcategories of original stable CM and singular support.",
+      "exact_type_sha256": "f0b30887c65048b7e1ee69c1d6d4ff83e67eab6ae46551a1c3335a7fc16995fe",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ActualArbitraryMCMViaNativeDR",
+      "id": "sec42_takahashi",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "booth : a.Nonpositive i; booth' : b.Nonpositive j",
+      "exact_specialized_type": "a.Nonpositive d = Dimension R d → Depth.AtLeast R M d → ∀ i≤0, Function.Bijective ((a.src.f.thenMap (a.arrow.endMap a.Q)).onH i); B likewise.",
+      "exact_type_sha256": "f0b30887c65048b7e1ee69c1d6d4ff83e67eab6ae46551a1c3335a7fc16995fe",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ActualArbitraryMCMViaNativeDR",
+      "id": "sec42_booth646",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "u; v",
+      "exact_specialized_type": "∀ u : AllCM.Buchweitz a.sg a.Γ i, v : AllCM.Buchweitz b.sg b.Γ j, with a/b actual rightA/B.site on same original nonfree MCM",
+      "exact_type_sha256": "6767e9bb23dc49c98ef56477ca1f0677dd59b44b70f7b54f68d20889228e789a",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ExactArbitraryMCMFromGenuineVertexReadModels",
+      "id": "sec42_buchweitz",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "AllCM.Classification u.C; AllCM.Classification v.C",
+      "exact_specialized_type": "actual thick classification on same Buchweitz category u.C, v.C",
+      "exact_type_sha256": "6767e9bb23dc49c98ef56477ca1f0677dd59b44b70f7b54f68d20889228e789a",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ExactArbitraryMCMFromGenuineVertexReadModels",
+      "id": "sec42_takahashi",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "rightA/rightB exact nonpositive named law",
+      "exact_specialized_type": "NativeSelectedLiteralKellerRightData42 k R M K frame and k U N K frame, actual literal negative cohomology comparison on original computed free-column B",
+      "exact_type_sha256": "6767e9bb23dc49c98ef56477ca1f0677dd59b44b70f7b54f68d20889228e789a",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ExactArbitraryMCMFromGenuineVertexReadModels",
+      "id": "sec42_booth646",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "K/frame; rightA/rightB selected native model; mid; pub; fib; hDrPre",
+      "exact_specialized_type": "actual chosen native quotient model on same original K/frame, mid : ∀ T, Cat.Path.NativePathJunction42 p.selectInitialRawFlags42 T → Nonempty (DG.NativeActualIntrinsicVertex42 T); pub : PublishedPhysicalDGUniversal85 k; fib : NativeKellerPhysicalFibrancyRead85 k frame; hDrPre : DG.Drinfeld34PretriangulationOnActualWord85 k",
+      "exact_type_sha256": "6767e9bb23dc49c98ef56477ca1f0677dd59b44b70f7b54f68d20889228e789a",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.originalProposition42ExactArbitraryMCMFromGenuineVertexReadModels",
+      "id": "current_native_selected_keller_model_realization_42_53_54_78",
+      "paper_row": "4.2"
+    },
+    {
+      "binder_or_field_path": "literature : bareOriginalPairLiterature43 X Y; for nontrivial H0 X/Y, FX : Anchor.Local.Fibre (originalLHChart43 X hx BX), Nonempty (Anchor.Local.Fibre (originalLHChart43 Y hy BY))",
+      "exact_specialized_type": "Two independent actual strictly unital fibres on the original chosen HomBasis X,Y; no cross-side compatibility required.",
+      "exact_type_sha256": "0dca5918a7caf18551ee5676ac16b444a202d139025b46a3ba190ddfea61fe0a",
+      "fqn": "HigherReconstruction.HHPrimitive.COS.OriginalZeroIngress.paperOriginalDgFromItsGoodQuotient43",
+      "id": "sec43_lh_transfer",
+      "paper_row": "4.3"
+    },
+    {
+      "binder_or_field_path": "literature : paperCOS35ForFixed43 c; live branch originalCOS35At43 P.E P.m, acyclic True",
+      "exact_specialized_type": "Actual one source enveloping U, rho and ordinary Taylor adjunction, wordwise mate and cohomological unit bijective all degrees.",
+      "exact_type_sha256": "47dfbd5891b4016be406aeedbcc568461c8a58dffeef5221659e7744ffda5680",
+      "fqn": "HigherReconstruction.HHPrimitive.COS.OriginalZeroIngress.paperFixedPostnikovAndOriginalDGAll43",
+      "id": "sec43_cos_envelope",
+      "paper_row": "4.3"
+    },
+    {
+      "binder_or_field_path": "literature : bareOriginalPairLiterature43 X Y . ordinaryCOSForSameModel43 (originalLHMinimal43 X hx BX FX) FX.minimal.unary",
+      "exact_specialized_type": "Actual source ordinary normalized raw Hom E↦V via U/B_U/rho/adj/mate precisely same selected FX; bijective originalOrdinaryRhoH.",
+      "exact_type_sha256": "0dca5918a7caf18551ee5676ac16b444a202d139025b46a3ba190ddfea61fe0a",
+      "fqn": "HigherReconstruction.HHPrimitive.COS.OriginalZeroIngress.paperOriginalDgFromItsGoodQuotient43",
+      "id": "sec43_cos_envelope",
+      "paper_row": "4.3"
+    },
+    {
+      "binder_or_field_path": "ar : Nontrivial A→U.AR AlgEquiv.refl (Standard.source K (originalMCMFreeLocus51 ... ) res).chart",
+      "exact_specialized_type": "Exact U.ReducedDual φ Q→U.ThreeSeven φ Q. Onto, torsion kernel and pre/post formulas on actual endomorphism and free-cover lifts.",
+      "exact_type_sha256": "686333af10b9e40df9e109d95015a01d5f1f76a47bd4d66703c0ee352c2db228",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.CentreAtMCM.originalMCMCoefficientProposition51",
+      "id": "sec51_ar",
+      "paper_row": "5.1"
+    },
+    {
+      "binder_or_field_path": "ld : Nontrivial A→(originalMCMParameterLift51 ...).Stacks (Matlis.Hull.build res)",
+      "exact_specialized_type": "Finite actual reduced D and radical equality support imply completed Ext duality with actual Loc.H and natural endomorphism reads.",
+      "exact_type_sha256": "686333af10b9e40df9e109d95015a01d5f1f76a47bd4d66703c0ee352c2db228",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.CentreAtMCM.originalMCMCoefficientProposition51",
+      "id": "sec51_ld",
+      "paper_row": "5.1"
+    },
+    {
+      "binder_or_field_path": "ar at (originalChosenMCMFrame51 ...).2.2.2, source chart",
+      "exact_specialized_type": "Same actual AR for internally chosen original frame, not extra independently chosen frame equivalence.",
+      "exact_type_sha256": "6a67c8767877fbe886da61f9370ed68f7c5e805205825ac549f6d67696048734",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.CentreAtMCM.originalUnframedLiteralH0Proposition51",
+      "id": "sec51_ar",
+      "paper_row": "5.1"
+    },
+    {
+      "binder_or_field_path": "ld at originalMCMParameterLift51 and actual Matlis hull",
+      "exact_specialized_type": "Same actual finite-support local duality input as record producer.",
+      "exact_type_sha256": "6a67c8767877fbe886da61f9370ed68f7c5e805205825ac549f6d67696048734",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.CentreAtMCM.originalUnframedLiteralH0Proposition51",
+      "id": "sec51_ld",
+      "paper_row": "5.1"
+    },
+    {
+      "binder_or_field_path": "aAR : A.ARAt A.model; bAR : B.ARAt B.model",
+      "exact_specialized_type": "Same original AR port at actual chosen two Order models.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec51_ar",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "aLD : A.stacksAt; bLD : B.stacksAt",
+      "exact_specialized_type": "Same actual Stacks local-duality on own parameter/hull.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec51_ld",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "iwA : OnLengths R k (Module.End R (R×M)) A.hull.E; iwB corresponding",
+      "exact_specialized_type": "Actual finite-length resolved Ext³ vs Matlis dual reverse Hom for each same original Λof A or B.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec53_iw_lengths",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "bcl : NCCR.BCL.NativeBCL k",
+      "exact_specialized_type": "FreelyKills actual e/t ⇒ actual right restriction fully faithful.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec53_bcl",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "torA/torB : actualTorReadAtFibre53 A/B (originalPeifferLHFibre51 ((C R M).data k) lh)",
+      "exact_specialized_type": "TorRead R ((C R M).data k) (literalTransferWithoutGeometry53 A F).pres: every n≥0 exact R-linear comparison actual Tor_{n+1} of finite columns→actual H^{−n−2}; B analogous.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec53_booth_tor324",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "lh : Anchor.Local.LHInput k",
+      "exact_specialized_type": "For each live original dg and homogeneous coordinate basis, strictly unital minimal transfer Fibre exists; no cross-side condition.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec43_lh_transfer",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "cos : letI := A.active; let F := originalPeifferLHFibre51 ((C R M).data k) lh; originalCOS35At43 (originalPeifferMinimal51 ((C R M).data k) F) F.minimal.unary",
+      "exact_specialized_type": "One source own same LH minimal envelope normalized adjunction + all-word mate and unit cohomology bijective.",
+      "exact_type_sha256": "f487e7514b6d6faa2fcac11a769a15c1176f13f0a7019f44c721527ada5917e0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFixedPhiLiteralFullDualFromLHSelectedTorCOS53",
+      "id": "sec43_cos_envelope",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "iw : NCCR.IW.Criterion k (explicit in actual pinned source; printed type ellipsis)",
+      "exact_specialized_type": "For actual genuine 3-dimensional normal NCCR data, ordinary bounded-resolved Ext³-duality as OnLengths.",
+      "exact_type_sha256": "d64d94ac4bd598da43f9f00d0e6cb9f1cd5099bc180ae35864afeddcef48fa5f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalLiteralFullDualSamePhiNativeCanonicalRings53",
+      "id": "sec53_iw_lengths",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "sa/sb : BoothSite E M K m / E' N K m; pa : sa.Nonpositive 3; pb : sb.Nonpositive 3 (actual pinned source; type shortens latter binders)",
+      "exact_specialized_type": "Original two actual nonpositive Booth comparisons on same Λe and e, preserving specified markers.",
+      "exact_type_sha256": "d64d94ac4bd598da43f9f00d0e6cb9f1cd5099bc180ae35864afeddcef48fa5f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalLiteralFullDualSamePhiNativeCanonicalRings53",
+      "id": "sec42_booth646",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "aAR; bAR",
+      "exact_specialized_type": "A.ARAt A.model, B.ARAt B.model",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec51_ar",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "aLD; bLD",
+      "exact_specialized_type": "A.stacksAt, B.stacksAt",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec51_ld",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "iw",
+      "exact_specialized_type": "NCCR.IW.Criterion k",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec53_iw_lengths",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "lh",
+      "exact_specialized_type": "Anchor.Local.LHInput k",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec43_lh_transfer",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "bcl",
+      "exact_specialized_type": "NCCR.BCL.NativeBCL k",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec53_bcl",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "torA; torB",
+      "exact_specialized_type": "actualTorReadAtFibre53 A/B (originalPeifferLHFibre51 own actual W lh)",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec53_booth_tor324",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "cos",
+      "exact_specialized_type": "originalCOS35At43 (originalPeifferMinimal51 own original W F) F.minimal.unary, F := originalPeifferLHFibre51 W lh",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec43_cos_envelope",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "rightA/rightB exact literal-B nonpositive law",
+      "exact_specialized_type": "nativeOriginalBoothKellerRightData53 A/B K frame contains actual selected model plus Booth law at internally computed B",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "sec42_booth646",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "K/frame; pub/fib; rightA/rightB selected native realization",
+      "exact_specialized_type": "PublishedPhysicalDGUniversal85 k; NativeKellerPhysicalFibrancyRead85 k frame; nativeOriginalBoothKellerRightData53 A/B K frame",
+      "exact_type_sha256": "600858b1b22fd94c7bcda6e78f0aefe79f2ba4a19a4b0ad1c14c9d4a1e27244f",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalTheorem53ExactNativeGammaIffAndRingsFromNamedInitialKeller",
+      "id": "current_native_selected_keller_model_realization_42_53_54_78",
+      "paper_row": "5.3"
+    },
+    {
+      "binder_or_field_path": "torR on actual left selected original Peiffer-LH fibre",
+      "exact_specialized_type": "actualTorReadAtFibre53 A (originalPeifferLHFibre51 ((C R M).data k) lh)",
+      "exact_type_sha256": "d18ddeb721dd7ef1a12a957848990ac3c6867953703ef9e9ead3613b2cde86d0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFiniteFixedZigzagThenNativeCanonicalFour54",
+      "id": "remaining11_booth324_original_finite_tor",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "torU on actual right selected original Peiffer-LH fibre",
+      "exact_specialized_type": "actualTorReadAtFibre53 B (originalPeifferLHFibre51 ((C R′ N).data k) lh)",
+      "exact_type_sha256": "d18ddeb721dd7ef1a12a957848990ac3c6867953703ef9e9ead3613b2cde86d0",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalFiniteFixedZigzagThenNativeCanonicalFour54",
+      "id": "remaining11_booth324_original_finite_tor",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "aAR; bAR",
+      "exact_specialized_type": "A.ARAt A.model, B.ARAt B.model",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec51_ar",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "aLD; bLD",
+      "exact_specialized_type": "A.stacksAt, B.stacksAt",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec51_ld",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "iw",
+      "exact_specialized_type": "NCCR.IW.Criterion k",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec53_iw_lengths",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "lh",
+      "exact_specialized_type": "Anchor.Local.LHInput k",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec43_lh_transfer",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "bcl",
+      "exact_specialized_type": "NCCR.BCL.NativeBCL k",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec53_bcl",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "torR; torU",
+      "exact_specialized_type": "actualTorReadAtFibre53 A/B (originalPeifferLHFibre51 own actual W lh)",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "remaining11_booth324_original_finite_tor",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "lit",
+      "exact_specialized_type": "OneObjectSourceSlot.LiteratureAtThePoint53 (originalPeifferMinimal51 own W F) F.minimal.unary",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec43_cos_envelope",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "rightA/rightB nonpositive law on literal B",
+      "exact_specialized_type": "nativeOriginalBoothKellerRightData53 A/B K frame, exact actual marked B",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "sec42_booth646",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "K/frame; pub/fib; rightA/rightB actual chosen native source",
+      "exact_specialized_type": "PublishedPhysicalDGUniversal85 k; NativeKellerPhysicalFibrancyRead85 k frame; nativeOriginalBoothKellerRightData53 A/B K frame",
+      "exact_type_sha256": "78f66ecf121ce5402464b2301de468da13f36203a5485b69e0b96e066592dedd",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.Order.NoRollPC.originalCorollary54ExactFixedLiftAndRingsFromNamedInitialKeller",
+      "id": "current_native_selected_keller_model_realization_42_53_54_78",
+      "paper_row": "5.4"
+    },
+    {
+      "binder_or_field_path": "Paper-level relative interpretation of actual Verified.sections and Verified.cech fields, not a formal Lean binder",
+      "exact_specialized_type": "For actual A1×line resolution after completion, explicit H^1 p^*O(j)=0 j=0,±1 and relatively ample generated L imply O⊕L tilting, pushforward R⊕M (VdB Thm B, Prop3.2.7). Actual formalized `geometry : Verified k` contains equation, conditional normality, modifying, axis, free, sections, cech, Koszul recovery; native scheme-level tilting theorem not claimed compiled.",
+      "exact_type_sha256": "fd21570a06934d7c3f5e58a27eff50bd1c3d28b1f75d75dc8c5fb1709485b6c0",
+      "fqn": "HigherReconstruction.ResidueDual.Node.geometry",
+      "id": "remaining11_VdB_node_resolution_tilting_interpretation",
+      "paper_row": "5.5"
+    },
+    {
+      "binder_or_field_path": "hk : NamedHKVdBNative7565 res D F; D : EndAugmented a; roots : RootCondition k; h : NCCRData F M",
+      "exact_specialized_type": "Named predicate ∀ roots h, Nonempty (NativeAugmentedHKVdBModel7565 res D), same original normalized signed potential, one raw map and full augmentation law.",
+      "exact_type_sha256": "6c341ce176b7be0b40045659f05d313ed149317074eea89c44cee6288c2b49a5",
+      "fqn": "HigherReconstruction.FiniteQuotient.Recognition.literalFromOriginalNCCRAndNamedHKVdB7565",
+      "id": "sec65_hk_vdb_native",
+      "paper_row": "6.5"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "66f70c0d80db92baacc68b7f315c1a14234f3c4651ddb01900c2aacc624c00f2",
+      "fqn": "HigherReconstruction.Moser.InverseLimit.cyclic_right_equivalence_from_all_jets71",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.1"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "9e1b3d690a29e85c738eb0e4b1ad0673a3e84004f2ca48b9841389c1c9ba8d6f",
+      "fqn": "HigherReconstruction.Moser.InverseLimit.actual_open_pieces",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.1"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "f46b975a543a4577442a9df2d0ab4aeb361731e3b68927ad4f7250be1d1814ca",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Weights.originalEqualIdealAndPreserves72",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.2"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "f46b975a543a4577442a9df2d0ab4aeb361731e3b68927ad4f7250be1d1814ca",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Weights.originalEqualIdealAndPreserves72",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.2"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "d76458217aa3469862e3c958a0baca6ffdf02d278b2196fcfcfa781ffbb459e1",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Weights.formal_criterion",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.2"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "d76458217aa3469862e3c958a0baca6ffdf02d278b2196fcfcfa781ffbb459e1",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Weights.formal_criterion",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.2"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "bb40c009bf4b80cee0a823f5946905147f8d4c120dc30da4a94f65d769317cd3",
+      "fqn": "HigherReconstruction.Moser.InverseLimit.cyclic_equiv_from_formal_points",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.2"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "bb40c009bf4b80cee0a823f5946905147f8d4c120dc30da4a94f65d769317cd3",
+      "fqn": "HigherReconstruction.Moser.InverseLimit.cyclic_equiv_from_formal_points",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.2"
+    },
+    {
+      "binder_or_field_path": "hk",
+      "exact_specialized_type": "NamedHKVdBNative7565 res D F",
+      "exact_type_sha256": "6c341ce176b7be0b40045659f05d313ed149317074eea89c44cee6288c2b49a5",
+      "fqn": "HigherReconstruction.FiniteQuotient.Recognition.literalFromOriginalNCCRAndNamedHKVdB7565",
+      "id": "sec65_hk_vdb_native",
+      "paper_row": "7.5"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "b855850e3c741074ab5844b7c1ec2df92d0a55c0396a143c6f454228c09602f1",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.four",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.6"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "b855850e3c741074ab5844b7c1ec2df92d0a55c0396a143c6f454228c09602f1",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.four",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.6"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "a61712d1bb9ae74d197abfdbcac73d2a406a6287c5e32a15fdc28ba1c9d6be60",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.listed_reference",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.6"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "a61712d1bb9ae74d197abfdbcac73d2a406a6287c5e32a15fdc28ba1c9d6be60",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.listed_reference",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.6"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "b1d4bb237e482010604428ead360097683f5249e795b35930b7e2e2384cab357",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.listed_zigzag",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.6"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "b1d4bb237e482010604428ead360097683f5249e795b35930b7e2e2384cab357",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.listed_zigzag",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.6"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "f6b47e901a849eb7ef90216c4fe7769990d90c8b7a5743dce76841153af9f4d8",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.quadratic",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.7"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "f6b47e901a849eb7ef90216c4fe7769990d90c8b7a5743dce76841153af9f4d8",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.quadratic",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.7"
+    },
+    {
+      "binder_or_field_path": "ch / ext: actual finite polynomial image-open-piece theorem",
+      "exact_specialized_type": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "exact_type_sha256": "23055e38438bfabe9752e3ecf0117591ebd1d9d48528387748ac876a6c806fd2",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.quadratic_iff",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "paper_row": "7.7"
+    },
+    {
+      "binder_or_field_path": "nul: radical vanishing for actual finite affine parameter ideals",
+      "exact_specialized_type": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "exact_type_sha256": "23055e38438bfabe9752e3ecf0117591ebd1d9d48528387748ac876a6c806fd2",
+      "fqn": "HigherReconstruction.PCDual.GZ.Jacobi.Single.quadratic_iff",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "paper_row": "7.7"
+    },
+    {
+      "binder_or_field_path": "hk",
+      "exact_specialized_type": "(∀ D : EndAugmented (k:=k) (N:=fun _ : Unit => M) (Blocks.oneBlock R M), NamedHKVdBNative7565 X.input.res D E)",
+      "exact_type_sha256": "d49e79585ba586132deaf3cebad8388273d0faea1d9a37af8ea0fc255b2bfec1",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.providesFromOriginalEvidenceAndNamedHKVdB78",
+      "id": "sec65_hk_vdb_native",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "hkR; hkU",
+      "exact_specialized_type": "(¬ Isolated R → ∀ D : EndAugmented (k:=k) (N:=fun _ : Unit => ((sections78 α).obj S)) (Blocks.oneBlock R ((sections78 α).obj S)), NamedHKVdBNative7565 XR.input.res D E) and corresponding XU/β/S'/U/E'",
+      "exact_type_sha256": "c17764b6e3981e63593240f6789971049f7c080a0ecb6ee74a66469fa97d5964",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.actualTwoGeometricSidesOriginalZigzagFromNamedHKVdB78",
+      "id": "sec65_hk_vdb_native",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "brown",
+      "exact_specialized_type": "¬ Isolated R → Single.Listed k G.ActualContraction",
+      "exact_type_sha256": "c17764b6e3981e63593240f6789971049f7c080a0ecb6ee74a66469fa97d5964",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.actualTwoGeometricSidesOriginalZigzagFromNamedHKVdB78",
+      "id": "r78_bw_original_nonfinite",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "brown",
+      "exact_specialized_type": "¬ Isolated R → Single.Listed k G.ActualContraction",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "r78_bw_original_nonfinite",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "hkR; hkU",
+      "exact_specialized_type": "¬ Isolated R/U → ∀ D : EndAugmented (oneBlock of original pushforward complement), NamedHKVdBNative7565 XR/XU.input.res D E/E'",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec65_hk_vdb_native",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "bcl",
+      "exact_specialized_type": "NCCR.BCL.NativeBCL k",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec53_bcl",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "rightA/rightB (named nonpositive at internally computed literal B, not comparison itself)",
+      "exact_specialized_type": "nativeOriginalBoothKellerRightData53 A/B K frame; actual siteNonpositive derives exact Booth6.4.6 domain on literal B",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec42_booth646",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "aAR; bAR",
+      "exact_specialized_type": "Isolated R/U → A/B.ARAt A/B.model",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec51_ar",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "aLD; bLD",
+      "exact_specialized_type": "Isolated R/U → A/B.stacksAt",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec51_ld",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "iw",
+      "exact_specialized_type": "NCCR.IW.Criterion k",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec53_iw_lengths",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "lh",
+      "exact_specialized_type": "Anchor.Local.LHInput k",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec43_lh_transfer",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "lit",
+      "exact_specialized_type": "Isolated R → OneObjectSourceSlot.LiteratureAtThePoint53 (originalPeifferMinimal51 W F) F.minimal.unary",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "sec43_cos_envelope",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "_nativeDR",
+      "exact_specialized_type": "ActualNativeDRPiZeroInput31 CF.L (E.split m).residual",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "hr23-dr31",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "K/frame; pub/fib; rightA/rightB actual chosen native source",
+      "exact_specialized_type": "PublishedPhysicalDGUniversal85 k; NativeKellerPhysicalFibrancyRead85 k frame; nativeOriginalBoothKellerRightData53 A/B K frame",
+      "exact_type_sha256": "d6a2495659d66c1de283b28f87fddc3dde338d69c19847add55e30ea50f0fc12",
+      "fqn": "HigherReconstruction.PeifferBar.Adjoined.Modifying.OneCurve.originalCorollary78FromNamedHKVdBAndChosenInitialKeller",
+      "id": "current_native_selected_keller_model_realization_42_53_54_78",
+      "paper_row": "7.8"
+    },
+    {
+      "binder_or_field_path": "marking.raw/lift/normalizes/ground/linear",
+      "exact_specialized_type": "marking : HigherReconstruction.D5ActualAffine.NativeActualPrintedKMLinearComparison81",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_native_GL_marking_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "g.disk/poly/tag0316/tag07PX/tag0AH2/tag07C1/tag0H7S/tag032C/tag00KW/regular/cm/serre/bgm/closed/fibreDim; _s.jacobian/disk/completedRegular/quotientComplete/b/hb; original i,hi",
+      "exact_specialized_type": "g : HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.Original81NamedElementaryGeometryInputs ℂ; _s : HigherReconstruction.D5Contact.Formal.Geometry.Affine.HROriginalKMGenericGeometry.Original81NamedActualSingularGeometryInputs ℂ; hi : i ^ 2 = -1",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_elementary_singular_geometry_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "karSource.Psrc/ring/alg/D/univ/U/triv/j/p/split/alpha/marked",
+      "exact_specialized_type": "karSource : HigherReconstruction.D5ActualAffine.NativeKarNamedBasicOnComputedNormalizedSource81 marking",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_computed_kar_basic_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "derivedSource.D₀/cat0/zero0/R₀/D₁/cat1/F/conservative/H/regularRead/zeroRead/concentrated",
+      "exact_specialized_type": "derivedSource : karSource.NamedRegularDerivedRealization (exact native D_QC on original printed carrier, same U)",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_sameU_regular_derived_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "remaining.Z/oldExt/H/L/Awin/Aframes/closedPB/descent/qcPush/tag0316; Sc,Sd",
+      "exact_specialized_type": "remaining : HigherReconstruction.D5ActualAffine.NativeCommonReadsOverFixedPrintedKar81 (karSource.toPrintedSource derivedSource); Sc : N.base.CentralRead c i hi; Sd : N.base.CentralRead d i hi",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_same_source_pullback_qc_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "old, topC,topD,gdC,gdD,transportC,transportD,top0,centralC,centralD",
+      "exact_specialized_type": "old : NativeOriginalKMRationalResidueRead81 ℂ; topC/D : NativeOriginalKMArcTopRead81 c/d i hi old; gdC/D : NativeOriginalKMCrepancyGDRead81 c/d i hi old topC/D; transportC/D : NativeOriginalCompletedNativeGDTransport81 gdC/D; top0 : NativeOriginalKMZeroTopRead81 old; centralC/D : NativeOriginalKMCentralGDRead81 N.base Sc/Sd old top0 (all HigherReconstruction.D5ActualAffine)",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_same_residue_crepancy_reads_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "namedC, namedD yAdd/xAdd/yLin/xLin/y0Add/x0Add/y0Lin/x0Lin/finiteEnd/finite0/centralTop/completed/central; independent affine and signed cochain/dual reads within completed/central",
+      "exact_specialized_type": "namedC : HigherReconstruction.D5ActualAffine.NativeOriginal81ProperGDNamedDerivedInputs N.base Sc gdC transportC centralC; namedD : ... N.base Sd gdD transportD centralD",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_independent_proper_GD_cech_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "movFormula",
+      "exact_specialized_type": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.actualZeroFibreMOVPublishedFormula85 ℂ",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_literal_MOV_formula_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "remaining.McKay; _inj/_roots/_cb/_euler/_base",
+      "exact_specialized_type": "remaining.McKay : HigherReconstruction.D5ActualAffine.NativeActualCommonCentralMcKayRef81 ℂ; Function.Injective (algebraMap (Base ℂ) F), Block.RootCondition F, CB F, Simples.CBKCompare.EulerFromPresentation F, Block.RootCondition ℂ",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r81_CB_CBK_McKay_v8",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "Kperf/frame/pub/fib/rightC/rightD (selectedQuotient/j/cof/criterion/nonpositive)",
+      "exact_specialized_type": "V8 Kperf : Periodic.Cat.Perfect ℂ; frame : KellerTabuada410ModelFrame85 (NativeLargeDGCat85 ℂ); pub : PublishedPhysicalDGUniversal85 ℂ; fib : NativeKellerPhysicalFibrancyRead85 ℂ frame; rightC/D : actualPaperPhysicalWitnessHcKellerRightData85 (Classical.choice exact ownWitness N.base.geometry c/d i hi Sc/Sd (namedC/D.toExactInputs.toComparisons.toRead) N.base.O.Kar) g.serre Kperf frame",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r85_native_selected_keller_booth_on_literal_B",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "afterC/afterD (bcl/Q,hull,iw,ar,ld)",
+      "exact_specialized_type": "afterC / afterD : HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.actualPaperPhysicalWitnessHcAfterCoreNamedLiterature85 (Classical.choice same actual ownWitness)",
+      "exact_type_sha256": "916e79f40994f059d8084b0ad6894359555cff2a4c63aadabb5e1d38967c16dd",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalTheorem81FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r85_same_own_witness_after_core_named_duality",
+      "paper_row": "8.1"
+    },
+    {
+      "binder_or_field_path": "Kperf; frame; pub; fib; rightC.selectedQuotient/j/cof/criterion/nonpositive; rightD.selectedQuotient/j/cof/criterion/nonpositive",
+      "exact_specialized_type": "Kperf : Perfect.{0,1} ℂ; frame : KellerTabuada410ModelFrame85 (NativeLargeDGCat85 ℂ); pub : PublishedPhysicalDGUniversal85 ℂ; fib : NativeKellerPhysicalFibrancyRead85 ℂ frame; rightC/D : actualPaperPhysicalWitnessHcKellerRightData85 (Classical.choice (NativeOwnUCentralGDInputsForCor85.ownWitness (G:=N.base.geometry c/d i hi Sc/Sd ((namedC/D.toExactInputs).toComparisons.toRead)) N.base.O.Kar)) serre Kperf frame, reducing to NativeSelectedLiteralKellerRightData85 ℂ (Local.BaseRing c/d) actualM₀ Kperf frame.",
+      "exact_type_sha256": "dedbd3ebc4eeb3ed804c7bf8d886f3979d3531d56fa60a2aa58574cda1f657e5",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalCorollary85FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r85_native_selected_keller_booth_on_literal_B",
+      "paper_row": "8.5"
+    },
+    {
+      "binder_or_field_path": "afterC.bcl/Q/qAdd/qK/qR/qTower/qInjective/hull/iw/ar/ld; afterD.bcl/Q/qAdd/qK/qR/qTower/qInjective/hull/iw/ar/ld",
+      "exact_specialized_type": "actualPaperPhysicalWitnessHcAfterCoreNamedLiterature85 W_c/W_d, reducing to ActualHcAfterCoreNamedLiterature85 W.marked with exact bcl : actualHcAfterCoreBCL85 ((Standard.C Rloc M).data ℂ), true injective module Q and Matlis.Seed, iw : NCCR.RightMatlisCY Rloc ℂ (Module.End Rloc (Rloc×M)) Q, ar : b.U.arInput b.φ, ld : Model.dualityInput b.φ.",
+      "exact_type_sha256": "dedbd3ebc4eeb3ed804c7bf8d886f3979d3531d56fa60a2aa58574cda1f657e5",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalCorollary85FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r85_same_own_witness_after_core_named_duality",
+      "paper_row": "8.5"
+    },
+    {
+      "binder_or_field_path": "lh; _cosNamedC",
+      "exact_specialized_type": "lh : Anchor.Local.LHInput ℂ; _cosNamedC : actualPaperPhysicalWitnessPublishedCOS35Input85 W_c serre lh",
+      "exact_type_sha256": "dedbd3ebc4eeb3ed804c7bf8d886f3979d3531d56fa60a2aa58574cda1f657e5",
+      "fqn": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.originalCorollary85FromActualNormalizedSameUAndMOVAndNamedDerivedGD",
+      "id": "r85_cos_same_selected_lh_published_unit",
+      "paper_row": "8.5"
+    }
+  ],
+  "format": "HR-STAGE1-REVIEWED-EXTERNAL-INPUTS-1",
+  "records": [
+    {
+      "actual_binder_or_field": "Current actual frame/K, pub/fib, rightA/rightB chosen native model fields, and §4.2 mid/hDrPre at actual p junction; same source-specific chosen-model laws, not original mathematical result.",
+      "applicability": "Actual native source context on original arbitrary-dimensional complete local hypersurface/nonfree MCM in §4.2 and original 3D Order or same geometric sides in §§5.3/5.4/7.8; chosen exact initial K/frame, same raw p flags/junctions or actual original φ, no independent site/desired result. Booth nonpositive on literal B separately named sec42_booth646.",
+      "citation": "Named standard native Keller/Tabuada marked model frame (actual KellerTabuada410ModelFrame85), Drinfeld dg quotient and split/idempotent completion model realizations, genuine marked native Morita/compact-generator criterion, published physical universal/fibrancy interfaces. Grouped explicit chosen-model realization data, not assertion a single cited theorem proves full source record.",
+      "exact_statement": "For the same original actual selected perfect category and marked native source, chosen quotient/pretriangulated/Karoubi realization, actual marked relative cofibration and genuine standard marked Morita criterion; true physical universal/fibrancy and actual junction vertex-model realizations where required. These are named model data/ordinary comparison laws only; applying the model construction to literal original dg word and constructing marked source/actual right/vertices/sites remains internal.",
+      "id": "current_native_selected_keller_model_realization_42_53_54_78",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "h7/hCF : ...Intrinsic.PublishedRealCFEquation7_31 (...actual original label expression...)",
+      "applicability": "From actual selected real analytic graph normalize A5, replay actual polynomial-form maps and transport scalar to selected field; no assumption of final relative gauge/contact.",
+      "citation": "Cattaneo–Felder A.4/A.5, actual printed real equation (7)",
+      "exact_statement": "PublishedRealCFEquation7_31 on the actual selected labels/order of the original residual series; use published normalized real formality identity in existing convention.",
+      "id": "hr23-cf7",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "ch : HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "applicability": "Actual finite contact transporter jet maps over original field; same physical coefficients. The closed subgroup image argument and stabilization are internal.",
+      "citation": "Chevalley constructibility and nonempty open piece of image closure",
+      "exact_statement": "ChevalleyOpen k, constructible-image theorem specialized to actual finite-dimensional affine/algebraic-group maps; nonempty relatively open part of image's closure contained in original image.",
+      "id": "hr23-chevalley",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "_cos/cos : HigherReconstruction.Characteristic.K.HExt.Unary.Monomial.Graph.COS41 field",
+      "applicability": "Actual chosen minimal models and strictly unital comparison; the original coincident unary unit and bar terms internally read.",
+      "citation": "Canonaco–Ornaghi–Stellari arXiv:2404.06610v3 Def. 1.18(ii), Lemma 4.1 (minimal one-object specialization)",
+      "exact_statement": "Graph.COS41: actual two UnitModel with source SplitUnit, graded f []=0 intertwining bars and f sends unit literally to unit, admit HHBarMap.Strict replacement F with same unary coefficients and same chain identity.",
+      "id": "hr23-cos",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "JetImages.compatible_jets_of_coset_pieces: topology and pieces fields",
+      "applicability": "These are the geometric/ordinary group specialization of original algebraic group coset hypotheses plus Chevalley, not the desired stable compatible family. The mathematical topological realization is retained explicitly; not a separate Lean algebraic-group library theorem.",
+      "citation": "Chevalley constructibility and standard algebraic-group/Zariski realization",
+      "exact_statement": "For algebraic groups of finite type and nonempty closed subgroup cosets with coherent algebraic homomorphisms, choose their Noetherian transporter topology and continuous inclusion/translations/inversion; the image of each subgroup is constructible, contains a nonempty relatively open piece of its closure, and image of coset is the corresponding coset of image subgroup. Exact Lean fields: NoetherianSpace T n, continuous i/left/right/inv, and pieces ∀m n h, ∃H a U, IsOpen U ∧ (U∩closure↑H).Nonempty ∧ U∩closure↑H⊆↑H ∧ range(proj m n h)=i n ⁻¹′((fun x⇒a*x)''↑H).",
+      "id": "hr23-coset-geometric",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "crossing/cross : HigherReconstruction.ContactDescent.Small.Bridge.Crossing k",
+      "applicability": "Actual literal DG point comparison; induction of arbitrary zigzag supplied internally by Crossing.path, not assumed as published field.",
+      "citation": "Keller §§3.4,3.7(b), composition and quasi-inversion for single strict quasi-isomorphism",
+      "exact_statement": "Bridge.Crossing k: for given actual presented DGAs D,E and one strict quasi arrow D→E, same Plain minimal structure ToTarget map existence iff, not arbitrary chosen path or new model equivalence.",
+      "id": "hr23-crossing",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "hCW/hCW' : ...CW93PublishedFiniteStatement31 k R/R′",
+      "applicability": "Applied to literal original R,R′ (finite power-series hypersurface quotients), with noetherianity and injective coefficient field internally verified on each actual fibre; not native stage-zero endpoint naturality postulated. No separate CW93 binder for an arbitrary padded ring is asserted here; later padding is the actual Knörrer route.",
+      "citation": "Chen–Keller–Wang–Wang arXiv:2109.11278v3 Prop. 7.3, Prop. 9.1, Cor. 9.3 and Remark 9.4(1)",
+      "exact_statement": "CW93PublishedFiniteStatement31 k R: IsNoetherianRing R → Function.Injective (algebraMap k R) → Nonempty (CW93PublishedFiniteChoice31 k R), whose fields are reference equivalence SecondDerived31 R ≌ ActualSYHZeroObj31 k R and inducedByIotaTheta natural iso to cw93PublicationOrdinaryFunctor31.",
+      "id": "hr23-cw93",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "drNative/dr : ...ActualNativeDRPiZeroInput31 field residual",
+      "applicability": "Apply to actual completed MC simplicial maps constructed from original native strict inclusion/restriction and selected Taylor flow; component bijection, not strict inverse.",
+      "citation": "Dolgushev–Rogers Theorem 2.2",
+      "exact_statement": "ActualNativeDRPiZeroInput31 k I fields strict and taylor: bijectivity of induced π0 of actualSideStrictMCMap31 D under every positive-filter Quasi and of actual mcMap o T hs hc under Every T.",
+      "id": "hr23-dr31",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "dr : ...ActualGenuineRestrictedOpsDR33 ℂ A.residual ℝ",
+      "applicability": "Actual coefficient-image locus conjugated by verified all-dimensional curvature presentation equivalence, with same original filtered maps. Only π0 injectivity, not strict inverse or independent presentation.",
+      "citation": "Dolgushev–Rogers Thm 2.2 on genuine restricted-operations MC simplicial sets",
+      "exact_statement": "ActualGenuineRestrictedOpsDR33 k I K fields inclusion,selected: under actual positive-tail quasi hypotheses injectivity of π0 of the actual genuineMCLift33 of relative fixed/odd inclusion, selected source/even map.",
+      "id": "hr23-dr33",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "hNamed : HigherReconstruction.PointRecovery.Morita.Table.Drinfeld34PublishedLiteralPretriangulated31 k",
+      "applicability": "Actual constructed literal free quotients and cone classes on the two original supported categories; not a claimed arbitrary lift or endpoint equivalence.",
+      "citation": "Drinfeld 3.4",
+      "exact_statement": "For actual ExactDrinfeldFreeModel31 Q satisfying ActualLiteralCarrierRead31 and original full pretriangulated category L and pretriangulated full subcategory B, drinfeld34LiteralHZeroIngress31 Q is localization at drinfeld34RepresentedConeFamily31 L B.",
+      "id": "hr23-drinfeld",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "ex : HigherReconstruction.ContactDescent.Small.Bridge.Kadeishvili k",
+      "applicability": "Applied to original field DG point algebra and its actual finite degreewise cohomology, not a comparison of unrelated models.",
+      "citation": "Kadeishvili minimal-model theorem (Keller math/9910179v2 §3.3)",
+      "exact_statement": "Bridge.Kadeishvili k: actual presented DG algebra with specified finite degreewise cohomology coordinates has minimal structure and actual ToTarget quasi-map.",
+      "id": "hr23-kade",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "Ks/Kl : ...OrdinaryKellerGraphLaw31 k",
+      "applicability": "On the same actual graph/embedding and both small/large object universes; actual native graph comparison adapters prove linkage.",
+      "citation": "Keller's ordinary Hochschild restriction on full dg graph inclusions and quasi-equivalences (actual register scope)",
+      "exact_statement": "OrdinaryKellerGraphLaw31 k has right: ∀ F:C.dg.Embedding D.dg, LiteralKellerOrdinaryGraphRight31 F and left: ∀ F:QuasiEquivalence C D, LiteralKellerOrdinaryGraphLeft31 F; native restriction bijections, with ordinary signed cochain convention.",
+      "id": "hr23-kellergraph",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "Kperfect : ...KellerActualRepGeneratesOrdinaryRestriction25 k",
+      "applicability": "Actual right modules generated by the same original singleton via cones, shifts, homotopy retracts and weak equivalences; `originalRepresentableGeneratedInTrueRightModules25` supplies membership, no arbitrary frozen Hull axiom.",
+      "citation": "Keller's actual perfect-generator restriction theorem (register §2.1/2.5)",
+      "exact_statement": "KellerActualRepGeneratesOrdinaryRestriction25 k: for Total F on one-object algebra U embedding in C.dg, actual AllRightPerfectMembership25 of each representable in generator representable implies bijective nativeOrdinaryLowenTensorPullH31 q r for every r.",
+      "id": "hr23-kellerperfect",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "period : HigherReconstruction.Characteristic.K.HExt.Polar.BRTV.Hyperbolic.Periodicity k",
+      "applicability": "Nonzero original hypersurface F∈m², characteristic zero, original one-sided adding zw; no isolated-only assumption. Actual ring isomorphism transport and one-sided minimality internal.",
+      "citation": "Knörrer Theorem 3.1, actual hyperbolic stabilization",
+      "exact_statement": "Hyperbolic.Periodicity k, the named periodicity for the actual standard hyperbolic stabilization of hypersurface singularity category used on original regular local ambient.",
+      "id": "hr23-knorrer",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "Js/Jl : ∀ C, ...LiteralLowenSuspendedQuiverJacobi31 C.dg",
+      "applicability": "Js/Jl on actual small/large dg tables; specialization to native multiplication via .atNativeMu gives actual differential law.",
+      "citation": "Lowen, ordinary suspended graded-quiver Hochschild operations (manuscript Prop. 3.11–3.13 context)",
+      "exact_statement": "LiteralLowenSuspendedQuiverJacobi31 L: for three homogeneous actual NativeHochTensorCochains of degrees r+1,p+1,q+1 the ordinary suspended commutator ad_A[F,G]=[ad_A F,G]+twist(r*p)[F,ad_A G] in the literal tensor operation convention.",
+      "id": "hr23-lowen",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "M : HigherReconstruction.ResidueDual.Node.Chart.Morse k",
+      "applicability": "Applied separately to E.F and F.F; Equation includes nonzero, m², original quotient coordinates.",
+      "citation": "Formal Morse splitting (manuscript §2.1, PeifferNodeMorse.lean)",
+      "exact_statement": "For each finite I and original nonzero F∈m², exists Split k I (ULift(Fin m)) and actual AlgEquiv e with e F=split.potential (Morse k).",
+      "id": "hr23-morse",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "nul : HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "applicability": "Actual original field algebraically closed, finite contact jet equations and roots (e.g. square root of -1) from same named condition.",
+      "citation": "Affine Nullstellensatz over algebraically closed field",
+      "exact_statement": "AffineNullstellensatz k, existence of k-rational point for the finite polynomial system with nonempty extension solution in the exact affine jet presentation.",
+      "id": "hr23-nul",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "ku/kuC : ...NativeOrdinaryParityCommonKeller33 k/ℂ A.residual B.residual",
+      "applicability": "On actual original folded primitive models, over original k and C; finite H/nonzero unit and folded path supplied internally. No all-period Taylor comparison/packet/right equivalence assumed.",
+      "citation": "Keller math/9910179v2 §§3.3,3.7,8.1–8.2; Lefèvre-Hasegawa math/0310337 Prop 3.2.4.1, Rem 3.2.4.2, Prop 3.2.4.3; Smith 1910.01096 Rem 1.11",
+      "exact_statement": "NativeOrdinaryParityCommonKeller33 field I B fields: common native strictly unital finite parity minimal span for actual folded path when actual compatible period, degreewise finite H and nonzero unit; compare actual selected minimal structures through that same span via parity graded unital f, bijective unary, bar chain.",
+      "id": "hr23-paritykeller",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "hStacks/hStacks' : ...NativeDepthSingletonExtendStacks090R31 (P k I) / (P k J)",
+      "applicability": "Original ambient P k I / P k J; original equation singleton regular and actual ambient coordinate depth supplied.",
+      "citation": "Stacks 090R (regular sequence/depth extension)",
+      "exact_statement": "NativeDepthSingletonExtendStacks090R31 S: for noetherian local S, x∈m and Depth.Regular S [x], Depth.AtLeast S S (d+1) imply exists list l length d in m with Depth.Regular S (l++[x]).",
+      "id": "hr23-stacks090r",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "takE/takF : ...ActualCohOrdinarySupportInverseTakahashi51021 (R:=R or R′) (card I/J−1)",
+      "applicability": "Original abstract hypersurface R (or R′), with d=card I−1 / card J−1; actual original base CM/depth and ordinary resolving class verified before applying support theorem. Not arbitrary rings or support of a chosen label.",
+      "citation": "Takahashi Theorem 5.10 inverse-from-support, applied after Props 1.5 and 5.3",
+      "exact_statement": "ActualCohOrdinarySupportInverseTakahashi51021 d: for actual ordinary resolving class Pred on Coh R and W actual MCM of depth d, if NF(W)⊆ union of NF(A) for all Pred A then Pred W.",
+      "id": "hr23-taka",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "_unique or cmp : HigherReconstruction.ContactDescent.Small.Bridge.Uniqueness field",
+      "applicability": "Same actual common target after field reduction; field D.L in 2.1, ℂ in 3.1.",
+      "citation": "Keller §§3.3,3.4,3.7(b) minimal-model uniqueness",
+      "exact_statement": "Bridge.Uniqueness field: two minimal Plain structures with actual quasi maps to SAME target admit graded Taylor f with bijective unary and chain identity.",
+      "id": "hr23-unique",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "ext : HigherReconstruction.ContactDescent.Small.Universal k ℂ",
+      "applicability": "Only the simultaneously extracted countable coefficient field of both exact original equations and both actual folded comparison maps is embedded; no full k→C premise.",
+      "citation": "Countable char-zero subfield embedding into C (PeifferCountField.lean cites Stacks 030F, 09GK, 09GU)",
+      "exact_statement": "Universal k C := ∀ L:Subfield k, Countable L → Nonempty (L→+* C).",
+      "id": "hr23-universal",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "brown : ¬ Isolated R → Single.Listed k G.ActualContraction",
+      "applicability": "Original left G.ActualContraction from actual original geometric map with one reduced P1 and nonisolated locus; original comparison transfers listed condition to right using given actual φ.",
+      "citation": "Brown–Wemyss single-curve classification as cited in frozen §7.8 (nonfinite contraction algebras, four listed types).",
+      "exact_statement": "For the actual single-crepant-curve regular threefold nonisolated contraction the ordinary contraction algebra belongs to the exact listed family of original Jac representatives, Single.Listed; no DG enhancement claimed by this classification alone.",
+      "id": "r78_bw_original_nonfinite",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "remaining.McKay; _inj/_roots/_cb/_euler/_base",
+      "applicability": "V8 109–111 exact auxiliary F over Base ℂ (take algebraic closure of fraction field), actual roots/CB/CBK Euler exact same literal path presentation/marked central. Remaining.McKay exact central classification model bound to same old Kar source. The CBK binder is EulerFromPresentation, not CBK generic output.",
+      "citation": "CB01 Thm1.2, CBK22 Prop2.6/Euler presentation, standard central McKay",
+      "exact_statement": "remaining.McKay : HigherReconstruction.D5ActualAffine.NativeActualCommonCentralMcKayRef81 ℂ; Function.Injective (algebraMap (Base ℂ) F), Block.RootCondition F, CB F, Simples.CBKCompare.EulerFromPresentation F, Block.RootCondition ℂ; exact named input scope: Root/corner ranks, unique generic simple/matrix splitting and graded/all products/period and ordinary pair built internally. MOV separate.",
+      "id": "r81_CB_CBK_McKay_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "karSource.Psrc/ring/alg/D/univ/U/triv/j/p/split/alpha/marked",
+      "applicability": "V8 74; Sec081ActualComputedNormalizedKarSameUSource:93–116 exact named Kar basic U on marking.computedNormalizedGeometry, HΓ-linear independent extended diagram algebra, actual univ, vector bundle local trivializations, structural summand and exact e₀. Same original CM group labels on normalized full simultaneous resolution.",
+      "citation": "Kar19 Thm3.3/Rmk3.5 §3.2 §4.3 Prop4.15; CBH98 actual path quotient",
+      "exact_statement": "karSource : HigherReconstruction.D5ActualAffine.NativeKarNamedBasicOnComputedNormalizedSource81 marking; exact named input scope: Internal 122–180 builds pointwise/QC, normalized→original same scalar α rebase and exact free projector; N.source.U=karSource.U rfl. Supersedes free NativeActualOriginalKarMarkedChoice as final hypothesis; old ownWitness input is derived.",
+      "id": "r81_computed_kar_basic_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "g.disk/poly/tag0316/tag07PX/tag0AH2/tag07C1/tag0H7S/tag032C/tag00KW/regular/cm/serre/bgm/closed/fibreDim; _s.jacobian/disk/completedRegular/quotientComplete/b/hb; original i,hi",
+      "applicability": "V8 lines69,96–97. Actual Sec081ActualOriginalElementaryGeometryAndContact:36–51 and Sec081ActualOriginalSingularAndTransverseGeometry:19–25. General regularity/completion/fibre dim bound over every field, Serre/CM, BGM6-determinacy and formal Jacobian laws. b²=-360 and i²=-1 available over ℂ. Existing exact lower-level BGM/chart/dimension/fibre bindings retained as supporting standard inputs. Projectivity is ordinary closed immersion + Segre interpretation of computed actual factorization in product of five marked P¹; reduced scheme union interpretation via actual component/node results.",
+      "citation": "KM92 Thm1 exact chosen graph; BGM12 Thm2.1(a); Stacks 032C,0AFS,00T7,07NF,0316,07PX,0AH2,07C1,0H7S,00KW,07NY,0C0S,00MA; Matsumura 30.4/30.8; standard Serre/CM; Segre/closed immersion 01WD/01W8/01WC",
+      "exact_statement": "g : HigherReconstruction.D5Contact.Formal.Geometry.Affine.KMOverlap.UniversalSixth.Original81NamedElementaryGeometryInputs ℂ; _s : HigherReconstruction.D5Contact.Formal.Geometry.Affine.HROriginalKMGenericGeometry.Original81NamedActualSingularGeometryInputs ℂ; hi : i ^ 2 = -1; exact named input scope: Actual complete dim3/normal, D5 section, regularity, fibres, dense iso, closed D5 coverage/incidence/reduced intersections/singular axis/transverse/jet separation internally checked; no final geometric assertion assumed.",
+      "id": "r81_elementary_singular_geometry_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "namedC, namedD yAdd/xAdd/yLin/xLin/y0Add/x0Add/y0Lin/x0Lin/finiteEnd/finite0/centralTop/completed/central; independent affine and signed cochain/dual reads within completed/central",
+      "applicability": "V8 93–94; actual 1417 strict GDModule and GDOuter construct toExactInputs from independently read affine derived equivalence/structure/shift/Hom and generic augmented row/finite syzygy Ext, same signed End pushCech, independent actual dualCech, perfect Hom and actual additive-linear right adjunction components. Same T and V0 in native completed/central source. Ordinary finite/noeth coherent pushforward and centralTop exact normal proper-birational zero minimal D5.",
+      "citation": "Stacks 06Z0 affine DQC, 01X8/01XH QC alternating Čech, 08DQ/09M4 perfect derived dual/Hom, 02O6 coherent proper finite H⁰,0AY8 normal proper birational central O pushforward",
+      "exact_statement": "namedC : HigherReconstruction.D5ActualAffine.NativeOriginal81ProperGDNamedDerivedInputs N.base Sc gdC transportC centralC; namedD : ... N.base Sd gdD transportD centralD; exact named input scope: Internal .toExactInputs then .toComparisons.toRead same true GD trace/Čech across proved crepant iso; Ext index n+1; no desired comparison, selfDual, Ext vanish or free witness hypothesis.",
+      "id": "r81_independent_proper_GD_cech_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "movFormula",
+      "applicability": "V8 95 and 119: actual published homogeneous ordinary zero-fibre Peirce length cleared Hilbert polynomial only, fixed D5 path presentation. actualZeroFibreMOVFromPublishedFormula85 constructs coaction/Peirce graded read and old MOV.Hilbert on literal zero fibre.",
+      "citation": "MOV06 §1.5 Thm(2.3.b), remark and §2.4",
+      "exact_statement": "HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.actualZeroFibreMOVPublishedFormula85 ℂ; exact named input scope: No pre-existing desired MOV.Hilbert record or final ordinary/graded pair/generic matrix hypothesis; actual recomputed grade/rank chain.",
+      "id": "r81_literal_MOV_formula_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "marking.raw/lift/normalizes/ground/linear",
+      "applicability": "V8 line73; actual Sec081ActualComputedKarProjectionSameWireTarget:30–41 fixes raw map from actualKMPrintedOverWire ℂ carrier, genuine native Weyl.GL lift, Normalizes, constant and five linear coefficient reads.",
+      "citation": "KLM03 Thm5.4; Sch14 Prop4.1(2),(3)",
+      "exact_statement": "marking : HigherReconstruction.D5ActualAffine.NativeActualPrintedKMLinearComparison81; exact named input scope: Internal 45–191 computes scale/sign/permutation/normalized reads/actual wire target; residual certificate actual Sec081ActualComputedWeylMarkingReduction:113–120ff. No these computed fields or chamber equivalence external.",
+      "id": "r81_native_GL_marking_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "derivedSource.D₀/cat0/zero0/R₀/D₁/cat1/F/conservative/H/regularRead/zeroRead/concentrated",
+      "applicability": "V8 75; Sec081ActualComputedNormalizedKarSameUSource:133–146. Genuine derived O modules/QC, shifts, true conservative RHom(U,-), ordinary regular A-module Hom comparison/cohomology/zero detection and regular concentration as named realization.",
+      "citation": "VdB04 Prop3.2.10/Cor3.2.11, Kar19 §4.3, Stacks actual derived QC/Perf 05RR/06UP/06YZ/08CW/08E0/0FDC/09IS and affine localization 01I6/01I9/01LA",
+      "exact_statement": "derivedSource : karSource.NamedRegularDerivedRealization (exact native D_QC on original printed carrier, same U); exact named input scope: Internal nativeActualTiltsFromRegularDerivedCohomology81 proves same U tilts, not externally chosen old tilt or arc result.",
+      "id": "r81_sameU_regular_derived_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "old, topC,topD,gdC,gdD,transportC,transportD,top0,centralC,centralD",
+      "applicability": "V8 83–92. Same actual old Ω²/residue model and its actual normalized dense reading, literal arc/central ordinary top pullback, genuine actual derived QC/shift/proper upper-shriek, standard relative adjunction and true bounded-below flat completion. Precise names and source tags in hr81_actual_projective_crepant_geometry_1392_source_ledger_20261225.md; 1401 all residue arithmetic, 1402 same completed geometry, central same literal zero minimal D5 after actual flat completion.",
+      "citation": "KM92 literal relative chart forms; Stacks 29.32 smooth relative differential base-change; hypersurface Koszul adjunction 0BV2; upper shriek transitivity 48.16.3 (0ATX), proper flat base change at O 0AA8; Lipman–Neeman smooth adjunction §3.1; ordinary zero-Cartan minimal resolution",
+      "exact_statement": "old : NativeOriginalKMRationalResidueRead81 ℂ; topC/D : NativeOriginalKMArcTopRead81 c/d i hi old; gdC/D : NativeOriginalKMCrepancyGDRead81 c/d i hi old topC/D; transportC/D : NativeOriginalCompletedNativeGDTransport81 gdC/D; top0 : NativeOriginalKMZeroTopRead81 old; centralC/D : NativeOriginalKMCentralGDRead81 N.base Sc/Sd old top0 (all HigherReconstruction.D5ActualAffine); exact named input scope: Internal chart determinant arithmetic/signed denominator/compatibility, sheaf gluing O≅top, true adjunction shift cancellation and actual crepant upper shriek. No arbitrary claimed crepancy, model replacement, or same-model GD comparison premise.",
+      "id": "r81_same_residue_crepancy_reads_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "remaining.Z/oldExt/H/L/Awin/Aframes/closedPB/descent/qcPush/tag0316; Sc,Sd",
+      "applicability": "V8 76,79–82; actual same source record Sec081ActualComputedNormalizedKarSameUSource:188–227; same N let bound from same U, same old-zero/Čech and actual central models. Named ordinary pullback and base-change/affine read etc only, not arbitrary target End or structural comparison result. McKay field handled representation.",
+      "citation": "Stacks 01SD/01I9/03DO/00AN/0BQT/01XD/QC affine and rank-one descent/direct image; 0316; actual old-zero/central derived reading",
+      "exact_statement": "remaining : HigherReconstruction.D5ActualAffine.NativeCommonReadsOverFixedPrintedKar81 (karSource.toPrintedSource derivedSource); Sc : N.base.CentralRead c i hi; Sd : N.base.CentralRead d i hi; exact named input scope: No free source/U/End presentation. actualCommonRead computed. Same old/central/completed physical witness constructed from this N and new exact GD adapters.",
+      "id": "r81_same_source_pullback_qc_v8",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "lh; _cosNamedC",
+      "applicability": "Exact same own left physical witness/order and actual LH transfer, actual unit all-grade envelope, no supplied line equality or full zigzag.",
+      "citation": "LH03 Prop3.2.4.1/Rem3.2.4.2; COS24 Rem3.3/Prop3.5, exact ordinary same selected own native model application.",
+      "exact_statement": "lh : Anchor.Local.LHInput ℂ; _cosNamedC : actualPaperPhysicalWitnessPublishedCOS35Input85 W_c serre lh; Exact expanded source is originalCOS35At43 tr.M tr.m on own actual W_c complement/order; tr := actualClosedLiteralTransferFromOwnLH85 ord lh. Actual chosen model COS3.5 comparison, unit all-grade envelope generated. No alternate model choice, line equality or path no-full. Sec085ActualPaperPhysicalWitnessCOSPublishedUnit.",
+      "id": "r85_cos_same_selected_lh_published_unit",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "Kperf/frame/pub/fib/rightC/rightD (selectedQuotient/j/cof/criterion/nonpositive)",
+      "applicability": "V8 70–72,99–102/105–106; same actual chosen physical witness for each c,d; exact actual literal B=i ε_R p constructed at original free column; selected native per Q and genuine marked cof, named Booth nonpositive on same B (original local Gorenstein nonfree MCM, complex char0; no isolated-only7.2.3).",
+      "citation": "Booth Def6.4.1/Thm6.4.6/7.1.1 and named actual Keller/Drinfeld/Tabuada model realization, genuine Morita criterion",
+      "exact_statement": "V8 Kperf : Periodic.Cat.Perfect ℂ; frame : KellerTabuada410ModelFrame85 (NativeLargeDGCat85 ℂ); pub : PublishedPhysicalDGUniversal85 ℂ; fib : NativeKellerPhysicalFibrancyRead85 ℂ frame; rightC/D : actualPaperPhysicalWitnessHcKellerRightData85 (Classical.choice exact ownWitness N.base.geometry c/d i hi Sc/Sd (namedC/D.toExactInputs.toComparisons.toRead) N.base.O.Kar) g.serre Kperf frame; exact named input scope: Internal selected source generator/actual strict regular lift/all-degree restriction, canonical Booth site and right extension from actualPaperPhysicalWitnessHcLiteralRightFromChosenKeller85 (V8 123–126), no assumed independent B/h or desired right.",
+      "id": "r85_native_selected_keller_booth_on_literal_B",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "afterC/afterD (bcl/Q,hull,iw,ar,ld)",
+      "applicability": "V8 103–104 and107–108; actual same own physical C/D witness, not an independent chosen φ. Standard derived quotient/model and same coefficient trace/duality laws; inherited exact §4.2/§5.3 and §4.3 LH, no COS-only row8.5 unit in 8.1.",
+      "citation": "BCL derived quotient e-kill, IW14, AR/LD, Matlis, exact same-φ and ordinary model realizations",
+      "exact_statement": "afterC / afterD : HigherReconstruction.D5Contact.Formal.Geometry.Moment.Disk.actualPaperPhysicalWitnessHcAfterCoreNamedLiterature85 (Classical.choice same actual ownWitness); exact named input scope: Internal actualPreparedLiteralHcOnDirectPrintedSource81 (V8 127–130) computes actual own X/Y, actual ordinary and graded period pair follows. No independently supplied same-side orbit or final comparison.",
+      "id": "r85_same_own_witness_after_core_named_duality",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "Paper-level relative interpretation of actual Verified.sections & Verified.cech data of ResidueDual.Node.geometry, not a Lean quantifier or a supplied target output",
+      "applicability": "Actual Y0=A¹_s×Tot(O_{P¹}(-2)), blow-up I=(u,w); projection extends [u:w]=[a:b], p affine, p_*p^*O(j)=⊕_{m≥0}O(2m+j)⊗k[s], j=0,±1 vanishing and even/odd sections; flat base change to complete R, same L. Exact PeifferNodeGeometry.Verified.sections/cech and explicit charts provide the algebraic read; no bare-scheme existence/native tilting-construction claim in Lean endpoint.",
+      "citation": "Van den Bergh [VdB04], Theorem B and Proposition 3.2.7, quoted in frozen Example 5.5.",
+      "exact_statement": "Standard relative tilting theorem on the actual minimal A1 resolution times affine/formal line: the relatively ample generated line bundle L whose H¹ of O,L,L^{-1} vanishes yields tilting O⊕L; on completion its actual pushforward is R⊕M. This is the manuscript's geometric interpretation of explicit two-chart sections and cohomology, not a postulate of A=k[[s]], ω=A or K=0.",
+      "id": "remaining11_VdB_node_resolution_tilting_interpretation",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "actualTorReadAtFibre53 A (originalPeifferLHFibre51 ((C R M).data k) lh), and analogous B; source TorRead",
+      "applicability": "Both actual original NCCR sides A,B, same selected original Peiffer-LH fibre/literalTransferWithoutGeometry53 presentation; ordinary base scalar comparison on actual finite left/right modules. This is §5.3's inherited cited Tor input specialized to §5.4 finite lift, not an assumed fixed-φ zigzag, critical extension or ring reconstruction.",
+      "citation": "Booth [Boo21], Proposition 3.2.4 (ordinary derived quotient negative cohomology Tor comparison).",
+      "exact_statement": "For original finite scalar-corner End model W and chosen same actual HHSemi.Presents h, for each n≥0 put j=−(n:ℤ)−2. There is additive equivalence Tor^T_{n+1}(finiteLeft T W.words, finiteRight T W.words) ≃ HHSemi.Cohom(presentation W) j, commuting with central base action r: e(r•x)=W.words.fragment.q(algebraMap T Λ r)•e(x). Source TorRead is precisely this comparison; scalar corner bijection independently internally proved.",
+      "id": "remaining11_booth324_original_finite_tor",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "HigherReconstruction.Moser.InverseLimit.AffineNullstellensatz k",
+      "applicability": "Original finite affine jet pencil transporter parameter ring; correct algebraically closed k. Actual coordinates from chartMatrix and formal_transport_point, cofinite parameter proof and actual transporter lift internal; no assumption of desired right equivalence.",
+      "citation": "Affine Hilbert Nullstellensatz over algebraically closed k (the manuscript's affine polynomial ideal/vanishing form).",
+      "exact_statement": "AffineNullstellensatz k is ∀ finite I, RadicalVanishing k I; RadicalVanishing states ∀ J : Ideal (MvPolynomial I k), vanishIdeal(zeroSet J)=J.radical. Exact source predicate, not a theorem about arbitrary k-points over non-algebraically-closed k.",
+      "id": "remaining11_exact_affine_nullstellensatz_radical",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "HigherReconstruction.Moser.AffineZariski.ChevalleyOpen k",
+      "applicability": "Actual finite jet automorphism groups and stabilizers realized by paired polynomial coordinates, image of truncation expressed by polynomial map. For formal pencil use same actual finite affine parameter coordinates; applies over the original algebraically closed characteristic-zero field as in manuscript. Stability and inverse-limit compatibility remain internal, not literature inputs.",
+      "citation": "Chevalley constructibility theorem, Stacks 054K, plus elementary nonempty constructible image contains a nonempty relatively open subset of its closure (the manuscript's subgroup/jet use).",
+      "exact_statement": "ChevalleyOpen k: for finite I,J, polynomial map f:k^I→k^J specified by q:J→MvPolynomial I k and affine closed zero set of P⊂MvPolynomial I k, if S=f''zeroSet P is nonempty, ∃ ambient open U such that U∩closure S nonempty and contained in S. Exact source predicate; algebraically closed field original assumptions.",
+      "id": "remaining11_exact_chevalley_open_actual_jets",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "periodic_localization p.src,tgt,square, cones/shifts, RoofCalculus/Descent/Completion/Extension and recover A.Roof L F, Quotient/SplitClosure/Descends/ExtendsTo on actual C.Intrinsic",
+      "applicability": "Only actual perfect category, chosen scalar extension, intrinsic thick P, target perfection (cones/shifts/idempotent-complete/fill) from ordinary perfect construction; eventual negative H isomorphism and negative period are paper hypotheses, not external conclusions.",
+      "citation": "Standard graded Yoneda on free perfect modules; Verdier roof calculus and universal property of Verdier quotient; Drinfeld dg quotient (§3.4 for the enhanced existence property); standard Karoubi/idempotent-completion universal property (exact existence formulations recorded in HHPeriodFree, HHPeriodDGDescent).",
+      "exact_statement": "For actual per(A),per(L) and extension of scalars along xi, the free objects have their graded cohomological End identified with H*A,H*L with unit/product and natural square. For quotient by P, actual quotient has unchanged objects, roofs and kills P. A represented dg quasi-functor killing P descends to a represented quasi-functor with factorization; a represented functor to complete target extends to split closure with comparison square. Ordinary counterparts use actual roof and completion/extension constructions. Outputs are existence of representatives, not quasi-full-faithfulness/equivalence.",
+      "id": "sec41_per_quotient_completion",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "booth : a.Nonpositive i, booth' : b.Nonpositive j",
+      "applicability": "Original a.src.f.thenMap(a.arrow.endMap a.Q), b counterpart; original dim and MCM depth discharge exact Nonpositive domain; a.supply and b.supply realize literal mark and preserve map.",
+      "citation": "Booth Theorem 6.4.6 and Theorem 7.1.1; literal free-column normalization Def.6.4.1. NQBooth.lean.",
+      "exact_statement": "For complete local hypersurface original MCM M, actual derived quotient→derived End of specified image of free column Λe in dg singularity category gives bijection on H^i for i≤0; period obtained via hypersurface syzygy. No isolated-only theorem 7.2.3 or arbitrary unmarked equivalence.",
+      "id": "sec42_booth646",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "u and v : AllCM.Buchweitz a.sg a.Γ i / b.sg b.Γ j",
+      "applicability": "Both original complete local hypersurfaces, original MCM modules, actual dimensions i,j and base/module depth; no NCCR or dimension-3-only condition. Supplies u.C/map/cones/full on each actual Γ.",
+      "citation": "Buchweitz, maximal Cohen–Macaulay modules and stable/singularity category realization; exact AllCM.Buchweitz instance in DiagonalSelectedTwAllCM.lean.",
+      "exact_statement": "Actual graded stable-CM functor on all finite MCM modules at original dimension d to the original singularity world is fully faithful and the source has cone structure. Density is not assumed.",
+      "id": "sec42_buchweitz",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "tak : AllCM.Classification u.C, tak' : AllCM.Classification v.C",
+      "applicability": "Same actual stable CM category of u.C and v.C, local hypersurface; `stable` equals nonfree locus by checked `locus`. `two` derives singleton thick iff inclusion of nonfree supports.",
+      "citation": "Takahashi Theorem 6.6 (stable CM thick subcategory classification for local hypersurfaces), AllCM.Classification in DiagonalSelectedTwAllCM.lean.",
+      "exact_statement": "Nonempty thick subcategory support is contained in singular locus; inverse image of specialization-closed subset of singular locus is thick; support/inverse support recover each nonempty thick subcategory. No direct target Morita implication assumed.",
+      "id": "sec42_takahashi",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "paperCOS35ForFixed43 c; bareOriginalPairLiterature43 FX selected E unit; §5.3 cos originalCOS35At43 on actual first source LH model",
+      "applicability": "Same live source E of OriginalFixedCut43, or same chosen LH minimal model from actual X in bare pair. The acyclic branch needs True only. Actual normalized-Hom conversion and envelope unit consumers proved internally.",
+      "citation": "Canonaco–Ornaghi–Stellari (COS), Remark 3.3 and Proposition 3.5; exact originalCOS35At43/ordinaryCOSForSameModel43.",
+      "exact_statement": "For one selected strictly unital minimal model E there exists enveloping DG U, normalized Taylor unit rho, equivalence between strict U→Y and normalized Taylor E→Y for each target with equality wordwise by evaluation g∘rho; rho first component cohomology bijective in every degree. No equivalence of X and Y and no extension of prescribed f is supplied.",
+      "id": "sec43_cos_envelope",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "bareOriginalPairLiterature43.X/Y Anchor.Local.Fibre; §5.3 lh : Anchor.Local.LHInput k",
+      "applicability": "Only original X and Y (separately), nontrivial branch; zero branch treated internally. Actual coordinate unit, uncurvedness, degree and splitting supplied by established source construction. Same LH input used at two own selected fibres for §5.3.",
+      "citation": "Lefèvre–Hasegawa (2003) Def.1.4.1.2, Cor.1.4.1.4, Prop.3.2.4.1, Rem.3.2.4.2.",
+      "exact_statement": "On each original live unital dg algebra and homogeneous basis/coordinates with nonzero unit class, strictly unital minimal A∞ transfer and maps to/from the chosen frame exist. No cross-side extension or compatibility imposed.",
+      "id": "sec43_lh_transfer",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "ar : Nontrivial A→U.AR AlgEquiv.refl original chart; §5.3 aAR/bAR : A.ARAt A.model / B.ARAt B.model",
+      "applicability": "Original Hyp S R, depth parameters4, End depth3, dimension≤1 singular support, same exact original frame/marked Q; source computes reducedDual. Both actions transported from those lift formulas. No use of NCCR global-dimension condition for Prop5.1.",
+      "citation": "Iyama–Wemyss Theorem 4.3 and Corollary 3.7(1), with 3-dimensional Gorenstein/MCM setting from Proposition 2.20; exact degree-one Auslander–Reiten specialization in D5GeoIWSpecial and D5GeoIWCorollary.",
+      "exact_statement": "For actual marked syzygy frame U, given U.ReducedDual φ Q (same reduced end quotient surj, torsion kernel and scalar comparison), U.ThreeSeven φ Q: stable Hom(M,ΩM)→actual ExtTarget (Ext²) onto, kernel supported in finite-length layers, with post/pre action formulas for each actual endomorphism and its compatible free-cover syzygy lift. Not direct identification of H^-1Q with intrinsic ω.",
+      "id": "sec51_ar",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "ld : Nontrivial A→(originalMCMParameterLift51 ...).Stacks (Matlis.Hull.build res); §5.3 aLD/bLD : A.stacksAt/B.stacksAt",
+      "applicability": "Original complete hypersurface R, actual reduced end D, chosen support lift t and actual hull; internal reduced_finite and l.radical discharge theorem conditions. Both actions read and unreduced full-dual comparison are subsequent deductions.",
+      "citation": "Stacks 0AAK (local duality), normalized R[3], i=1; one-element Čech support invariance on actual support; JXCite.lean exact Stacks specialization.",
+      "exact_statement": "For finite D with (ann_R D + (t)).radical=(ann_R D + m_R).radical, actual completed Ext target ≃ₗ[R] Hom(H^1_t(D), Matlis hull), natural for every original R-linear endomorphism via contravariant precomposition by Loc.onH. Not an arbitrary read of geometric omega; source then constructs its marked local read.",
+      "id": "sec51_ld",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "bcl : NCCR.BCL.NativeBCL k",
+      "applicability": "Actual original h-adjoined quotient kills exactly original e by actual_model X, and native_on_adjoin applies restriction; feeds NCCR.above/delta on same quotient.",
+      "citation": "Braun–Chuang–Lazarev Prop.9.2, Thm.4.26, Cor.4.29 (right-module localization/derived quotient), source HHBCKBCLStatement.lean.",
+      "exact_statement": "NativeBCL k: for actual dg arrow j and actual idempotent e with nullhomotopy t freely killing e, FreelyKills j e t implies restriction on derived right-module category fully faithful. Not a statement of extension of phi or matching critical matrix.",
+      "id": "sec53_bcl",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "torA/torB : actualTorReadAtFibre53 A/B (originalPeifferLHFibre51 ((C R M).data k) lh)",
+      "applicability": "Actual original W=(C R M).data k and its own LH transfer, B likewise. `literalTransferWithoutGeometry53` constructs that same original fibre presentation; `actualTorComparisonAtFibre53` supplies scalar corner. Exact finite-free resolution and quotient finite modules prove all lower-degree finite.",
+      "citation": "Booth Proposition 3.2.4, actual original negative cohomology/Tor comparison. Sec053OriginalTwoNCCRsFixedPhiAndThreeDataFromActualTor.lean.",
+      "exact_statement": "For each n≥0, j=−n−2, actual Tor^R_{n+1}(Λe,eΛ) computed via chosen actual finite free ordinary resolution ≃+ actual HHSemi.Cohom(presentation W,j), compatible with R action induced by algebraMap and original fragment q. Exact scalar corner bijective proved separately. No assumption H^j finite or m3/class match.",
+      "id": "sec53_booth_tor324",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "iwA/iwB : OnLengths R k (End_R(R×M)) A.hull.E and analogous B; iw : NCCR.IW.Criterion k in ring endpoint",
+      "applicability": "Actual Order data A/B: regular ambient principal nonzerodivisor, normal 3-dimensional base, reflexive P, finite depth3 End, right third syzygies and actual Matlis seed; `A.finite_length iw` and B counterpart derive OnLengths on exact original hull and Λ.",
+      "citation": "Iyama–Wemyss Proposition 2.20, 2.22(2), 2.19(1), 2.18; exact finite-length right-module instance in IFCite.lean/IFResolved.lean.",
+      "exact_statement": "For genuine 3-sCY NCCR in right-module conventions, finite-length finite right Λ-modules X,Y annihilated by m-powers, for bounded actual ordinary K-projective right resolution D of X, Ext³(X,Y)≃ₖ Hom_R(Hom_Λop(Y,X), E) where E is actual Matlis hull. Native derived statement transported to resolutions; no already matched simple-Ext matrix.",
+      "id": "sec53_iw_lengths",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    },
+    {
+      "actual_binder_or_field": "hk : NamedHKVdBNative7565 res D F in literalFromOriginalNCCRAndNamedHKVdB7565; NamedHKVdBNative7565 predicate definition (not axiom)",
+      "applicability": "Intended only char0 algebraically closed, actual four-variable normal complete Gorenstein hypersurface and depth3 End with right third syzygies. Input predicate is meaningful over larger fields but used only in named literature scope. D is original fixed EndAugmented a with actual injection/retraction, radical kernel, finite jets and original marks/free projector. Source verified all adapters from one same raw map.",
+      "citation": "Iyama–Wemyss Prop.2.20/Lem.2.23; Hua–Keller published Thm.3.12 (author Thm.3.16 / Cor.3.19); Van den Bergh Cor.9.3, Thm.11.2.1(1)⇒(2d), Lem.11.3.1, §10.3 eq(10.7),(10.9), §6.",
+      "exact_statement": "NamedHKVdBNative7565 res D F: from algebraically closed roots and actual NCCRData F M, nonempty one finite native quiver q and W=-w, native normalized signed opposite/time differential, and one actual continuous quasi dg raw map to canonical pre-deletion End_R(R⊕M), over whole fixed split ℓ via every weighted sum of literal vertices. No independent marked/deleted model, potential/H0 match or reconstruction conclusion.",
+      "id": "sec65_hk_vdb_native",
+      "review_state": "explicit_exact_relative_input_reviewed"
+    }
+  ],
+  "scope": "Named literature results and model-realization assumptions retained in the relative formalization; not claims that those inputs were proved in Lean. Internal audit evidence paths and raw logs omitted. exact_type_sha256 identifies the corresponding reviewed whole declaration type, not only the specialized field.",
+  "source_commit": "7008287a9f51c17d025663e7744f1b64505f0668"
+}
